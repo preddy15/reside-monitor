@@ -28,6 +28,7 @@
     "20 & 30 Halletts Point - Two 2 BRs - Apt - $3986 -",
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -",
     "2072 Anthony Ave - Apt 6I - $3037.47 -",
+    "2072 Anthony Ave - Apt 8D - $3249.65 -",
     "2136 Honeywell - Apt 7A - $3883 -",
     "217 Eckford Street - 301 - Apt 301 - $3423 -",
     "2189 Arthur Ave - Apt 1A - $3375.11 -",
@@ -94,6 +95,7 @@
     "20 & 30 Halletts Point - Two 2 BRs - Apt - $3986 -": "rec8QdL8gJOo0huZw",
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -": "recUTiWpz8HJjpCTj",
     "2072 Anthony Ave - Apt 6I - $3037.47 -": "recqHoPOQboy3J40q",
+    "2072 Anthony Ave - Apt 8D - $3249.65 -": "recdcYvMuohDqkdGw",
     "2136 Honeywell - Apt 7A - $3883 -": "recSaWohJkLsjUCDX",
     "217 Eckford Street - 301 - Apt 301 - $3423 -": "recErh72Vv2QEAX0m",
     "2189 Arthur Ave - Apt 1A - $3375.11 -": "recH8VC3sk2SO7gtq",
@@ -134,5 +136,5 @@
     "The Hartby - Apt 117 - $2495 -": "reciPVIoPOiy3J8Qa"
   },
   "scraper_version": 3,
-  "updated_at": "2026-11-30T16:01:44.013953+00:00"
+  "updated_at": "2026-11-30T16:03:22.045883+00:00"
 }
