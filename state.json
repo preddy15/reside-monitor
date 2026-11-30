@@ -47,6 +47,7 @@
     "36-10 31st Street - Unit 3A - Apt 3A - $3308.31 -",
     "390 East Mosholu Pkwy - Apt 6D - $3264.58 -",
     "3914 15th Ave - Apt 1 Br - $3300 -",
+    "56 West 125 Street - Apt 702 - $3002.94 -",
     "604 Beech Terrace - Apt 1A - $3114.72 -",
     "637 East 176 St - Apt 7B - $1481.66 -",
     "71-82 Parsons Blvd - Apt 202 - $1697.68 - Senior Preferece 60+",
@@ -112,6 +113,7 @@
     "36-10 31st Street - Unit 3A - Apt 3A - $3308.31 -": "reczy8IaY87tZ4yWS",
     "390 East Mosholu Pkwy - Apt 6D - $3264.58 -": "rec8UUXmXhuZrw1Sz",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
+    "56 West 125 Street - Apt 702 - $3002.94 -": "recjFzpXzDAegBrO8",
     "604 Beech Terrace - Apt 1A - $3114.72 -": "recQMGwrGQyux5hYb",
     "637 East 176 St - Apt 7B - $1481.66 -": "recBpV51rjMCPFvIJ",
     "71-82 Parsons Blvd - Apt 202 - $1697.68 - Senior Preferece 60+": "recMvMHGU3W2wFBo0",
@@ -132,5 +134,5 @@
     "Eagle & West - Apt 736 - $2939.77 -": "rec2ICjjByY2ycEYb"
   },
   "scraper_version": 3,
-  "updated_at": "2026-11-30T18:41:41.339959+00:00"
+  "updated_at": "2026-11-30T19:19:38.564803+00:00"
 }
