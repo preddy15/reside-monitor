@@ -1,9 +1,9 @@
 {
-  "consecutive_failures": 0,
-  "last_failure_at": "2026-11-30T15:55:17.166246+00:00",
-  "last_outcome": "success",
+  "consecutive_failures": 1,
+  "last_failure_at": "2026-11-30T15:59:25.208813+00:00",
+  "last_outcome": "failure",
   "last_success_at": "2026-11-30T15:55:59.123728+00:00",
   "three_failure_alert_at": "2026-11-30T10:39:58.662899+00:00",
   "three_failure_alert_sent": false,
-  "updated_at": "2026-11-30T15:55:59.123728+00:00"
+  "updated_at": "2026-11-30T15:59:25.208813+00:00"
 }
