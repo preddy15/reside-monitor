@@ -56,7 +56,6 @@
     "785 Fairmount Place - Apt 3D - $3084.65 -",
     "87-65 71st Street - Apt 6C - $1600 -",
     "874 Willoughby Avenue #505 - Apt 505 - $1913.32 -",
-    "885 Rogers Avenue - Apt 407 - $2590.63 -",
     "89-10 150th Street Apt 803 - Apt 803 - $3982 -",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -",
     "947 Sheridan Ave - Apt 1D - $3128 -",
@@ -121,7 +120,6 @@
     "785 Fairmount Place - Apt 3D - $3084.65 -": "recbeA24iDPl03ykc",
     "87-65 71st Street - Apt 6C - $1600 -": "recIjirrFuL1MG5iC",
     "874 Willoughby Avenue #505 - Apt 505 - $1913.32 -": "recmTY3l3JnuBzPAb",
-    "885 Rogers Avenue - Apt 407 - $2590.63 -": "recqYTTsnxol1A5cK",
     "89-10 150th Street Apt 803 - Apt 803 - $3982 -": "recISuGtp6OfPNat8",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -": "recL3cH6ZLzAu9V7O",
     "947 Sheridan Ave - Apt 1D - $3128 -": "recsPrCPAboZUyWj7",
@@ -132,5 +130,5 @@
     "Eagle & West - Apt 736 - $2939.77 -": "rec2ICjjByY2ycEYb"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-01T15:42:09.457284+00:00"
+  "updated_at": "2026-12-01T16:24:26.938431+00:00"
 }
