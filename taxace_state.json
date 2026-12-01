@@ -31,6 +31,12 @@
       "rent": "$2,998.00",
       "unit": "413"
     },
+    "1464 watson avenue brooklyn ny||515": {
+      "address": "1464 Watson Avenue, Brooklyn, NY",
+      "apply_url": "https://forms.clickup.com/14203750/f/dhev6-29633/WN9GQVY8D9Z28C6AEV",
+      "rent": "$2,998.00",
+      "unit": "515"
+    },
     "2187 ryer ave bronx ny||4f": {
       "address": "2187 Ryer Ave, Bronx, NY",
       "apply_url": "https://forms.clickup.com/14203750/f/dhev6-27673/IH3LLEV4A4RUQDC4PP",
@@ -139,12 +145,6 @@
       "rent": "$3,299.00",
       "unit": "3F"
     },
-    "962 bushwick avenue brooklyn ny||4b": {
-      "address": "962 Bushwick Avenue, Brooklyn, NY",
-      "apply_url": "https://forms.clickup.com/14203750/f/dhev6-22113/W4WFWN0DYWBDCLB1LG",
-      "rent": "$2,999.00",
-      "unit": "4B"
-    },
     "972 bushwick avenue brooklyn ny||1a": {
       "address": "972 Bushwick Avenue, Brooklyn, NY",
       "apply_url": "https://forms.clickup.com/14203750/f/dhev6-22653/VBI0D3SH7AO6FNAFC9",
@@ -200,5 +200,5 @@
       "unit": "7A"
     }
   },
-  "updated_at": "2026-12-01T19:10:25.074139+00:00"
+  "updated_at": "2026-12-01T20:24:30.347188+00:00"
 }
