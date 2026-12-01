@@ -34,6 +34,7 @@
     "2189 Arthur Ave - Apt 6A - $2941.02 -",
     "234 East 203 Street - Apt 4C - $2890 -",
     "2422 Lyvere Street - Apt 2C - $3374.31 -",
+    "25 Legion St - Apt 1A - $3756.78 -",
     "25-01 Queens Plaza North - Apt 325 - $3299 -",
     "25-01 Queens Plaza North - Apt 619 - $3500 -",
     "25-01 Queens Plaza North - Apt 623 - $3500 -",
@@ -98,6 +99,7 @@
     "2189 Arthur Ave - Apt 6A - $2941.02 -": "recw7Nuwu0tL92tLD",
     "234 East 203 Street - Apt 4C - $2890 -": "recD1RrQcaxaBh1D1",
     "2422 Lyvere Street - Apt 2C - $3374.31 -": "recPSh1xOWbklXlZS",
+    "25 Legion St - Apt 1A - $3756.78 -": "rec0SXUM4gqZ6SyhU",
     "25-01 Queens Plaza North - Apt 325 - $3299 -": "rec8O2b4OoYtYR69e",
     "25-01 Queens Plaza North - Apt 619 - $3500 -": "recK2qoBO5YdBqj7d",
     "25-01 Queens Plaza North - Apt 623 - $3500 -": "recacNVHPf8gbQRvq",
@@ -130,5 +132,5 @@
     "Eagle & West - Apt 736 - $2939.77 -": "rec2ICjjByY2ycEYb"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-01T16:24:26.938431+00:00"
+  "updated_at": "2026-12-01T17:08:34.077533+00:00"
 }
