@@ -145,12 +145,6 @@
       "rent": "$3,299.00",
       "unit": "3F"
     },
-    "972 bushwick avenue brooklyn ny||1a": {
-      "address": "972 Bushwick Avenue, Brooklyn, NY",
-      "apply_url": "https://forms.clickup.com/14203750/f/dhev6-22653/VBI0D3SH7AO6FNAFC9",
-      "rent": "$2,999.00",
-      "unit": "1A"
-    },
     "972 bushwick avenue brooklyn ny||2d": {
       "address": "972 Bushwick Avenue, Brooklyn, NY",
       "apply_url": "https://forms.clickup.com/14203750/f/dhev6-22733/TC3NIVWJ79JRW3IMEO",
@@ -200,5 +194,5 @@
       "unit": "7A"
     }
   },
-  "updated_at": "2026-12-01T20:24:30.347188+00:00"
+  "updated_at": "2026-12-01T20:49:56.478943+00:00"
 }
