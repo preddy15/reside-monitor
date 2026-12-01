@@ -1,11 +1,11 @@
 {
   "initialized": true,
   "listings": {
-    "103 liberty avenue brooklyn ny||6c": {
+    "103 liberty avenue brooklyn ny||5d": {
       "address": "103 Liberty Avenue, Brooklyn, NY",
-      "apply_url": "https://forms.clickup.com/14203750/f/dhev6-25573/17LQLCYU6EUUQ8UIJQ",
-      "rent": "$3,741.18",
-      "unit": "6C"
+      "apply_url": "https://forms.clickup.com/14203750/f/dhev6-29553/EQFFZIYUSXMAO80JO2",
+      "rent": "$2,951.00",
+      "unit": "5D"
     },
     "1309 findlay ave bronx ny||2b": {
       "address": "1309 Findlay Ave, Bronx, NY",
@@ -200,5 +200,5 @@
       "unit": "7A"
     }
   },
-  "updated_at": "2026-11-11T23:27:57.501376+00:00"
+  "updated_at": "2026-12-01T19:10:25.074139+00:00"
 }
