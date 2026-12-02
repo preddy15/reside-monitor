@@ -57,6 +57,7 @@
     "87-65 71st Street - Apt 6C - $1600 -",
     "874 Willoughby Avenue #505 - Apt 505 - $1913.32 -",
     "89-10 150th Street Apt 803 - Apt 803 - $3982 -",
+    "9-24 Main Ave - Apt 505 - $2915.95 -",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -",
     "947 Sheridan Ave - Apt 1D - $3128 -",
     "947 Sheridan Ave - Apt 2E - $3358.65 -",
@@ -121,6 +122,7 @@
     "87-65 71st Street - Apt 6C - $1600 -": "recIjirrFuL1MG5iC",
     "874 Willoughby Avenue #505 - Apt 505 - $1913.32 -": "recmTY3l3JnuBzPAb",
     "89-10 150th Street Apt 803 - Apt 803 - $3982 -": "recISuGtp6OfPNat8",
+    "9-24 Main Ave - Apt 505 - $2915.95 -": "recOQrJHUkNcVd53x",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -": "recL3cH6ZLzAu9V7O",
     "947 Sheridan Ave - Apt 1D - $3128 -": "recsPrCPAboZUyWj7",
     "947 Sheridan Ave - Apt 2E - $3358.65 -": "recai6WaiOidpRXg5",
@@ -130,5 +132,5 @@
     "Eagle & West - Apt 736 - $2939.77 -": "rec2ICjjByY2ycEYb"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-02T16:32:59.618352+00:00"
+  "updated_at": "2026-12-02T16:47:22.038416+00:00"
 }
