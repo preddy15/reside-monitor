@@ -44,7 +44,6 @@
     "32-53 101 St - Apt 2D - $2878.85 -",
     "321 Franklin Ave - Apt 4B - $3963 -",
     "346 Kent Ave - Apt 3403 - $2832 -",
-    "36-10 31st Street - Unit 3A - Apt 3A - $3308.31 -",
     "390 East Mosholu Pkwy - Apt 6D - $3264.58 -",
     "3914 15th Ave - Apt 1 Br - $3300 -",
     "604 Beech Terrace - Apt 1A - $3114.72 -",
@@ -109,7 +108,6 @@
     "32-53 101 St - Apt 2D - $2878.85 -": "recovkBpWzE4XkZqJ",
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
     "346 Kent Ave - Apt 3403 - $2832 -": "recJDQfQoDwAR6qI6",
-    "36-10 31st Street - Unit 3A - Apt 3A - $3308.31 -": "reczy8IaY87tZ4yWS",
     "390 East Mosholu Pkwy - Apt 6D - $3264.58 -": "rec8UUXmXhuZrw1Sz",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
     "604 Beech Terrace - Apt 1A - $3114.72 -": "recQMGwrGQyux5hYb",
@@ -132,5 +130,5 @@
     "Eagle & West - Apt 736 - $2939.77 -": "rec2ICjjByY2ycEYb"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-02T15:58:15.711487+00:00"
+  "updated_at": "2026-12-02T16:32:59.618352+00:00"
 }
