@@ -11,7 +11,7 @@
       "first_seen": "2026-08-20T03:36:15.929478+00:00",
       "first_seen_source": "mns_history_migration",
       "last_removed_at": null,
-      "last_seen": "2026-12-01T16:09:38.134083+00:00",
+      "last_seen": "2026-12-02T14:46:47.152527+00:00",
       "location": null,
       "removal_count": 0,
       "rent": "$2,653.00",
@@ -132,7 +132,7 @@
       "url": "https://www.mns.com/details/241002/rental/gramercy+park/manhattan"
     },
     "36 20 steinway st||432": {
-      "active": true,
+      "active": false,
       "address": "36-20 Steinway ST",
       "appearance_count": 2,
       "bathrooms": "1",
@@ -148,7 +148,7 @@
       },
       "first_seen": "2026-11-10T22:07:51.345759+00:00",
       "first_seen_source": "observed",
-      "last_removed_at": "2026-11-11T14:02:51.268968+00:00",
+      "last_removed_at": "2026-12-02T14:46:47.152527+00:00",
       "last_seen": "2026-12-01T16:09:38.134083+00:00",
       "location": {
         "borough": "Queens",
@@ -158,7 +158,7 @@
         "neighborhood": "Long Island City",
         "postcode": "11101"
       },
-      "removal_count": 1,
+      "removal_count": 2,
       "rent": "$3,369.00",
       "source": "MNS",
       "sqft": null,
@@ -219,7 +219,7 @@
       "first_seen": "2026-08-20T03:36:15.929478+00:00",
       "first_seen_source": "mns_history_migration",
       "last_removed_at": "2026-10-01T13:56:40.055574+00:00",
-      "last_seen": "2026-12-01T16:09:38.134083+00:00",
+      "last_seen": "2026-12-02T14:46:47.152527+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "65 DUPONT STREET, Brooklyn, NY, USA",
@@ -254,7 +254,7 @@
       "first_seen": "2026-11-11T14:58:50.876781+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-01T16:09:38.134083+00:00",
+      "last_seen": "2026-12-02T14:46:47.152527+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "65 DUPONT STREET, Brooklyn, NY, USA",
@@ -309,7 +309,7 @@
       "first_seen": "2026-11-11T14:58:50.876781+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-01T16:09:38.134083+00:00",
+      "last_seen": "2026-12-02T14:46:47.152527+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "65 DUPONT STREET, Brooklyn, NY, USA",
@@ -397,6 +397,6 @@
       "url": "https://www.mns.com/details/240766/rental/tribeca/manhattan"
     }
   },
-  "updated_at": "2026-12-01T16:09:38.816731+00:00",
+  "updated_at": "2026-12-02T14:46:47.152962+00:00",
   "version": 1
 }
