@@ -49,7 +49,6 @@
     "346 Kent Ave - Apt 3403 - $2832 -",
     "390 East Mosholu Pkwy - Apt 6D - $3264.58 -",
     "3914 15th Ave - Apt 1 Br - $3300 -",
-    "45 Davis street - Apt 505 - $2248.14 -",
     "604 Beech Terrace - Apt 1A - $3114.72 -",
     "637 East 176 St - Apt 7B - $1481.66 -",
     "71-82 Parsons Blvd - Apt 202 - $1697.68 - Senior Preferece 60+",
@@ -117,7 +116,6 @@
     "346 Kent Ave - Apt 3403 - $2832 -": "recJDQfQoDwAR6qI6",
     "390 East Mosholu Pkwy - Apt 6D - $3264.58 -": "rec8UUXmXhuZrw1Sz",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
-    "45 Davis street - Apt 505 - $2248.14 -": "rec9Q0PfmMyt2vR0A",
     "604 Beech Terrace - Apt 1A - $3114.72 -": "recQMGwrGQyux5hYb",
     "637 East 176 St - Apt 7B - $1481.66 -": "recBpV51rjMCPFvIJ",
     "71-82 Parsons Blvd - Apt 202 - $1697.68 - Senior Preferece 60+": "recMvMHGU3W2wFBo0",
@@ -138,5 +136,5 @@
     "Atlantic BK - OM - Apt 614 - $3345 -": "recrtSVHpb2hG0Q39"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-02T19:31:47.980795+00:00"
+  "updated_at": "2026-12-02T19:34:25.132992+00:00"
 }
