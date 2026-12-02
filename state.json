@@ -66,7 +66,8 @@
     "947 Sheridan Ave - Apt 2E - $3358.65 -",
     "959 Anderson Ave - Apt 7B - $3171.18 -",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -",
-    "Atlantic BK - OM - Apt 614 - $3345 -"
+    "Atlantic BK - OM - Apt 614 - $3345 -",
+    "Douglass Street Apartments - Apt 8L - $3495 -"
   ],
   "project_record_ids": {
     "100 South 9 St - Apt 406 - $2999 -": "recPVAo3YKcG06iLD",
@@ -133,8 +134,9 @@
     "947 Sheridan Ave - Apt 2E - $3358.65 -": "recai6WaiOidpRXg5",
     "959 Anderson Ave - Apt 7B - $3171.18 -": "recE0PeQm9ZJ7js24",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -": "recwLikKsGtISsuMF",
-    "Atlantic BK - OM - Apt 614 - $3345 -": "recrtSVHpb2hG0Q39"
+    "Atlantic BK - OM - Apt 614 - $3345 -": "recrtSVHpb2hG0Q39",
+    "Douglass Street Apartments - Apt 8L - $3495 -": "recUrzXl68Pa7YphC"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-02T21:31:28.511914+00:00"
+  "updated_at": "2026-12-02T22:07:32.378950+00:00"
 }
