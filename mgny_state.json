@@ -209,6 +209,29 @@
       "units_count": 1,
       "url": "https://mgnyconsulting.com/listing/303-west-137th-street/"
     },
+    "https://mgnyconsulting.com/listing/320-east-mosholu-parkway-south": {
+      "address": null,
+      "income_range": "$82,763 - $238,160",
+      "tiers": {
+        "130%||2 bedroom||$2,243.90||2-5 people": {
+          "active": true,
+          "ami": "130%",
+          "annual_income": "$82,763 – $238,160",
+          "appearance_count": 1,
+          "first_seen": "2026-12-02T21:21:16.523802+00:00",
+          "household_size": "2-5 people",
+          "last_removed_at": null,
+          "last_seen": "2026-12-02T21:21:16.523802+00:00",
+          "removal_count": 0,
+          "rent": "$2,243.90",
+          "unit_size": "2 Bedroom",
+          "units_available": 1
+        }
+      },
+      "title": "320 East Mosholu Parkway South",
+      "units_count": 1,
+      "url": "https://mgnyconsulting.com/listing/320-east-mosholu-parkway-south/"
+    },
     "https://mgnyconsulting.com/listing/865-rogers-avenue": {
       "address": null,
       "income_range": "$80,289 - $176,410",
@@ -374,5 +397,5 @@
     }
   },
   "initialized": true,
-  "updated_at": "2026-12-02T18:30:12.188098+00:00"
+  "updated_at": "2026-12-02T21:21:16.523802+00:00"
 }
