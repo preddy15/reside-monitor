@@ -35,6 +35,7 @@
     "217 Eckford Street - 301 - Apt 301 - $3423 -",
     "2189 Arthur Ave - Apt 1A - $3375.11 -",
     "234 East 203 Street - Apt 4C - $2890 -",
+    "237 Ralph Ave - Apt 3A - $2994.89 -",
     "2422 Lyvere Street - Apt 2C - $3374.31 -",
     "25 Legion St - Apt 1A - $3756.78 -",
     "25-01 Queens Plaza North - Apt 325 - $3299 -",
@@ -101,6 +102,7 @@
     "217 Eckford Street - 301 - Apt 301 - $3423 -": "recErh72Vv2QEAX0m",
     "2189 Arthur Ave - Apt 1A - $3375.11 -": "recH8VC3sk2SO7gtq",
     "234 East 203 Street - Apt 4C - $2890 -": "recD1RrQcaxaBh1D1",
+    "237 Ralph Ave - Apt 3A - $2994.89 -": "recqTApZEXzR9ssnC",
     "2422 Lyvere Street - Apt 2C - $3374.31 -": "recPSh1xOWbklXlZS",
     "25 Legion St - Apt 1A - $3756.78 -": "rec0SXUM4gqZ6SyhU",
     "25-01 Queens Plaza North - Apt 325 - $3299 -": "rec8O2b4OoYtYR69e",
@@ -134,5 +136,5 @@
     "Atlantic BK - OM - Apt 614 - $3345 -": "recrtSVHpb2hG0Q39"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-02T19:07:12.676004+00:00"
+  "updated_at": "2026-12-02T19:30:03.374348+00:00"
 }
