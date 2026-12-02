@@ -5,6 +5,7 @@
     "100 South 9 St - Apt 406 - $2999 -",
     "1044 Bedford Ave - Apt 3B - $2970.2 -",
     "1047 Ogden Ave - Apt 5E - $2887.2 -",
+    "106 Mt. Hope Place - Apt 3D - $2747.44 -",
     "111 Troutman Street - Apt 4B - $2400 -",
     "1169 Hoe Ave - Apt 4E - $3570.26 -",
     "1410 Vyse Ave - Apt 2D - $3221.84 -",
@@ -71,6 +72,7 @@
     "100 South 9 St - Apt 406 - $2999 -": "recPVAo3YKcG06iLD",
     "1044 Bedford Ave - Apt 3B - $2970.2 -": "recUivCyjjys5SFjm",
     "1047 Ogden Ave - Apt 5E - $2887.2 -": "recHd2NjfepK1FKCE",
+    "106 Mt. Hope Place - Apt 3D - $2747.44 -": "recX5UI8jXOGMGZBL",
     "111 Troutman Street - Apt 4B - $2400 -": "recHG9A6YDKLwNh9f",
     "1169 Hoe Ave - Apt 4E - $3570.26 -": "recezVK2mCAW5PVa9",
     "1410 Vyse Ave - Apt 2D - $3221.84 -": "recBT5AW0uEdStEtz",
@@ -134,5 +136,5 @@
     "Eagle & West - Apt 736 - $2939.77 -": "rec2ICjjByY2ycEYb"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-02T17:21:16.468405+00:00"
+  "updated_at": "2026-12-02T18:23:18.455796+00:00"
 }
