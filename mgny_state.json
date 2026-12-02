@@ -219,10 +219,10 @@
     },
     "https://mgnyconsulting.com/listing/jasper-hunters-point": {
       "address": null,
-      "income_range": "$118,766 - $198,510",
+      "income_range": "$104,298 - $176,410",
       "tiers": {},
       "title": "Jasper Hunter’s Point",
-      "units_count": 2,
+      "units_count": 1,
       "url": "https://mgnyconsulting.com/listing/jasper-hunters-point/"
     },
     "https://mgnyconsulting.com/listing/lighthouse-point": {
@@ -351,5 +351,5 @@
     }
   },
   "initialized": true,
-  "updated_at": "2026-12-01T14:42:49.270498+00:00"
+  "updated_at": "2026-12-02T15:19:19.276266+00:00"
 }
