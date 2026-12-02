@@ -29,7 +29,6 @@
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -",
     "2072 Anthony Ave - Apt 6I - $3037.47 -",
     "2072 Anthony Ave - Apt 8D - $3249.65 -",
-    "21 West End Ave - Studio - Apt 2406 - $632.6 -",
     "2136 Honeywell - Apt 7A - $3883 -",
     "217 Eckford Street - 301 - Apt 301 - $3423 -",
     "2189 Arthur Ave - Apt 1A - $3375.11 -",
@@ -95,7 +94,6 @@
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -": "recUTiWpz8HJjpCTj",
     "2072 Anthony Ave - Apt 6I - $3037.47 -": "recqHoPOQboy3J40q",
     "2072 Anthony Ave - Apt 8D - $3249.65 -": "recdcYvMuohDqkdGw",
-    "21 West End Ave - Studio - Apt 2406 - $632.6 -": "recwfu7hjBNebh9WM",
     "2136 Honeywell - Apt 7A - $3883 -": "recSaWohJkLsjUCDX",
     "217 Eckford Street - 301 - Apt 301 - $3423 -": "recErh72Vv2QEAX0m",
     "2189 Arthur Ave - Apt 1A - $3375.11 -": "recH8VC3sk2SO7gtq",
@@ -134,5 +132,5 @@
     "Eagle & West - Apt 736 - $2939.77 -": "rec2ICjjByY2ycEYb"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-02T15:33:06.478343+00:00"
+  "updated_at": "2026-12-02T15:36:25.171184+00:00"
 }
