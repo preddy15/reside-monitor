@@ -45,6 +45,7 @@
     "25-01 Queens Plaza North - Apt 806 - $3653 -",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -",
     "26 Sherman Ave - Apt 4B - $3052.21 -",
+    "26-04 Jackson Ave - Apt 4E - $3088 -",
     "32-53 101 St - Apt 2D - $2878.85 -",
     "321 Franklin Ave - Apt 4B - $3963 -",
     "346 Kent Ave - Apt 3403 - $2832 -",
@@ -116,6 +117,7 @@
     "25-01 Queens Plaza North - Apt 806 - $3653 -": "recdTq3SZinFRrrtG",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -": "reczcZDsaGNexFaW5",
     "26 Sherman Ave - Apt 4B - $3052.21 -": "rec1cvBziswRj5JIS",
+    "26-04 Jackson Ave - Apt 4E - $3088 -": "rec3I0jXbpYAyxTFF",
     "32-53 101 St - Apt 2D - $2878.85 -": "recovkBpWzE4XkZqJ",
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
     "346 Kent Ave - Apt 3403 - $2832 -": "recJDQfQoDwAR6qI6",
@@ -144,5 +146,5 @@
     "Williamsburg Apex - Apt 426 - $3105 -": "reccZcdCNJrg1ar1R"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-03T18:02:18.986040+00:00"
+  "updated_at": "2026-12-03T18:18:40.020732+00:00"
 }
