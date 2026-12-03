@@ -29,6 +29,7 @@
     "1988 Anthony Ave - Apt 3D - $2710.33 -",
     "20 & 30 Halletts Point - Two 2 BRs - Apt - $3986 -",
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -",
+    "2067 Anthony Avenue - Apt 508 - $3347.62 -",
     "2072 Anthony Ave - Apt 6I - $3037.47 -",
     "2072 Anthony Ave - Apt 8D - $3249.65 -",
     "2136 Honeywell - Apt 7A - $3883 -",
@@ -96,6 +97,7 @@
     "1988 Anthony Ave - Apt 3D - $2710.33 -": "recSeAUrmlVhi1XtK",
     "20 & 30 Halletts Point - Two 2 BRs - Apt - $3986 -": "rec8QdL8gJOo0huZw",
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -": "recUTiWpz8HJjpCTj",
+    "2067 Anthony Avenue - Apt 508 - $3347.62 -": "rec2YNlD3E1WsRw8e",
     "2072 Anthony Ave - Apt 6I - $3037.47 -": "recqHoPOQboy3J40q",
     "2072 Anthony Ave - Apt 8D - $3249.65 -": "recdcYvMuohDqkdGw",
     "2136 Honeywell - Apt 7A - $3883 -": "recSaWohJkLsjUCDX",
@@ -136,5 +138,5 @@
     "Douglass Street Apartments - Apt 8L - $3495 -": "recUrzXl68Pa7YphC"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-03T14:35:36.851094+00:00"
+  "updated_at": "2026-12-03T15:41:57.710577+00:00"
 }
