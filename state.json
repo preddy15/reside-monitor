@@ -62,6 +62,7 @@
     "87-65 71st Street - Apt 6C - $1600 -",
     "89-10 150th Street Apt 803 - Apt 803 - $3982 -",
     "9-24 Main Ave - Apt 505 - $2915.95 -",
+    "914 47th St - Apt BA2 - $2599 -",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -",
     "947 Sheridan Ave - Apt 1D - $3128 -",
     "947 Sheridan Ave - Apt 2E - $3358.65 -",
@@ -131,6 +132,7 @@
     "87-65 71st Street - Apt 6C - $1600 -": "recIjirrFuL1MG5iC",
     "89-10 150th Street Apt 803 - Apt 803 - $3982 -": "recISuGtp6OfPNat8",
     "9-24 Main Ave - Apt 505 - $2915.95 -": "recOQrJHUkNcVd53x",
+    "914 47th St - Apt BA2 - $2599 -": "receJoS9mZSYJzN7J",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -": "recL3cH6ZLzAu9V7O",
     "947 Sheridan Ave - Apt 1D - $3128 -": "recsPrCPAboZUyWj7",
     "947 Sheridan Ave - Apt 2E - $3358.65 -": "recai6WaiOidpRXg5",
@@ -140,5 +142,5 @@
     "Douglass Street Apartments - Apt 8L - $3495 -": "recUrzXl68Pa7YphC"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-03T15:42:44.464939+00:00"
+  "updated_at": "2026-12-03T17:15:49.950082+00:00"
 }
