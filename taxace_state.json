@@ -49,6 +49,12 @@
       "rent": "$2,954.00",
       "unit": "4F"
     },
+    "2187 ryer avenue bronx ny||2b": {
+      "address": "2187 Ryer Avenue, Bronx, NY",
+      "apply_url": "https://forms.clickup.com/14203750/f/dhev6-29953/LWNVBJSYG4XRA2CLZ1",
+      "rent": "$2,832.00",
+      "unit": "2B"
+    },
     "2187 ryer avenue bronx ny||3g": {
       "address": "2187 Ryer Avenue, Bronx, NY",
       "apply_url": "https://forms.clickup.com/14203750/f/dhev6-25953/CZW2ZDYB5XLB5HFOYP",
@@ -60,12 +66,6 @@
       "apply_url": "https://forms.clickup.com/14203750/f/dhev6-25873/O9A4O4DFF9771USJYV",
       "rent": "$2,835.00",
       "unit": "5G"
-    },
-    "2187 ryer avenue bronx ny||6c": {
-      "address": "2187 Ryer Avenue, Bronx, NY",
-      "apply_url": "https://forms.clickup.com/14203750/f/dhev6-29813/RGHX0HVCTHH02H5F4B",
-      "rent": "$2,835.00",
-      "unit": "6C"
     },
     "2187 ryer avenue bronx ny||6d": {
       "address": "2187 Ryer Avenue, Bronx, NY",
@@ -194,5 +194,5 @@
       "unit": "7A"
     }
   },
-  "updated_at": "2026-12-03T20:13:44.224154+00:00"
+  "updated_at": "2026-12-03T21:00:18.630734+00:00"
 }
