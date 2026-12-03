@@ -60,7 +60,6 @@
     "87-65 71st Street - Apt 6C - $1600 -",
     "89-10 150th Street Apt 803 - Apt 803 - $3982 -",
     "9-24 Main Ave - Apt 505 - $2915.95 -",
-    "914 47th St - Apt BA2 - $2599 -",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -",
     "94-50 45th Ave - Apt 2A - $2533.8 -",
     "947 Sheridan Ave - Apt 1D - $3128 -",
@@ -130,7 +129,6 @@
     "87-65 71st Street - Apt 6C - $1600 -": "recIjirrFuL1MG5iC",
     "89-10 150th Street Apt 803 - Apt 803 - $3982 -": "recISuGtp6OfPNat8",
     "9-24 Main Ave - Apt 505 - $2915.95 -": "recOQrJHUkNcVd53x",
-    "914 47th St - Apt BA2 - $2599 -": "receJoS9mZSYJzN7J",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -": "recL3cH6ZLzAu9V7O",
     "94-50 45th Ave - Apt 2A - $2533.8 -": "recZecdg4inJ9eECY",
     "947 Sheridan Ave - Apt 1D - $3128 -": "recsPrCPAboZUyWj7",
@@ -142,5 +140,5 @@
     "Williamsburg Apex - Apt 426 - $3105 -": "reccZcdCNJrg1ar1R"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-03T19:32:58.980504+00:00"
+  "updated_at": "2026-12-03T19:33:46.073593+00:00"
 }
