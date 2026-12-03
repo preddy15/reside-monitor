@@ -7,6 +7,7 @@
     "1047 Ogden Ave - Apt 5E - $2887.2 -",
     "106 Mt. Hope Place - Apt 3D - $2747.44 -",
     "111 Troutman Street - Apt 4B - $2400 -",
+    "115 Clifton Place - Apt 1A - $3095.85 -",
     "1169 Hoe Ave - Apt 4E - $3570.26 -",
     "1410 Vyse Ave - Apt 2D - $3221.84 -",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -",
@@ -75,6 +76,7 @@
     "1047 Ogden Ave - Apt 5E - $2887.2 -": "recHd2NjfepK1FKCE",
     "106 Mt. Hope Place - Apt 3D - $2747.44 -": "recX5UI8jXOGMGZBL",
     "111 Troutman Street - Apt 4B - $2400 -": "recHG9A6YDKLwNh9f",
+    "115 Clifton Place - Apt 1A - $3095.85 -": "rec5OLD6imOGI5rW1",
     "1169 Hoe Ave - Apt 4E - $3570.26 -": "recezVK2mCAW5PVa9",
     "1410 Vyse Ave - Apt 2D - $3221.84 -": "recBT5AW0uEdStEtz",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -": "recN9sJ60POwokBlF",
@@ -138,5 +140,5 @@
     "Douglass Street Apartments - Apt 8L - $3495 -": "recUrzXl68Pa7YphC"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-03T15:41:57.710577+00:00"
+  "updated_at": "2026-12-03T15:42:44.464939+00:00"
 }
