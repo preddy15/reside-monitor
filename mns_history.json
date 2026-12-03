@@ -11,7 +11,7 @@
       "first_seen": "2026-08-20T03:36:15.929478+00:00",
       "first_seen_source": "mns_history_migration",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T15:52:58.698638+00:00",
+      "last_seen": "2026-12-03T15:54:52.872596+00:00",
       "location": null,
       "removal_count": 0,
       "rent": "$2,653.00",
@@ -135,7 +135,7 @@
       "active": true,
       "address": "36-20 Steinway ST",
       "appearance_count": 1,
-      "bathrooms": "2",
+      "bathrooms": "1",
       "bedrooms": "2",
       "details": {
         "available_now": null,
@@ -149,7 +149,7 @@
       "first_seen": "2026-12-03T15:52:58.698638+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T15:52:58.698638+00:00",
+      "last_seen": "2026-12-03T15:54:52.872596+00:00",
       "location": {
         "borough": "Queens",
         "display_name": "36-20 STEINWAY STREET, Long Island City, NY, USA",
@@ -254,7 +254,7 @@
       "first_seen": "2026-08-20T03:36:15.929478+00:00",
       "first_seen_source": "mns_history_migration",
       "last_removed_at": "2026-10-01T13:56:40.055574+00:00",
-      "last_seen": "2026-12-03T15:52:58.698638+00:00",
+      "last_seen": "2026-12-03T15:54:52.872596+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "65 DUPONT STREET, Brooklyn, NY, USA",
@@ -289,7 +289,7 @@
       "first_seen": "2026-11-11T14:58:50.876781+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T15:52:58.698638+00:00",
+      "last_seen": "2026-12-03T15:54:52.872596+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "65 DUPONT STREET, Brooklyn, NY, USA",
@@ -344,7 +344,7 @@
       "first_seen": "2026-11-11T14:58:50.876781+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T15:52:58.698638+00:00",
+      "last_seen": "2026-12-03T15:54:52.872596+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "65 DUPONT STREET, Brooklyn, NY, USA",
@@ -432,6 +432,6 @@
       "url": "https://www.mns.com/details/240766/rental/tribeca/manhattan"
     }
   },
-  "updated_at": "2026-12-03T15:53:00.437432+00:00",
+  "updated_at": "2026-12-03T15:54:52.872798+00:00",
   "version": 1
 }
