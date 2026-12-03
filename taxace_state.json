@@ -37,6 +37,12 @@
       "rent": "$2,998.00",
       "unit": "515"
     },
+    "1952 anthony ave bronx ny||7d": {
+      "address": "1952 Anthony Ave, Bronx, NY",
+      "apply_url": "https://forms.clickup.com/14203750/f/dhev6-29913/SKJQOJTUJ5ZINC37JI",
+      "rent": "$2,850.00",
+      "unit": "7D"
+    },
     "2187 ryer ave bronx ny||4f": {
       "address": "2187 Ryer Ave, Bronx, NY",
       "apply_url": "https://forms.clickup.com/14203750/f/dhev6-27673/IH3LLEV4A4RUQDC4PP",
@@ -72,12 +78,6 @@
       "apply_url": "https://forms.clickup.com/14203750/f/dhev6-26233/M88WYNGMTKIXRPP1PE",
       "rent": "$3,187.00",
       "unit": "8A"
-    },
-    "22 milford street brooklyn ny||2g": {
-      "address": "22 Milford Street, Brooklyn, NY",
-      "apply_url": "https://forms.clickup.com/14203750/f/dhev6-27533/AEQ1G5AXRDQC2ZCNAR",
-      "rent": "$2,316.47",
-      "unit": "2G"
     },
     "2710 decatur ave brooklyn ny||ph2": {
       "address": "2710 Decatur Ave, Brooklyn, NY",
@@ -194,5 +194,5 @@
       "unit": "7A"
     }
   },
-  "updated_at": "2026-12-01T21:27:41.303896+00:00"
+  "updated_at": "2026-12-03T20:13:44.224154+00:00"
 }
