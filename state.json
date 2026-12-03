@@ -63,6 +63,7 @@
     "9-24 Main Ave - Apt 505 - $2915.95 -",
     "914 47th St - Apt BA2 - $2599 -",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -",
+    "94-50 45th Ave - Apt 2A - $2533.8 -",
     "947 Sheridan Ave - Apt 1D - $3128 -",
     "947 Sheridan Ave - Apt 2E - $3358.65 -",
     "959 Anderson Ave - Apt 7B - $3171.18 -",
@@ -133,6 +134,7 @@
     "9-24 Main Ave - Apt 505 - $2915.95 -": "recOQrJHUkNcVd53x",
     "914 47th St - Apt BA2 - $2599 -": "receJoS9mZSYJzN7J",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -": "recL3cH6ZLzAu9V7O",
+    "94-50 45th Ave - Apt 2A - $2533.8 -": "recZecdg4inJ9eECY",
     "947 Sheridan Ave - Apt 1D - $3128 -": "recsPrCPAboZUyWj7",
     "947 Sheridan Ave - Apt 2E - $3358.65 -": "recai6WaiOidpRXg5",
     "959 Anderson Ave - Apt 7B - $3171.18 -": "recE0PeQm9ZJ7js24",
@@ -142,5 +144,5 @@
     "Williamsburg Apex - Apt 426 - $3105 -": "reccZcdCNJrg1ar1R"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-03T17:27:45.768004+00:00"
+  "updated_at": "2026-12-03T18:02:18.986040+00:00"
 }
