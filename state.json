@@ -69,7 +69,8 @@
     "959 Anderson Ave - Apt 7B - $3171.18 -",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -",
     "Atlantic BK - OM - Apt 614 - $3345 -",
-    "Douglass Street Apartments - Apt 8L - $3495 -"
+    "Douglass Street Apartments - Apt 8L - $3495 -",
+    "Williamsburg Apex - Apt 426 - $3105 -"
   ],
   "project_record_ids": {
     "100 South 9 St - Apt 406 - $2999 -": "recPVAo3YKcG06iLD",
@@ -139,8 +140,9 @@
     "959 Anderson Ave - Apt 7B - $3171.18 -": "recE0PeQm9ZJ7js24",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -": "recwLikKsGtISsuMF",
     "Atlantic BK - OM - Apt 614 - $3345 -": "recrtSVHpb2hG0Q39",
-    "Douglass Street Apartments - Apt 8L - $3495 -": "recUrzXl68Pa7YphC"
+    "Douglass Street Apartments - Apt 8L - $3495 -": "recUrzXl68Pa7YphC",
+    "Williamsburg Apex - Apt 426 - $3105 -": "reccZcdCNJrg1ar1R"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-03T17:15:49.950082+00:00"
+  "updated_at": "2026-12-03T17:16:39.185780+00:00"
 }
