@@ -27,7 +27,6 @@
     "1975 Madison Ave - Apt 309 - $3300 -",
     "1975 Madison Ave - Apt 704 - $4230 -",
     "1975 Madison Ave - Apt 706 - $3995 -",
-    "1988 Anthony Ave - Apt 3D - $2710.33 -",
     "20 & 30 Halletts Point - Two 2 BRs - Apt - $3986 -",
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -",
@@ -98,7 +97,6 @@
     "1975 Madison Ave - Apt 309 - $3300 -": "recYbq33Kpp2IDgJ4",
     "1975 Madison Ave - Apt 704 - $4230 -": "receYAKSjTBL745A3",
     "1975 Madison Ave - Apt 706 - $3995 -": "recWhEnpwtEaNKFI1",
-    "1988 Anthony Ave - Apt 3D - $2710.33 -": "recSeAUrmlVhi1XtK",
     "20 & 30 Halletts Point - Two 2 BRs - Apt - $3986 -": "rec8QdL8gJOo0huZw",
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -": "recUTiWpz8HJjpCTj",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -": "rec2YNlD3E1WsRw8e",
@@ -144,5 +142,5 @@
     "Williamsburg Apex - Apt 426 - $3105 -": "reccZcdCNJrg1ar1R"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-03T17:16:39.185780+00:00"
+  "updated_at": "2026-12-03T17:27:45.768004+00:00"
 }
