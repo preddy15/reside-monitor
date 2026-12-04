@@ -1,12 +1,6 @@
 {
   "initialized": true,
   "listings": {
-    "103 liberty avenue brooklyn ny||5d": {
-      "address": "103 Liberty Avenue, Brooklyn, NY",
-      "apply_url": "https://forms.clickup.com/14203750/f/dhev6-29553/EQFFZIYUSXMAO80JO2",
-      "rent": "$2,951.00",
-      "unit": "5D"
-    },
     "1309 findlay ave bronx ny||2b": {
       "address": "1309 Findlay Ave, Bronx, NY",
       "apply_url": "https://forms.clickup.com/14203750/f/dhev6-27893/3TDX1Z8SBLW8WMNCP3",
@@ -121,6 +115,12 @@
       "rent": "$2,835.00",
       "unit": "1A"
     },
+    "950 ogden avenue bronx ny||2a": {
+      "address": "950 Ogden Avenue, Bronx, NY",
+      "apply_url": "https://forms.clickup.com/14203750/f/dhev6-30113/PT1S7N5D4I4C9UJD58",
+      "rent": "$2,951.00",
+      "unit": "2A"
+    },
     "962 bushwick avenue brooklyn ny||2a": {
       "address": "962 Bushwick Avenue, Brooklyn, NY",
       "apply_url": "https://forms.clickup.com/14203750/f/dhev6-21653/WUSCVUGYV4OZYTQYOM",
@@ -194,5 +194,5 @@
       "unit": "7A"
     }
   },
-  "updated_at": "2026-12-03T22:03:40.154322+00:00"
+  "updated_at": "2026-12-04T16:08:32.240117+00:00"
 }
