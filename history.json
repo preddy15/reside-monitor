@@ -41,7 +41,7 @@
       "first_seen": "2026-11-05T15:44:25.551292+00:00",
       "first_seen_source": "observed",
       "last_removed_at": "2026-11-25T20:02:24.356914+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Brooklyn",
@@ -471,7 +471,7 @@
       "first_seen": "2026-11-09T19:52:26.196810+00:00",
       "first_seen_source": "observed",
       "last_removed_at": "2026-11-10T20:29:18.456293+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Brooklyn",
@@ -503,7 +503,7 @@
       "first_seen": "2026-11-09T16:58:56.063118+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -591,7 +591,7 @@
       "first_seen": "2026-08-19T05:00:35.543499+00:00",
       "first_seen_source": "v5_history_migration",
       "last_removed_at": "2026-11-11T15:55:41.822784+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Bronx",
         "display_name": "106, Mount Hope Place, Tremont, The Bronx, Bronx County, New York, 10453, United States",
@@ -692,7 +692,7 @@
       "first_seen": "2026-11-30T18:41:29.212284+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Brooklyn",
@@ -928,7 +928,7 @@
       "first_seen": "2026-11-23T20:00:16.736951+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -1874,7 +1874,7 @@
       "first_seen": "2026-10-21T15:28:01.591978+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -1985,7 +1985,7 @@
       "first_seen": "2026-08-19T05:00:35.543499+00:00",
       "first_seen_source": "v5_history_migration",
       "last_removed_at": "2026-08-29T18:56:23.256654+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Manhattan",
         "display_name": "1440, Amsterdam Avenue, Manhattanville, Manhattan Community Board 9, Manhattan, New York County, New York, 10027, United States",
@@ -2008,7 +2008,7 @@
       "first_seen": "2026-08-19T05:00:35.543499+00:00",
       "first_seen_source": "v5_history_migration",
       "last_removed_at": "2026-09-30T10:08:20.658138+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Manhattan",
         "display_name": "1440, Amsterdam Avenue, Manhattanville, Manhattan Community Board 9, Manhattan, New York County, New York, 10027, United States",
@@ -2031,7 +2031,7 @@
       "first_seen": "2026-08-19T05:00:35.543499+00:00",
       "first_seen_source": "v5_history_migration",
       "last_removed_at": "2026-08-29T18:56:23.256654+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Manhattan",
         "display_name": "1440, Amsterdam Avenue, Manhattanville, Manhattan Community Board 9, Manhattan, New York County, New York, 10027, United States",
@@ -2054,7 +2054,7 @@
       "first_seen": "2026-08-19T05:00:35.543499+00:00",
       "first_seen_source": "v5_history_migration",
       "last_removed_at": "2026-08-29T18:56:23.256654+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Manhattan",
         "display_name": "1440, Amsterdam Avenue, Manhattanville, Manhattan Community Board 9, Manhattan, New York County, New York, 10027, United States",
@@ -2109,7 +2109,7 @@
       "first_seen": "2026-09-24T19:30:57.046274+00:00",
       "first_seen_source": "observed",
       "last_removed_at": "2026-09-24T20:02:31.167911+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Brooklyn",
@@ -2339,7 +2339,7 @@
       "first_seen": "2026-08-20T20:58:31.598649+00:00",
       "first_seen_source": "observed",
       "last_removed_at": "2026-11-26T16:12:05.374384+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Bronx",
         "display_name": "1484, Watson Avenue, The Bronx, Bronx County, New York, 10472, United States",
@@ -2595,7 +2595,7 @@
       "first_seen": "2026-10-26T14:36:14.218328+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Brooklyn",
@@ -2659,7 +2659,7 @@
       "first_seen": "2026-09-15T16:40:34.314975+00:00",
       "first_seen_source": "observed",
       "last_removed_at": "2026-11-04T15:39:11.801174+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Brooklyn",
@@ -2683,7 +2683,7 @@
       "first_seen": "2026-11-24T19:07:44.910625+00:00",
       "first_seen_source": "observed",
       "last_removed_at": "2026-11-24T19:44:30.557907+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Brooklyn",
@@ -2731,7 +2731,7 @@
       "first_seen": "2026-11-26T18:16:50.464807+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Brooklyn",
@@ -2755,7 +2755,7 @@
       "first_seen": "2026-11-26T16:37:55.292309+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "1613 BROOKLYN AVENUE, Brooklyn, NY, USA",
@@ -2872,7 +2872,7 @@
       "first_seen": "2026-12-02T15:30:43.518110+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -2928,7 +2928,7 @@
       "first_seen": "2026-11-02T18:20:49.978751+00:00",
       "first_seen_source": "observed",
       "last_removed_at": "2026-11-16T20:36:17.663477+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -3149,7 +3149,7 @@
       "first_seen": "2026-11-03T16:31:39.588294+00:00",
       "first_seen_source": "observed",
       "last_removed_at": "2026-11-25T20:02:24.356914+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Brooklyn",
@@ -3428,7 +3428,7 @@
       "first_seen": "2026-11-12T16:59:41.472309+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Manhattan",
@@ -3460,7 +3460,7 @@
       "first_seen": "2026-11-16T19:00:41.970738+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Manhattan",
@@ -3484,7 +3484,7 @@
       "first_seen": "2026-11-16T19:00:41.970738+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Manhattan",
@@ -3508,7 +3508,7 @@
       "first_seen": "2026-11-11T18:38:06.884249+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Manhattan",
@@ -3772,7 +3772,7 @@
       "first_seen": "2026-08-19T05:00:35.543499+00:00",
       "first_seen_source": "v5_history_migration",
       "last_removed_at": "2026-08-29T18:56:23.256654+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": null,
       "raw": "20 & 30 Halletts Point - Two 2 BRs - Apt - $3986 -",
       "removal_count": 2,
@@ -3828,7 +3828,7 @@
       "first_seen": "2026-11-04T16:19:14.091731+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -4009,7 +4009,7 @@
       "first_seen": "2026-12-03T15:41:46.489180+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Bronx",
         "display_name": "2067, Anthony Avenue, Tremont, The Bronx, Bronx County, New York, 10457, United States",
@@ -4134,7 +4134,7 @@
       "first_seen": "2026-10-12T15:03:58.776467+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -4166,7 +4166,7 @@
       "first_seen": "2026-11-30T16:03:08.213165+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Bronx",
         "display_name": "2072, Anthony Avenue, Tremont, The Bronx, Bronx County, New York, 10457, United States",
@@ -4339,7 +4339,7 @@
       "first_seen": "2026-11-03T16:27:12.005934+00:00",
       "first_seen_source": "observed",
       "last_removed_at": "2026-11-12T19:37:43.604985+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -4471,7 +4471,7 @@
       "first_seen": "2026-10-19T20:08:16.248375+00:00",
       "first_seen_source": "observed",
       "last_removed_at": "2026-10-27T18:52:19.226043+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Brooklyn",
@@ -4709,7 +4709,7 @@
       "first_seen": "2026-11-23T20:41:54.764059+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -5035,7 +5035,7 @@
       "first_seen": "2026-11-27T14:44:01.236218+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -5099,7 +5099,7 @@
       "first_seen": "2026-12-02T19:29:48.577961+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -5203,7 +5203,7 @@
       "first_seen": "2026-11-05T17:26:26.608148+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -5444,7 +5444,7 @@
       "first_seen": "2026-09-24T19:45:40.688716+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Queens",
         "display_name": "25-01, Queens Plaza North, Court Square, Long Island City, Queens, Queens County, New York, 11101, United States",
@@ -5490,7 +5490,7 @@
       "first_seen": "2026-09-24T16:01:32.999533+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Queens",
         "display_name": "25-01, Queens Plaza North, Court Square, Long Island City, Queens, Queens County, New York, 11101, United States",
@@ -5513,7 +5513,7 @@
       "first_seen": "2026-11-26T15:59:56.895135+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Queens",
         "display_name": "25-01 QUEENS PLAZA NORTH, Long Island City, NY, USA",
@@ -5559,7 +5559,7 @@
       "first_seen": "2026-11-26T16:03:24.509735+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Queens",
         "display_name": "25-01 QUEENS PLAZA NORTH, Long Island City, NY, USA",
@@ -5659,7 +5659,7 @@
       "first_seen": "2026-12-01T17:08:20.556177+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Manhattan",
         "display_name": "25 Water Street, 115, Broad Street, Whitehall, Manhattan, New York County, New York, 10004, United States",
@@ -5846,7 +5846,7 @@
       "first_seen": "2026-11-10T21:05:55.248338+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Manhattan",
@@ -6219,7 +6219,7 @@
       "first_seen": "2026-09-03T15:41:25.065438+00:00",
       "first_seen_source": "observed",
       "last_removed_at": "2026-11-11T19:49:57.753140+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Queens",
@@ -7095,7 +7095,7 @@
       "first_seen": "2026-11-17T16:32:16.029261+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Queens",
@@ -7119,7 +7119,7 @@
       "first_seen": "2026-11-26T20:30:17.817403+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Brooklyn",
@@ -7339,7 +7339,7 @@
       "first_seen": "2026-08-20T15:28:55.765232+00:00",
       "first_seen_source": "observed",
       "last_removed_at": "2026-11-19T16:13:15.221468+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "346, Kent Avenue, Brooklyn, Kings County, New York, 11249, United States",
@@ -7622,7 +7622,7 @@
       "first_seen": "2026-11-17T19:45:57.451276+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -7646,7 +7646,7 @@
       "first_seen": "2026-10-12T15:05:05.493919+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Brooklyn",
@@ -8766,7 +8766,7 @@
       "first_seen": "2026-11-26T15:34:10.536989+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -8965,7 +8965,7 @@
       "first_seen": "2026-11-17T19:44:18.388136+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -9496,7 +9496,7 @@
       "first_seen": "2026-11-16T19:56:12.261360+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Queens",
         "display_name": "72-01 QUEENS BOULEVARD, Woodside, NY, USA",
@@ -9519,7 +9519,7 @@
       "first_seen": "2026-11-25T18:04:19.718722+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Queens",
         "display_name": "72-01 QUEENS BOULEVARD, Woodside, NY, USA",
@@ -9542,7 +9542,7 @@
       "first_seen": "2026-11-25T22:23:59.272098+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": null,
       "raw": "731-729 E 32nd Street Brooklyn, NY 11210 - Apt 5 - $2648.89 -",
       "removal_count": 0,
@@ -9606,7 +9606,7 @@
       "first_seen": "2026-10-22T19:39:25.524239+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -9653,7 +9653,7 @@
       "first_seen": "2026-11-30T15:56:38.579046+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -9979,7 +9979,7 @@
       "first_seen": "2026-11-26T16:59:20.071254+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": null,
       "raw": "87-65 71st Street - Apt 6C - $1600 -",
       "removal_count": 0,
@@ -10268,7 +10268,7 @@
       "first_seen": "2026-11-23T14:59:54.012292+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Queens",
@@ -10346,7 +10346,7 @@
       "first_seen": "2026-12-02T16:47:08.498573+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Queens",
         "display_name": "9-24, Main Avenue, Astoria, Queens, Queens County, New York, 11102, United States",
@@ -10425,7 +10425,7 @@
       "first_seen": "2026-09-09T15:01:47.575584+00:00",
       "first_seen_source": "observed",
       "last_removed_at": "2026-09-14T17:36:57.711828+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Queens",
@@ -10625,7 +10625,7 @@
       "first_seen": "2026-12-03T18:02:05.876453+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Queens",
@@ -10673,14 +10673,14 @@
       "unit": "1B"
     },
     "947 sheridan ave apt 3c||3c": {
-      "active": false,
+      "active": true,
       "address": "947 Sheridan Ave. Apt. 3C",
       "airtable_record_id": "recdgxlD1ca2pnbqF",
-      "appearance_count": 4,
+      "appearance_count": 5,
       "first_seen": "2026-08-19T05:00:35.543499+00:00",
       "first_seen_source": "v5_history_migration",
       "last_removed_at": "2026-11-30T21:50:25.854861+00:00",
-      "last_seen": "2026-11-30T21:49:37.753454+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -10704,7 +10704,7 @@
       "first_seen": "2026-10-06T17:39:13.547870+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -10736,7 +10736,7 @@
       "first_seen": "2026-11-25T19:30:25.072299+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -10893,7 +10893,7 @@
       "first_seen": "2026-10-26T15:35:51.152053+00:00",
       "first_seen_source": "observed",
       "last_removed_at": "2026-10-26T15:38:57.026405+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "ambiguity_checked": true,
         "borough": "Bronx",
@@ -11099,7 +11099,7 @@
       "first_seen": "2026-11-02T17:48:00.914631+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "Atlantic Avenue–Barclays Center, Times Plaza, Brooklyn, Kings County, New York, 11243, United States",
@@ -11122,7 +11122,7 @@
       "first_seen": "2026-11-02T17:48:00.914631+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "Atlantic Avenue–Barclays Center, Times Plaza, Brooklyn, Kings County, New York, 11243, United States",
@@ -11176,7 +11176,7 @@
       "first_seen": "2026-08-19T05:00:35.543499+00:00",
       "first_seen_source": "v5_history_migration",
       "last_removed_at": "2026-11-25T20:00:30.964492+00:00",
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": null,
       "raw": "Douglass Street Apartments - Apt 8L - $3495 -",
       "removal_count": 3,
@@ -11580,7 +11580,7 @@
       "first_seen": "2026-12-03T17:16:32.008357+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-03T19:33:46.072214+00:00",
+      "last_seen": "2026-12-04T15:47:55.266296+00:00",
       "location": null,
       "raw": "Williamsburg Apex - Apt 426 - $3105 -",
       "removal_count": 0,
@@ -11613,6 +11613,6 @@
       "unit": "437"
     }
   },
-  "updated_at": "2026-12-03T19:33:46.073918+00:00",
+  "updated_at": "2026-12-04T15:48:05.834297+00:00",
   "version": 1
 }

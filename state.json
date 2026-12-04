@@ -64,6 +64,7 @@
     "94-50 45th Ave - Apt 2A - $2533.8 -",
     "947 Sheridan Ave - Apt 1D - $3128 -",
     "947 Sheridan Ave - Apt 2E - $3358.65 -",
+    "947 Sheridan Ave. Apt. 3C - Apt 3C - $3221.84 -",
     "959 Anderson Ave - Apt 7B - $3171.18 -",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -",
     "Atlantic BK - OM - Apt 614 - $3345 -",
@@ -133,6 +134,7 @@
     "94-50 45th Ave - Apt 2A - $2533.8 -": "recZecdg4inJ9eECY",
     "947 Sheridan Ave - Apt 1D - $3128 -": "recsPrCPAboZUyWj7",
     "947 Sheridan Ave - Apt 2E - $3358.65 -": "recai6WaiOidpRXg5",
+    "947 Sheridan Ave. Apt. 3C - Apt 3C - $3221.84 -": "recdgxlD1ca2pnbqF",
     "959 Anderson Ave - Apt 7B - $3171.18 -": "recE0PeQm9ZJ7js24",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -": "recwLikKsGtISsuMF",
     "Atlantic BK - OM - Apt 614 - $3345 -": "recrtSVHpb2hG0Q39",
@@ -140,5 +142,5 @@
     "Williamsburg Apex - Apt 426 - $3105 -": "reccZcdCNJrg1ar1R"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-03T19:33:46.073593+00:00"
+  "updated_at": "2026-12-04T15:48:05.833742+00:00"
 }
