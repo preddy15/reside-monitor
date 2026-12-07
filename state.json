@@ -27,7 +27,6 @@
     "1975 Madison Ave - Apt 309 - $3300 -",
     "1975 Madison Ave - Apt 704 - $4230 -",
     "1975 Madison Ave - Apt 706 - $3995 -",
-    "20 & 30 Halletts Point - Two 2 BRs - Apt - $3986 -",
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -",
     "2072 Anthony Ave - Apt 6I - $3037.47 -",
@@ -44,7 +43,6 @@
     "25-01 Queens Plaza North - Apt 623 - $3500 -",
     "25-01 Queens Plaza North - Apt 806 - $3653 -",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -",
-    "26-04 Jackson Ave - Apt 4E - $3088 -",
     "32-53 101 St - Apt 2D - $2878.85 -",
     "321 Franklin Ave - Apt 4B - $3963 -",
     "346 Kent Ave - Apt 3403 - $2832 -",
@@ -68,8 +66,7 @@
     "959 Anderson Ave - Apt 7B - $3171.18 -",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -",
     "Atlantic BK - OM - Apt 614 - $3345 -",
-    "Douglass Street Apartments - Apt 8L - $3495 -",
-    "Williamsburg Apex - Apt 426 - $3105 -"
+    "Douglass Street Apartments - Apt 8L - $3495 -"
   ],
   "project_record_ids": {
     "100 South 9 St - Apt 406 - $2999 -": "recPVAo3YKcG06iLD",
@@ -97,7 +94,6 @@
     "1975 Madison Ave - Apt 309 - $3300 -": "recYbq33Kpp2IDgJ4",
     "1975 Madison Ave - Apt 704 - $4230 -": "receYAKSjTBL745A3",
     "1975 Madison Ave - Apt 706 - $3995 -": "recWhEnpwtEaNKFI1",
-    "20 & 30 Halletts Point - Two 2 BRs - Apt - $3986 -": "rec8QdL8gJOo0huZw",
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -": "recUTiWpz8HJjpCTj",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -": "rec2YNlD3E1WsRw8e",
     "2072 Anthony Ave - Apt 6I - $3037.47 -": "recqHoPOQboy3J40q",
@@ -114,7 +110,6 @@
     "25-01 Queens Plaza North - Apt 623 - $3500 -": "recacNVHPf8gbQRvq",
     "25-01 Queens Plaza North - Apt 806 - $3653 -": "recdTq3SZinFRrrtG",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -": "reczcZDsaGNexFaW5",
-    "26-04 Jackson Ave - Apt 4E - $3088 -": "rec3I0jXbpYAyxTFF",
     "32-53 101 St - Apt 2D - $2878.85 -": "recovkBpWzE4XkZqJ",
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
     "346 Kent Ave - Apt 3403 - $2832 -": "recJDQfQoDwAR6qI6",
@@ -138,9 +133,8 @@
     "959 Anderson Ave - Apt 7B - $3171.18 -": "recE0PeQm9ZJ7js24",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -": "recwLikKsGtISsuMF",
     "Atlantic BK - OM - Apt 614 - $3345 -": "recrtSVHpb2hG0Q39",
-    "Douglass Street Apartments - Apt 8L - $3495 -": "recUrzXl68Pa7YphC",
-    "Williamsburg Apex - Apt 426 - $3105 -": "reccZcdCNJrg1ar1R"
+    "Douglass Street Apartments - Apt 8L - $3495 -": "recUrzXl68Pa7YphC"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-04T15:48:05.833742+00:00"
+  "updated_at": "2026-12-07T14:32:49.015356+00:00"
 }
