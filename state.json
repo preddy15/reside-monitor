@@ -34,6 +34,7 @@
     "217 Eckford Street - 301 - Apt 301 - $3423 -",
     "2189 Arthur Ave - Apt 1A - $3375.11 -",
     "234 East 203 Street - Apt 4C - $2890 -",
+    "234 East 203 Street - Apt 5D - $2890 -",
     "237 Ralph Ave - Apt 3A - $2994.89 -",
     "2422 Lyvere Street - Apt 2C - $3374.31 -",
     "25 Legion St - Apt 1A - $3756.78 -",
@@ -100,6 +101,7 @@
     "217 Eckford Street - 301 - Apt 301 - $3423 -": "recErh72Vv2QEAX0m",
     "2189 Arthur Ave - Apt 1A - $3375.11 -": "recH8VC3sk2SO7gtq",
     "234 East 203 Street - Apt 4C - $2890 -": "recD1RrQcaxaBh1D1",
+    "234 East 203 Street - Apt 5D - $2890 -": "recmQt0FGlhaYIHNS",
     "237 Ralph Ave - Apt 3A - $2994.89 -": "recqTApZEXzR9ssnC",
     "2422 Lyvere Street - Apt 2C - $3374.31 -": "recPSh1xOWbklXlZS",
     "25 Legion St - Apt 1A - $3756.78 -": "rec0SXUM4gqZ6SyhU",
@@ -134,5 +136,5 @@
     "Douglass Street Apartments - Apt 8L - $3495 -": "recUrzXl68Pa7YphC"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-07T15:40:02.680981+00:00"
+  "updated_at": "2026-12-07T16:00:26.706352+00:00"
 }
