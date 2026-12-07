@@ -68,7 +68,11 @@
     "959 Anderson Ave - Apt 7B - $3171.18 -",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -",
     "Atlantic BK - OM - Apt 614 - $3345 -",
-    "Douglass Street Apartments - Apt 8L - $3495 -"
+    "Douglass Street Apartments - Apt 8L - $3495 -",
+    "The Lois - Apt 208 - $2400.33 -",
+    "The Lois - Apt 235 - $2253.18 -",
+    "The Lois - Apt 433 - $2717.75 -",
+    "The Lois - Apt 506 - $2402.01 -"
   ],
   "project_record_ids": {
     "100 South 9 St - Apt 406 - $2999 -": "recPVAo3YKcG06iLD",
@@ -137,8 +141,12 @@
     "959 Anderson Ave - Apt 7B - $3171.18 -": "recE0PeQm9ZJ7js24",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -": "recwLikKsGtISsuMF",
     "Atlantic BK - OM - Apt 614 - $3345 -": "recrtSVHpb2hG0Q39",
-    "Douglass Street Apartments - Apt 8L - $3495 -": "recUrzXl68Pa7YphC"
+    "Douglass Street Apartments - Apt 8L - $3495 -": "recUrzXl68Pa7YphC",
+    "The Lois - Apt 208 - $2400.33 -": "rec2WPWErak27X02w",
+    "The Lois - Apt 235 - $2253.18 -": "recvShlFZXoysaPDW",
+    "The Lois - Apt 433 - $2717.75 -": "recCqlgAAq5L3mWbr",
+    "The Lois - Apt 506 - $2402.01 -": "rec9upbAmUFX7PGtU"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-07T16:06:11.249222+00:00"
+  "updated_at": "2026-12-07T18:41:38.401598+00:00"
 }
