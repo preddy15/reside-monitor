@@ -232,6 +232,14 @@
       "units_count": 1,
       "url": "https://mgnyconsulting.com/listing/320-east-mosholu-parkway-south/"
     },
+    "https://mgnyconsulting.com/listing/445-gerard-avenue-apartments": {
+      "address": "445 Gerard Avenue Apartments 445 Gerard Ave, Bronx, NY 10451",
+      "income_range": "$95,452 - $198,510",
+      "tiers": {},
+      "title": "445 Gerard Avenue Apartments",
+      "units_count": 1,
+      "url": "https://mgnyconsulting.com/listing/445-gerard-avenue-apartments/"
+    },
     "https://mgnyconsulting.com/listing/865-rogers-avenue": {
       "address": null,
       "income_range": "$80,289 - $176,410",
@@ -411,5 +419,5 @@
     }
   },
   "initialized": true,
-  "updated_at": "2026-12-04T17:30:54.000384+00:00"
+  "updated_at": "2026-12-07T15:29:59.321144+00:00"
 }
