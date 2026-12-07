@@ -38,6 +38,7 @@
     "237 Ralph Ave - Apt 3A - $2994.89 -",
     "2422 Lyvere Street - Apt 2C - $3374.31 -",
     "25 Legion St - Apt 1A - $3756.78 -",
+    "25-01 Queens Plaza North - Apt 306 - $3400 -",
     "25-01 Queens Plaza North - Apt 325 - $3299 -",
     "25-01 Queens Plaza North - Apt 619 - $3500 -",
     "25-01 Queens Plaza North - Apt 623 - $3500 -",
@@ -105,6 +106,7 @@
     "237 Ralph Ave - Apt 3A - $2994.89 -": "recqTApZEXzR9ssnC",
     "2422 Lyvere Street - Apt 2C - $3374.31 -": "recPSh1xOWbklXlZS",
     "25 Legion St - Apt 1A - $3756.78 -": "rec0SXUM4gqZ6SyhU",
+    "25-01 Queens Plaza North - Apt 306 - $3400 -": "recfwf4iysU7WqWNn",
     "25-01 Queens Plaza North - Apt 325 - $3299 -": "rec8O2b4OoYtYR69e",
     "25-01 Queens Plaza North - Apt 619 - $3500 -": "recK2qoBO5YdBqj7d",
     "25-01 Queens Plaza North - Apt 623 - $3500 -": "recacNVHPf8gbQRvq",
@@ -136,5 +138,5 @@
     "Douglass Street Apartments - Apt 8L - $3495 -": "recUrzXl68Pa7YphC"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-07T16:00:26.706352+00:00"
+  "updated_at": "2026-12-07T16:03:41.196075+00:00"
 }
