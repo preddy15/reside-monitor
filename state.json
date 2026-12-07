@@ -45,6 +45,7 @@
     "25-01 Queens Plaza North - Apt 802 - $3653 -",
     "25-01 Queens Plaza North - Apt 806 - $3653 -",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -",
+    "312 Broadway - Apt 3E - $2251 -",
     "32-53 101 St - Apt 2D - $2878.85 -",
     "321 Franklin Ave - Apt 4B - $3963 -",
     "346 Kent Ave - Apt 3403 - $2832 -",
@@ -118,6 +119,7 @@
     "25-01 Queens Plaza North - Apt 802 - $3653 -": "recB66zpK9T1Ee2vX",
     "25-01 Queens Plaza North - Apt 806 - $3653 -": "recdTq3SZinFRrrtG",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -": "reczcZDsaGNexFaW5",
+    "312 Broadway - Apt 3E - $2251 -": "recwrDS9tORbTMuhG",
     "32-53 101 St - Apt 2D - $2878.85 -": "recovkBpWzE4XkZqJ",
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
     "346 Kent Ave - Apt 3403 - $2832 -": "recJDQfQoDwAR6qI6",
@@ -148,5 +150,5 @@
     "The Lois - Apt 506 - $2402.01 -": "rec9upbAmUFX7PGtU"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-07T18:41:38.401598+00:00"
+  "updated_at": "2026-12-07T18:53:10.518179+00:00"
 }
