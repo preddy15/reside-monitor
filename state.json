@@ -24,7 +24,6 @@
     "1694 Nelson Street - Apt 2B - $3161.07 -",
     "1730 Bedford Ave - Apt 605 - $2515 -",
     "1975 Madison - Apt 104 - $3300 -",
-    "1975 Madison Ave - Apt 309 - $3300 -",
     "1975 Madison Ave - Apt 704 - $4230 -",
     "1975 Madison Ave - Apt 706 - $3995 -",
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -",
@@ -100,7 +99,6 @@
     "1694 Nelson Street - Apt 2B - $3161.07 -": "recVvBZ23LnFrxlx6",
     "1730 Bedford Ave - Apt 605 - $2515 -": "recA4Bhz0dMoOPfYt",
     "1975 Madison - Apt 104 - $3300 -": "reciqpPUO1grN6fKi",
-    "1975 Madison Ave - Apt 309 - $3300 -": "recYbq33Kpp2IDgJ4",
     "1975 Madison Ave - Apt 704 - $4230 -": "receYAKSjTBL745A3",
     "1975 Madison Ave - Apt 706 - $3995 -": "recWhEnpwtEaNKFI1",
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -": "recUTiWpz8HJjpCTj",
@@ -154,5 +152,5 @@
     "Williamsburg Apex - Apt 437 - $3416.51 -": "recjNHyp0IDz8ZHHG"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-08T18:34:28.034861+00:00"
+  "updated_at": "2026-12-08T18:38:17.651628+00:00"
 }
