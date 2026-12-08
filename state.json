@@ -8,7 +8,6 @@
     "106 Mt. Hope Place - Apt 3D - $2747.44 -",
     "111 Troutman Street - Apt 4B - $2400 -",
     "1169 Hoe Ave - Apt 4E - $3570.26 -",
-    "1258 Shakespeare - Apt 205 - $3094.54 -",
     "137-20 Colden Street - Apt 2N - $2855 -",
     "1410 Vyse Ave - Apt 2D - $3221.84 -",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -",
@@ -88,7 +87,6 @@
     "106 Mt. Hope Place - Apt 3D - $2747.44 -": "recX5UI8jXOGMGZBL",
     "111 Troutman Street - Apt 4B - $2400 -": "recHG9A6YDKLwNh9f",
     "1169 Hoe Ave - Apt 4E - $3570.26 -": "recezVK2mCAW5PVa9",
-    "1258 Shakespeare - Apt 205 - $3094.54 -": "recjs3PzSmcfvTVm3",
     "137-20 Colden Street - Apt 2N - $2855 -": "recM20rige7e60u2p",
     "1410 Vyse Ave - Apt 2D - $3221.84 -": "recBT5AW0uEdStEtz",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -": "recN9sJ60POwokBlF",
@@ -162,5 +160,5 @@
     "Williamsburg Apex - Apt 437 - $3416.51 -": "recjNHyp0IDz8ZHHG"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-08T17:30:03.202287+00:00"
+  "updated_at": "2026-12-08T17:32:17.659816+00:00"
 }
