@@ -68,10 +68,7 @@
     "9-24 Main Ave - Apt 505 - $2915.95 -",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -",
     "94-50 45th Ave - Apt 2A - $2533.8 -",
-    "947 Sheridan Ave - Apt 1D - $3128 -",
     "947 Sheridan Ave - Apt 2E - $3358.65 -",
-    "947 Sheridan Ave. Apt. 3C - Apt 3C - $3221.84 -",
-    "959 Anderson Ave - Apt 7B - $3171.18 -",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -",
     "Atlantic BK - OM - Apt 614 - $3345 -",
     "Douglass Street Apartments - Apt 8L - $3495 -",
@@ -148,10 +145,7 @@
     "9-24 Main Ave - Apt 505 - $2915.95 -": "recOQrJHUkNcVd53x",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -": "recL3cH6ZLzAu9V7O",
     "94-50 45th Ave - Apt 2A - $2533.8 -": "recZecdg4inJ9eECY",
-    "947 Sheridan Ave - Apt 1D - $3128 -": "recsPrCPAboZUyWj7",
     "947 Sheridan Ave - Apt 2E - $3358.65 -": "recai6WaiOidpRXg5",
-    "947 Sheridan Ave. Apt. 3C - Apt 3C - $3221.84 -": "recdgxlD1ca2pnbqF",
-    "959 Anderson Ave - Apt 7B - $3171.18 -": "recE0PeQm9ZJ7js24",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -": "recwLikKsGtISsuMF",
     "Atlantic BK - OM - Apt 614 - $3345 -": "recrtSVHpb2hG0Q39",
     "Douglass Street Apartments - Apt 8L - $3495 -": "recUrzXl68Pa7YphC",
@@ -162,5 +156,5 @@
     "Williamsburg Apex - Apt 437 - $3416.51 -": "recjNHyp0IDz8ZHHG"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-08T18:16:12.108191+00:00"
+  "updated_at": "2026-12-08T18:33:52.049767+00:00"
 }
