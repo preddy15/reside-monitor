@@ -8,6 +8,14 @@
       "units_count": 1,
       "url": "https://mgnyconsulting.com/listing/111-willoughby-street/"
     },
+    "https://mgnyconsulting.com/listing/1215-fulton-street-aka-12-halsey-street": {
+      "address": null,
+      "income_range": "$126,583 - $198,510",
+      "tiers": {},
+      "title": "1215 Fulton Street aka 12 Halsey Street",
+      "units_count": 3,
+      "url": "https://mgnyconsulting.com/listing/1215-fulton-street-aka-12-halsey-street/"
+    },
     "https://mgnyconsulting.com/listing/1295-rodman-place-apartments": {
       "address": "1295 Rodman Place Apartments 1295 Rodman Place, Bronx, NY 10460",
       "income_range": "$110,675 - $198,510",
@@ -144,14 +152,6 @@
       "title": "2008 Crotona Avenue",
       "units_count": 1,
       "url": "https://mgnyconsulting.com/listing/2008-crotona-avenue/"
-    },
-    "https://mgnyconsulting.com/listing/2164-hughes-avenue-apartments": {
-      "address": "2164 Hughes Avenue Apartments 2164 Hughes Avenue, Bronx, NY 10457",
-      "income_range": "$98,572 - $238,160",
-      "tiers": {},
-      "title": "2164 Hughes Avenue Apartments",
-      "units_count": 1,
-      "url": "https://mgnyconsulting.com/listing/2164-hughes-avenue-apartments/"
     },
     "https://mgnyconsulting.com/listing/2180-arthur-avenue": {
       "address": "2180 Arthur Avenue 2180 Arthur Avenue, Bronx, NY 10457",
@@ -507,5 +507,5 @@
     }
   },
   "initialized": true,
-  "updated_at": "2026-12-08T20:40:59.724567+00:00"
+  "updated_at": "2026-12-08T20:46:43.801491+00:00"
 }
