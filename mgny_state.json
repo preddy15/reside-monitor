@@ -8,14 +8,6 @@
       "units_count": 1,
       "url": "https://mgnyconsulting.com/listing/111-willoughby-street/"
     },
-    "https://mgnyconsulting.com/listing/1215-fulton-street-aka-12-halsey-street": {
-      "address": null,
-      "income_range": "$126,583 - $198,510",
-      "tiers": {},
-      "title": "1215 Fulton Street aka 12 Halsey Street",
-      "units_count": 3,
-      "url": "https://mgnyconsulting.com/listing/1215-fulton-street-aka-12-halsey-street/"
-    },
     "https://mgnyconsulting.com/listing/1295-rodman-place-apartments": {
       "address": "1295 Rodman Place Apartments 1295 Rodman Place, Bronx, NY 10460",
       "income_range": "$110,675 - $198,510",
@@ -478,5 +470,5 @@
     }
   },
   "initialized": true,
-  "updated_at": "2026-12-08T20:37:11.505492+00:00"
+  "updated_at": "2026-12-08T20:38:29.743138+00:00"
 }
