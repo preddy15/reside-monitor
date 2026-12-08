@@ -48,7 +48,6 @@
     "25-01 Queens Plaza North - Apt 802 - $3653 -",
     "25-01 Queens Plaza North - Apt 806 - $3653 -",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -",
-    "3 West 128th Street - Apt 4A - $2495.56 -",
     "312 Broadway - Apt 3E - $2251 -",
     "32-53 101 St - Apt 2D - $2878.85 -",
     "321 Franklin Ave - Apt 4B - $3963 -",
@@ -75,8 +74,7 @@
     "The Lois - Apt 208 - $2400.33 -",
     "The Lois - Apt 235 - $2253.18 -",
     "The Lois - Apt 433 - $2717.75 -",
-    "The Lois - Apt 506 - $2402.01 -",
-    "Williamsburg Apex - Apt 437 - $3416.51 -"
+    "The Lois - Apt 506 - $2402.01 -"
   ],
   "project_record_ids": {
     "100 South 9 St - Apt 406 - $2999 -": "recPVAo3YKcG06iLD",
@@ -125,7 +123,6 @@
     "25-01 Queens Plaza North - Apt 802 - $3653 -": "recB66zpK9T1Ee2vX",
     "25-01 Queens Plaza North - Apt 806 - $3653 -": "recdTq3SZinFRrrtG",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -": "reczcZDsaGNexFaW5",
-    "3 West 128th Street - Apt 4A - $2495.56 -": "recY2bNr2OdeHCXnm",
     "312 Broadway - Apt 3E - $2251 -": "recwrDS9tORbTMuhG",
     "32-53 101 St - Apt 2D - $2878.85 -": "recovkBpWzE4XkZqJ",
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
@@ -152,9 +149,8 @@
     "The Lois - Apt 208 - $2400.33 -": "rec2WPWErak27X02w",
     "The Lois - Apt 235 - $2253.18 -": "recvShlFZXoysaPDW",
     "The Lois - Apt 433 - $2717.75 -": "recCqlgAAq5L3mWbr",
-    "The Lois - Apt 506 - $2402.01 -": "rec9upbAmUFX7PGtU",
-    "Williamsburg Apex - Apt 437 - $3416.51 -": "recjNHyp0IDz8ZHHG"
+    "The Lois - Apt 506 - $2402.01 -": "rec9upbAmUFX7PGtU"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-08T20:22:24.308339+00:00"
+  "updated_at": "2026-12-08T20:39:28.003783+00:00"
 }
