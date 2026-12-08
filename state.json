@@ -8,6 +8,7 @@
     "106 Mt. Hope Place - Apt 3D - $2747.44 -",
     "111 Troutman Street - Apt 4B - $2400 -",
     "1169 Hoe Ave - Apt 4E - $3570.26 -",
+    "137-20 Colden Street - Apt 2N - $2855 -",
     "1410 Vyse Ave - Apt 2D - $3221.84 -",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -",
     "1440 Amsterdam Avenue - Apt 702 - $3195 -",
@@ -33,6 +34,7 @@
     "2136 Honeywell - Apt 7A - $3883 -",
     "217 Eckford Street - 301 - Apt 301 - $3423 -",
     "2189 Arthur Ave - Apt 1A - $3375.11 -",
+    "2203 Clarendon Rd - Apt 5D - $2288 -",
     "234 East 203 Street - Apt 4C - $2890 -",
     "234 East 203 Street - Apt 5D - $2890 -",
     "237 Ralph Ave - Apt 3A - $2994.89 -",
@@ -73,7 +75,8 @@
     "The Lois - Apt 208 - $2400.33 -",
     "The Lois - Apt 235 - $2253.18 -",
     "The Lois - Apt 433 - $2717.75 -",
-    "The Lois - Apt 506 - $2402.01 -"
+    "The Lois - Apt 506 - $2402.01 -",
+    "Williamsburg Apex - Apt 437 - $3416.51 -"
   ],
   "project_record_ids": {
     "100 South 9 St - Apt 406 - $2999 -": "recPVAo3YKcG06iLD",
@@ -82,6 +85,7 @@
     "106 Mt. Hope Place - Apt 3D - $2747.44 -": "recX5UI8jXOGMGZBL",
     "111 Troutman Street - Apt 4B - $2400 -": "recHG9A6YDKLwNh9f",
     "1169 Hoe Ave - Apt 4E - $3570.26 -": "recezVK2mCAW5PVa9",
+    "137-20 Colden Street - Apt 2N - $2855 -": "recM20rige7e60u2p",
     "1410 Vyse Ave - Apt 2D - $3221.84 -": "recBT5AW0uEdStEtz",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -": "recN9sJ60POwokBlF",
     "1440 Amsterdam Avenue - Apt 702 - $3195 -": "recS5S5PuXzT0NriJ",
@@ -107,6 +111,7 @@
     "2136 Honeywell - Apt 7A - $3883 -": "recSaWohJkLsjUCDX",
     "217 Eckford Street - 301 - Apt 301 - $3423 -": "recErh72Vv2QEAX0m",
     "2189 Arthur Ave - Apt 1A - $3375.11 -": "recH8VC3sk2SO7gtq",
+    "2203 Clarendon Rd - Apt 5D - $2288 -": "recR2JEd0D3XjdlD4",
     "234 East 203 Street - Apt 4C - $2890 -": "recD1RrQcaxaBh1D1",
     "234 East 203 Street - Apt 5D - $2890 -": "recmQt0FGlhaYIHNS",
     "237 Ralph Ave - Apt 3A - $2994.89 -": "recqTApZEXzR9ssnC",
@@ -147,8 +152,9 @@
     "The Lois - Apt 208 - $2400.33 -": "rec2WPWErak27X02w",
     "The Lois - Apt 235 - $2253.18 -": "recvShlFZXoysaPDW",
     "The Lois - Apt 433 - $2717.75 -": "recCqlgAAq5L3mWbr",
-    "The Lois - Apt 506 - $2402.01 -": "rec9upbAmUFX7PGtU"
+    "The Lois - Apt 506 - $2402.01 -": "rec9upbAmUFX7PGtU",
+    "Williamsburg Apex - Apt 437 - $3416.51 -": "recjNHyp0IDz8ZHHG"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-07T18:53:10.518179+00:00"
+  "updated_at": "2026-12-08T04:55:18.611342+00:00"
 }
