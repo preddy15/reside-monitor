@@ -57,6 +57,7 @@
     "3914 15th Ave - Apt 1 Br - $3300 -",
     "45-15 Colden Street - Apt 7M - $2593 -",
     "604 Beech Terrace - Apt 1A - $3114.72 -",
+    "63 Lewis Ave - Apt 2E - $2328.31 -",
     "637 East 176 St - Apt 7B - $1481.66 -",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -",
@@ -133,6 +134,7 @@
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
     "45-15 Colden Street - Apt 7M - $2593 -": "rec9bjD0mBcgMZNzG",
     "604 Beech Terrace - Apt 1A - $3114.72 -": "recQMGwrGQyux5hYb",
+    "63 Lewis Ave - Apt 2E - $2328.31 -": "reck3cSrOrNu9BSL0",
     "637 East 176 St - Apt 7B - $1481.66 -": "recBpV51rjMCPFvIJ",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -": "rec6jcYk7P3kKLmnl",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -": "reclHdbJSiJtRBSPx",
@@ -154,5 +156,5 @@
     "Williamsburg Apex - Apt 437 - $3416.51 -": "recjNHyp0IDz8ZHHG"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-08T18:52:32.454792+00:00"
+  "updated_at": "2026-12-08T20:22:24.308339+00:00"
 }
