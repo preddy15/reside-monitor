@@ -8,6 +8,7 @@
     "106 Mt. Hope Place - Apt 3D - $2747.44 -",
     "111 Troutman Street - Apt 4B - $2400 -",
     "1169 Hoe Ave - Apt 4E - $3570.26 -",
+    "1258 Shakespeare - Apt 205 - $3094.54 -",
     "137-20 Colden Street - Apt 2N - $2855 -",
     "1410 Vyse Ave - Apt 2D - $3221.84 -",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -",
@@ -48,7 +49,6 @@
     "25-01 Queens Plaza North - Apt 802 - $3653 -",
     "25-01 Queens Plaza North - Apt 806 - $3653 -",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -",
-    "31-07 38th Avenue - Apt 33 - $3809.97 -",
     "312 Broadway - Apt 3E - $2251 -",
     "32-53 101 St - Apt 2D - $2878.85 -",
     "321 Franklin Ave - Apt 4B - $3963 -",
@@ -88,6 +88,7 @@
     "106 Mt. Hope Place - Apt 3D - $2747.44 -": "recX5UI8jXOGMGZBL",
     "111 Troutman Street - Apt 4B - $2400 -": "recHG9A6YDKLwNh9f",
     "1169 Hoe Ave - Apt 4E - $3570.26 -": "recezVK2mCAW5PVa9",
+    "1258 Shakespeare - Apt 205 - $3094.54 -": "recjs3PzSmcfvTVm3",
     "137-20 Colden Street - Apt 2N - $2855 -": "recM20rige7e60u2p",
     "1410 Vyse Ave - Apt 2D - $3221.84 -": "recBT5AW0uEdStEtz",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -": "recN9sJ60POwokBlF",
@@ -128,7 +129,6 @@
     "25-01 Queens Plaza North - Apt 802 - $3653 -": "recB66zpK9T1Ee2vX",
     "25-01 Queens Plaza North - Apt 806 - $3653 -": "recdTq3SZinFRrrtG",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -": "reczcZDsaGNexFaW5",
-    "31-07 38th Avenue - Apt 33 - $3809.97 -": "recnADKGcBJSpYSOp",
     "312 Broadway - Apt 3E - $2251 -": "recwrDS9tORbTMuhG",
     "32-53 101 St - Apt 2D - $2878.85 -": "recovkBpWzE4XkZqJ",
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
@@ -162,5 +162,5 @@
     "Williamsburg Apex - Apt 437 - $3416.51 -": "recjNHyp0IDz8ZHHG"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-08T17:29:12.440962+00:00"
+  "updated_at": "2026-12-08T17:30:03.202287+00:00"
 }
