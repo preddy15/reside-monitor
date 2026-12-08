@@ -155,6 +155,14 @@
       "units_count": 2,
       "url": "https://mgnyconsulting.com/listing/2321-belmont-avenue/"
     },
+    "https://mgnyconsulting.com/listing/2423-barker-avenue-apartments": {
+      "address": null,
+      "income_range": "$127,132 - $198,510",
+      "tiers": {},
+      "title": "2423 Barker Avenue Apartments",
+      "units_count": 1,
+      "url": "https://mgnyconsulting.com/listing/2423-barker-avenue-apartments/"
+    },
     "https://mgnyconsulting.com/listing/2434-bronx-park-e": {
       "address": "2434 Bronx Park E. 2434 Bronx Park East, Bronx, NY 10487",
       "income_range": "$67,578 - $198,510",
@@ -419,5 +427,5 @@
     }
   },
   "initialized": true,
-  "updated_at": "2026-12-07T15:29:59.321144+00:00"
+  "updated_at": "2026-12-08T16:09:50.990874+00:00"
 }
