@@ -48,6 +48,7 @@
     "25-01 Queens Plaza North - Apt 802 - $3653 -",
     "25-01 Queens Plaza North - Apt 806 - $3653 -",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -",
+    "3 West 128th Street - Apt 4A - $2495.56 -",
     "312 Broadway - Apt 3E - $2251 -",
     "32-53 101 St - Apt 2D - $2878.85 -",
     "321 Franklin Ave - Apt 4B - $3963 -",
@@ -127,6 +128,7 @@
     "25-01 Queens Plaza North - Apt 802 - $3653 -": "recB66zpK9T1Ee2vX",
     "25-01 Queens Plaza North - Apt 806 - $3653 -": "recdTq3SZinFRrrtG",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -": "reczcZDsaGNexFaW5",
+    "3 West 128th Street - Apt 4A - $2495.56 -": "recY2bNr2OdeHCXnm",
     "312 Broadway - Apt 3E - $2251 -": "recwrDS9tORbTMuhG",
     "32-53 101 St - Apt 2D - $2878.85 -": "recovkBpWzE4XkZqJ",
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
@@ -160,5 +162,5 @@
     "Williamsburg Apex - Apt 437 - $3416.51 -": "recjNHyp0IDz8ZHHG"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-08T17:32:17.659816+00:00"
+  "updated_at": "2026-12-08T18:16:12.108191+00:00"
 }
