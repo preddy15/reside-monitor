@@ -3,6 +3,7 @@
   "initialized": true,
   "options": [
     "100 South 9 St - Apt 406 - $2999 -",
+    "1014 Ogden Avenue - Apt 3E - $3423.78 -",
     "1044 Bedford Ave - Apt 3B - $2970.2 -",
     "1047 Ogden Ave - Apt 5E - $2887.2 -",
     "106 Mt. Hope Place - Apt 3D - $2747.44 -",
@@ -78,6 +79,7 @@
   ],
   "project_record_ids": {
     "100 South 9 St - Apt 406 - $2999 -": "recPVAo3YKcG06iLD",
+    "1014 Ogden Avenue - Apt 3E - $3423.78 -": "recBTi6ieNpwzghy5",
     "1044 Bedford Ave - Apt 3B - $2970.2 -": "recUivCyjjys5SFjm",
     "1047 Ogden Ave - Apt 5E - $2887.2 -": "recHd2NjfepK1FKCE",
     "106 Mt. Hope Place - Apt 3D - $2747.44 -": "recX5UI8jXOGMGZBL",
@@ -152,5 +154,5 @@
     "The Lois - Apt 506 - $2402.01 -": "rec9upbAmUFX7PGtU"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-08T20:39:28.003783+00:00"
+  "updated_at": "2026-12-08T20:59:12.004600+00:00"
 }
