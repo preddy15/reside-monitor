@@ -33,7 +33,6 @@
     "2072 Anthony Ave - Apt 8D - $3249.65 -",
     "2136 Honeywell - Apt 7A - $3883 -",
     "2140 Matthews Ave - Apt 4B - $2855.36 -",
-    "217 Eckford Street - 301 - Apt 301 - $3423 -",
     "2189 Arthur Ave - Apt 1A - $3375.11 -",
     "2203 Clarendon Rd - Apt 5D - $2288 -",
     "234 East 203 Street - Apt 4C - $2890 -",
@@ -110,7 +109,6 @@
     "2072 Anthony Ave - Apt 8D - $3249.65 -": "recdcYvMuohDqkdGw",
     "2136 Honeywell - Apt 7A - $3883 -": "recSaWohJkLsjUCDX",
     "2140 Matthews Ave - Apt 4B - $2855.36 -": "rec7PMzbhOpe1w5nQ",
-    "217 Eckford Street - 301 - Apt 301 - $3423 -": "recErh72Vv2QEAX0m",
     "2189 Arthur Ave - Apt 1A - $3375.11 -": "recH8VC3sk2SO7gtq",
     "2203 Clarendon Rd - Apt 5D - $2288 -": "recR2JEd0D3XjdlD4",
     "234 East 203 Street - Apt 4C - $2890 -": "recD1RrQcaxaBh1D1",
@@ -156,5 +154,5 @@
     "The Lois - Apt 506 - $2402.01 -": "rec9upbAmUFX7PGtU"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-08T21:10:23.435711+00:00"
+  "updated_at": "2026-12-08T21:19:22.122230+00:00"
 }
