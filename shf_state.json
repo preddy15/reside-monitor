@@ -25,12 +25,6 @@
       "unit": "11J",
       "unit_size": "Studio"
     },
-    "raw||280 west 24th street unit 2d 130 ami 2 bed mobility set aside unit must meet mobility preference": {
-      "ami": null,
-      "project": "280 West 24th Street Unit 2D (130% AMI 2-Bed) - Mobility set-aside unit. Must meet Mobility preference.",
-      "unit": null,
-      "unit_size": null
-    },
     "raw||no": {
       "ami": null,
       "project": "No",
@@ -50,5 +44,5 @@
       "unit_size": "Studio"
     }
   },
-  "updated_at": "2026-11-10T12:59:06.978200+00:00"
+  "updated_at": "2026-12-09T18:39:50.875301+00:00"
 }
