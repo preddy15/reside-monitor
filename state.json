@@ -11,7 +11,6 @@
     "106 Mt. Hope Place - Apt 6C - $2727.02 -",
     "111 Troutman Street - Apt 4B - $2400 -",
     "1169 Hoe Ave - Apt 4E - $3570.26 -",
-    "1258 Shakespeare - Apt 205 - $3094.54 -",
     "137-20 Colden Street - Apt 2N - $2855 -",
     "1410 Vyse Ave - Apt 2D - $3221.84 -",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -",
@@ -90,7 +89,6 @@
     "106 Mt. Hope Place - Apt 6C - $2727.02 -": "recrpwbaoI352905D",
     "111 Troutman Street - Apt 4B - $2400 -": "recHG9A6YDKLwNh9f",
     "1169 Hoe Ave - Apt 4E - $3570.26 -": "recezVK2mCAW5PVa9",
-    "1258 Shakespeare - Apt 205 - $3094.54 -": "recjs3PzSmcfvTVm3",
     "137-20 Colden Street - Apt 2N - $2855 -": "recM20rige7e60u2p",
     "1410 Vyse Ave - Apt 2D - $3221.84 -": "recBT5AW0uEdStEtz",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -": "recN9sJ60POwokBlF",
@@ -160,5 +158,5 @@
     "The Lois - Apt 506 - $2402.01 -": "rec9upbAmUFX7PGtU"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-09T20:39:04.203512+00:00"
+  "updated_at": "2026-12-09T20:40:06.231521+00:00"
 }
