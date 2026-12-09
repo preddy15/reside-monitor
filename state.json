@@ -63,7 +63,6 @@
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -",
     "731-729 E 32nd Street Brooklyn, NY 11210 - Apt 5 - $2648.89 -",
     "765 East 214th Street - Apt 101 - $3459.55 -",
-    "781 Elsemere Place - Apt 4A - $1939.57 -",
     "785 Fairmount Place - Apt 3D - $3084.65 -",
     "87-65 71st Street - Apt 6C - $1600 -",
     "9-24 Main Ave - Apt 505 - $2915.95 -",
@@ -142,7 +141,6 @@
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -": "reclHdbJSiJtRBSPx",
     "731-729 E 32nd Street Brooklyn, NY 11210 - Apt 5 - $2648.89 -": "recD0s3w1qtVKmNgn",
     "765 East 214th Street - Apt 101 - $3459.55 -": "recBE9cKDkqbCNq7u",
-    "781 Elsemere Place - Apt 4A - $1939.57 -": "recCrlop65Fkpm9m5",
     "785 Fairmount Place - Apt 3D - $3084.65 -": "recbeA24iDPl03ykc",
     "87-65 71st Street - Apt 6C - $1600 -": "recIjirrFuL1MG5iC",
     "9-24 Main Ave - Apt 505 - $2915.95 -": "recOQrJHUkNcVd53x",
@@ -160,5 +158,5 @@
     "The Lois - Apt 506 - $2402.01 -": "rec9upbAmUFX7PGtU"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-09T19:47:40.430355+00:00"
+  "updated_at": "2026-12-09T20:18:56.786285+00:00"
 }
