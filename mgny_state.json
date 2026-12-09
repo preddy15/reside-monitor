@@ -336,6 +336,14 @@
       "units_count": 1,
       "url": "https://mgnyconsulting.com/listing/445-gerard-avenue-apartments/"
     },
+    "https://mgnyconsulting.com/listing/485-east-28th-street": {
+      "address": "485 East 28th Street 485 East 28th Street, Brooklyn, NY 11210",
+      "income_range": "$78,537 - $198,510",
+      "tiers": {},
+      "title": "485 East 28th Street",
+      "units_count": 1,
+      "url": "https://mgnyconsulting.com/listing/485-east-28th-street/"
+    },
     "https://mgnyconsulting.com/listing/865-rogers-avenue": {
       "address": null,
       "income_range": "$80,289 - $176,410",
@@ -515,5 +523,5 @@
     }
   },
   "initialized": true,
-  "updated_at": "2026-12-09T13:35:29.066619+00:00"
+  "updated_at": "2026-12-09T15:16:12.491221+00:00"
 }
