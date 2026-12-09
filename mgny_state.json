@@ -163,7 +163,7 @@
     },
     "https://mgnyconsulting.com/listing/2321-belmont-avenue": {
       "address": "2321 Belmont Avenue 2321 Belmont Avenue, Bronx, NY 10458",
-      "income_range": "$75,991 - $238,160",
+      "income_range": "$88,736 - $238,160",
       "tiers": {
         "130%||1 bedroom||$2,052.38||1-3 people": {
           "active": true,
@@ -181,7 +181,7 @@
         }
       },
       "title": "2321 Belmont Avenue",
-      "units_count": 2,
+      "units_count": 1,
       "url": "https://mgnyconsulting.com/listing/2321-belmont-avenue/"
     },
     "https://mgnyconsulting.com/listing/2423-barker-avenue-apartments": {
@@ -523,5 +523,5 @@
     }
   },
   "initialized": true,
-  "updated_at": "2026-12-09T15:43:30.228255+00:00"
+  "updated_at": "2026-12-09T16:21:59.650034+00:00"
 }
