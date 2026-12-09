@@ -67,6 +67,7 @@
     "785 Fairmount Place - Apt 3D - $3084.65 -",
     "87-65 71st Street - Apt 6C - $1600 -",
     "9-24 Main Ave - Apt 505 - $2915.95 -",
+    "938 Bushwick Ave - Apt 4F - $2477.59 -",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -",
     "94-50 45th Ave - Apt 2A - $2533.8 -",
     "947 Sheridan Ave - Apt 2E - $3358.65 -",
@@ -145,6 +146,7 @@
     "785 Fairmount Place - Apt 3D - $3084.65 -": "recbeA24iDPl03ykc",
     "87-65 71st Street - Apt 6C - $1600 -": "recIjirrFuL1MG5iC",
     "9-24 Main Ave - Apt 505 - $2915.95 -": "recOQrJHUkNcVd53x",
+    "938 Bushwick Ave - Apt 4F - $2477.59 -": "recjlYwamOBUWZGwl",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -": "recL3cH6ZLzAu9V7O",
     "94-50 45th Ave - Apt 2A - $2533.8 -": "recZecdg4inJ9eECY",
     "947 Sheridan Ave - Apt 2E - $3358.65 -": "recai6WaiOidpRXg5",
@@ -158,5 +160,5 @@
     "The Lois - Apt 506 - $2402.01 -": "rec9upbAmUFX7PGtU"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-09T19:40:13.914986+00:00"
+  "updated_at": "2026-12-09T19:47:40.430355+00:00"
 }
