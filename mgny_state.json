@@ -328,6 +328,14 @@
       "units_count": 1,
       "url": "https://mgnyconsulting.com/listing/320-east-mosholu-parkway-south/"
     },
+    "https://mgnyconsulting.com/listing/445-gerard-avenue-apartments": {
+      "address": "445 Gerard Avenue Apartments 445 Gerard Ave, Bronx, NY 10451",
+      "income_range": "$95,452 - $198,510",
+      "tiers": {},
+      "title": "445 Gerard Avenue Apartments",
+      "units_count": 1,
+      "url": "https://mgnyconsulting.com/listing/445-gerard-avenue-apartments/"
+    },
     "https://mgnyconsulting.com/listing/485-east-28th-street": {
       "address": "485 East 28th Street 485 East 28th Street, Brooklyn, NY 11210",
       "income_range": "$78,537 - $198,510",
@@ -515,5 +523,5 @@
     }
   },
   "initialized": true,
-  "updated_at": "2026-12-09T15:32:10.399970+00:00"
+  "updated_at": "2026-12-09T15:43:30.228255+00:00"
 }
