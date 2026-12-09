@@ -1,12 +1,6 @@
 {
   "initialized": true,
   "listings": {
-    "30 kent street||310": {
-      "ami": "130%",
-      "project": "30 Kent Street",
-      "unit": "310",
-      "unit_size": "1-Bed"
-    },
     "30 kent street||509": {
       "ami": "130%",
       "project": "30 Kent Street",
@@ -44,5 +38,5 @@
       "unit_size": "Studio"
     }
   },
-  "updated_at": "2026-12-09T18:39:50.875301+00:00"
+  "updated_at": "2026-12-09T18:41:02.326934+00:00"
 }
