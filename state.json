@@ -77,7 +77,8 @@
     "The Lois - Apt 208 - $2400.33 -",
     "The Lois - Apt 235 - $2253.18 -",
     "The Lois - Apt 433 - $2717.75 -",
-    "The Lois - Apt 506 - $2402.01 -"
+    "The Lois - Apt 506 - $2402.01 -",
+    "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -"
   ],
   "project_record_ids": {
     "100 South 9 St - Apt 406 - $2999 -": "recPVAo3YKcG06iLD",
@@ -155,8 +156,9 @@
     "The Lois - Apt 208 - $2400.33 -": "rec2WPWErak27X02w",
     "The Lois - Apt 235 - $2253.18 -": "recvShlFZXoysaPDW",
     "The Lois - Apt 433 - $2717.75 -": "recCqlgAAq5L3mWbr",
-    "The Lois - Apt 506 - $2402.01 -": "rec9upbAmUFX7PGtU"
+    "The Lois - Apt 506 - $2402.01 -": "rec9upbAmUFX7PGtU",
+    "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-09T20:40:06.231521+00:00"
+  "updated_at": "2026-12-09T21:14:46.692186+00:00"
 }

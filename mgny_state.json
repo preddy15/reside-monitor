@@ -8,6 +8,14 @@
       "units_count": 1,
       "url": "https://mgnyconsulting.com/listing/111-willoughby-street/"
     },
+    "https://mgnyconsulting.com/listing/1215-fulton-street-aka-12-halsey-street": {
+      "address": null,
+      "income_range": "$126,583 - $198,510",
+      "tiers": {},
+      "title": "1215 Fulton Street aka 12 Halsey Street",
+      "units_count": 3,
+      "url": "https://mgnyconsulting.com/listing/1215-fulton-street-aka-12-halsey-street/"
+    },
     "https://mgnyconsulting.com/listing/1295-rodman-place-apartments": {
       "address": "1295 Rodman Place Apartments 1295 Rodman Place, Bronx, NY 10460",
       "income_range": "$110,675 - $198,510",
@@ -289,29 +297,6 @@
       "units_count": 1,
       "url": "https://mgnyconsulting.com/listing/303-west-137th-street/"
     },
-    "https://mgnyconsulting.com/listing/320-east-mosholu-parkway-south": {
-      "address": null,
-      "income_range": "$82,763 - $238,160",
-      "tiers": {
-        "130%||2 bedroom||$2,243.90||2-5 people": {
-          "active": true,
-          "ami": "130%",
-          "annual_income": "$82,763 – $238,160",
-          "appearance_count": 1,
-          "first_seen": "2026-12-02T21:21:16.523802+00:00",
-          "household_size": "2-5 people",
-          "last_removed_at": null,
-          "last_seen": "2026-12-02T21:21:16.523802+00:00",
-          "removal_count": 0,
-          "rent": "$2,243.90",
-          "unit_size": "2 Bedroom",
-          "units_available": 1
-        }
-      },
-      "title": "320 East Mosholu Parkway South",
-      "units_count": 1,
-      "url": "https://mgnyconsulting.com/listing/320-east-mosholu-parkway-south/"
-    },
     "https://mgnyconsulting.com/listing/445-gerard-avenue-apartments": {
       "address": "445 Gerard Avenue Apartments 445 Gerard Ave, Bronx, NY 10451",
       "income_range": "$95,452 - $198,510",
@@ -507,5 +492,5 @@
     }
   },
   "initialized": true,
-  "updated_at": "2026-12-09T21:09:19.925646+00:00"
+  "updated_at": "2026-12-09T21:14:25.888274+00:00"
 }
