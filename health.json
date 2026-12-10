@@ -1,7 +1,7 @@
 {
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "failure_alert_sent": false,
-  "last_error": "RuntimeError: Could not find field label \"Project Applying For\".",
+  "last_error": null,
   "last_failure": "2026-12-10T17:45:21.155746+00:00",
-  "last_success": "2026-12-04T16:07:08.241720+00:00"
+  "last_success": "2026-12-10T17:46:05.028187+00:00"
 }
