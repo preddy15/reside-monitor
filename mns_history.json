@@ -11,7 +11,7 @@
       "first_seen": "2026-08-20T03:36:15.929478+00:00",
       "first_seen_source": "mns_history_migration",
       "last_removed_at": null,
-      "last_seen": "2026-12-10T17:40:13.237746+00:00",
+      "last_seen": "2026-12-10T17:40:55.611733+00:00",
       "location": null,
       "removal_count": 0,
       "rent": "$2,653.00",
@@ -114,7 +114,7 @@
       "first_seen": "2026-12-08T16:39:19.194292+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-10T17:40:13.237746+00:00",
+      "last_seen": "2026-12-10T17:40:55.611733+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "260 GOLD STREET, Brooklyn, NY, USA",
@@ -184,7 +184,7 @@
       "first_seen": "2026-12-03T15:52:58.698638+00:00",
       "first_seen_source": "observed",
       "last_removed_at": null,
-      "last_seen": "2026-12-10T17:40:13.237746+00:00",
+      "last_seen": "2026-12-10T17:40:55.611733+00:00",
       "location": {
         "borough": "Queens",
         "display_name": "36-20 STEINWAY STREET, Long Island City, NY, USA",
@@ -289,7 +289,7 @@
       "first_seen": "2026-08-20T03:36:15.929478+00:00",
       "first_seen_source": "mns_history_migration",
       "last_removed_at": "2026-12-09T22:06:29.407382+00:00",
-      "last_seen": "2026-12-10T17:40:13.237746+00:00",
+      "last_seen": "2026-12-10T17:40:55.611733+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "65 DUPONT STREET, Brooklyn, NY, USA",
@@ -379,7 +379,7 @@
       "first_seen": "2026-11-11T14:58:50.876781+00:00",
       "first_seen_source": "observed",
       "last_removed_at": "2026-12-09T22:06:29.407382+00:00",
-      "last_seen": "2026-12-10T17:40:13.237746+00:00",
+      "last_seen": "2026-12-10T17:40:55.611733+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "65 DUPONT STREET, Brooklyn, NY, USA",
@@ -432,9 +432,9 @@
       "url": "https://www.mns.com/details/240777/rental/greenpoint/brooklyn"
     },
     "75 dupont st||313": {
-      "active": false,
+      "active": true,
       "address": "75 Dupont ST",
-      "appearance_count": 2,
+      "appearance_count": 3,
       "bathrooms": "1",
       "bedrooms": "0",
       "details": {
@@ -449,7 +449,7 @@
       "first_seen": "2026-12-09T22:06:29.407382+00:00",
       "first_seen_source": "observed",
       "last_removed_at": "2026-12-10T17:40:13.237746+00:00",
-      "last_seen": "2026-12-10T16:06:27.992579+00:00",
+      "last_seen": "2026-12-10T17:40:55.611733+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "75 DUPONT STREET, Brooklyn, NY, USA",
@@ -572,6 +572,6 @@
       "url": "https://www.mns.com/details/240766/rental/tribeca/manhattan"
     }
   },
-  "updated_at": "2026-12-10T17:40:13.238043+00:00",
+  "updated_at": "2026-12-10T17:40:55.612182+00:00",
   "version": 1
 }
