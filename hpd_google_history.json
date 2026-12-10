@@ -195,7 +195,7 @@
       "active": true,
       "address": "1140 Grant Ave, Bronx, NY",
       "first_seen": "2026-10-12T16:21:46.916630+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Bronx",
         "display_name": "1140 GRANT AVENUE, Bronx, NY, USA",
@@ -214,7 +214,7 @@
           "first_seen": "2026-10-12T16:21:46.916630+00:00",
           "household_size": "3-7",
           "last_removed_at": "2026-11-25T15:52:46.766173+00:00",
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": null,
           "one_person_income": null,
           "removal_count": 1,
@@ -240,7 +240,7 @@
       "active": true,
       "address": "12 Rockwell Place, Brooklyn, NY",
       "first_seen": "2026-11-16T17:39:21.036944+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "12 ROCKWELL PLACE, Brooklyn, NY, USA",
@@ -259,7 +259,7 @@
           "first_seen": "2026-11-16T17:39:21.036944+00:00",
           "household_size": "1",
           "last_removed_at": null,
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -272,7 +272,7 @@
           "first_seen": "2026-11-16T17:39:21.036944+00:00",
           "household_size": "1",
           "last_removed_at": null,
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": null,
           "one_person_income": null,
           "removal_count": 0,
@@ -285,7 +285,7 @@
           "first_seen": "2026-11-16T17:39:21.036944+00:00",
           "household_size": "1",
           "last_removed_at": null,
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -299,7 +299,7 @@
       "address": "123 Linden Blvd, Brooklyn, NY",
       "first_seen": "2026-09-08T21:02:32.553698+00:00",
       "last_removed_at": "2026-09-10T15:18:10.032819+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "Flatbush Ascend Charter Elementary School, 123, Linden Boulevard, Brooklyn Community District 17, Brooklyn, Kings County, New York, 11226, United States",
@@ -357,7 +357,7 @@
           "first_seen": "2026-11-23T16:41:17.108375+00:00",
           "household_size": null,
           "last_removed_at": null,
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -416,7 +416,7 @@
       "active": true,
       "address": "14-27 28th Ave, Brooklyn",
       "first_seen": "2026-11-18T19:18:36.827837+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Queens",
         "display_name": "14-27 28 AVENUE, Astoria, NY, USA",
@@ -435,7 +435,7 @@
           "first_seen": "2026-11-18T19:18:36.827837+00:00",
           "household_size": null,
           "last_removed_at": null,
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -449,7 +449,7 @@
       "address": "1412 College Ave, Bronx",
       "first_seen": "2026-09-17T19:57:46.821431+00:00",
       "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Bronx",
         "display_name": "1412 COLLEGE AVENUE, Bronx, NY, USA",
@@ -468,7 +468,7 @@
           "first_seen": "2026-11-03T21:46:34.843609+00:00",
           "household_size": "1",
           "last_removed_at": "2026-11-18T22:00:38.581034+00:00",
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 1,
@@ -758,7 +758,7 @@
       "address": "148-37 88th Ave, Jamaica",
       "first_seen": "2026-10-19T18:19:20.829187+00:00",
       "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Queens",
         "display_name": "148-37 88 AVENUE, Jamaica, NY, USA",
@@ -777,7 +777,7 @@
           "first_seen": "2026-10-19T18:19:20.829187+00:00",
           "household_size": "2-5",
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 5,
@@ -823,7 +823,7 @@
       "active": true,
       "address": "1538 New York Ave, Brooklyn, NY",
       "first_seen": "2026-12-04T15:57:07.388971+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "1538 NEW YORK AVENUE, Brooklyn, NY, USA",
@@ -842,7 +842,7 @@
           "first_seen": "2026-12-04T15:57:07.388971+00:00",
           "household_size": null,
           "last_removed_at": null,
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -921,7 +921,7 @@
       "active": true,
       "address": "156 Erasmus St, Brooklyn, NY",
       "first_seen": "2026-09-08T21:02:32.553698+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "156, Erasmus Street, Brooklyn Community District 17, Brooklyn, Kings County, New York, 11226, United States",
@@ -940,12 +940,44 @@
           "first_seen": "2026-09-08T21:02:32.553698+00:00",
           "household_size": "2-5",
           "last_removed_at": null,
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
           "rent": "$2,937.84",
           "unit_size": "2 Bedrooms"
+        }
+      }
+    },
+    "160 clarkson ave brooklyn": {
+      "active": true,
+      "address": "160 Clarkson ave, Brooklyn,",
+      "first_seen": "2026-12-10T17:38:16.702244+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
+      "location": {
+        "borough": "Brooklyn",
+        "display_name": "160 CLARKSON AVENUE, Brooklyn, NY, USA",
+        "lat": "40.65477",
+        "lon": "-73.95458",
+        "neighborhood": "Flatbush",
+        "postcode": "11226"
+      },
+      "rent_summary": "| $2,293.60",
+      "source": "AffordableLivingNYC / Tax Solute",
+      "status": "unknown",
+      "tiers": {
+        "affordable unit||$2,293.60||": {
+          "active": true,
+          "appearance_count": 1,
+          "first_seen": "2026-12-10T17:38:16.702244+00:00",
+          "household_size": null,
+          "last_removed_at": null,
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "one_person_eligible": false,
+          "one_person_income": null,
+          "removal_count": 0,
+          "rent": "$2,293.60",
+          "unit_size": "Affordable Unit"
         }
       }
     },
@@ -1019,7 +1051,7 @@
       "active": true,
       "address": "19 Rockwell Place, Brooklyn, NY",
       "first_seen": "2026-10-13T19:15:55.973705+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "19 ROCKWELL PLACE, Brooklyn, NY, USA",
@@ -1038,7 +1070,7 @@
           "first_seen": "2026-10-13T19:15:55.973705+00:00",
           "household_size": "1",
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 5,
@@ -1209,7 +1241,7 @@
       "active": true,
       "address": "211 Nostrand Ave, Brooklyn , NY",
       "first_seen": "2026-12-03T20:14:29.176994+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "211 NOSTRAND AVENUE, Brooklyn, NY, USA",
@@ -1228,7 +1260,7 @@
           "first_seen": "2026-12-03T20:14:29.176994+00:00",
           "household_size": null,
           "last_removed_at": null,
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": null,
           "one_person_income": null,
           "removal_count": 0,
@@ -1242,7 +1274,7 @@
       "address": "214-33 41st. Ave, Queens",
       "first_seen": "2026-10-07T17:46:07.775793+00:00",
       "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Queens",
         "display_name": "214-33 41 AVENUE, Bayside, NY, USA",
@@ -1261,7 +1293,7 @@
           "first_seen": "2026-10-07T17:46:07.775793+00:00",
           "household_size": "1-3",
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 5,
@@ -1274,7 +1306,7 @@
       "active": true,
       "address": "214-33 41st. Ave, Queens, NY",
       "first_seen": "2026-10-07T17:46:07.775793+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Queens",
         "display_name": "214-33 41 AVENUE, Bayside, NY, USA",
@@ -1306,7 +1338,7 @@
           "first_seen": "2026-10-07T17:46:07.775793+00:00",
           "household_size": null,
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 5,
@@ -1398,7 +1430,7 @@
       "active": true,
       "address": "2171 Frederick Douglass Blvd, New York, NY",
       "first_seen": "2026-10-22T16:52:16.153777+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Manhattan",
         "display_name": "2171 FREDERICK DOUGLASS BOULEVARD, New York, NY, USA",
@@ -1407,10 +1439,23 @@
         "neighborhood": "Central Harlem",
         "postcode": "10026"
       },
-      "rent_summary": "| $3,661.00",
+      "rent_summary": "$3,661.00",
       "source": "AffordableLivingNYC / Tax Solute",
       "status": "unknown",
       "tiers": {
+        "1 bedroom||$3,661.00||1-3": {
+          "active": true,
+          "appearance_count": 1,
+          "first_seen": "2026-12-10T17:38:16.702244+00:00",
+          "household_size": "1-3",
+          "last_removed_at": null,
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "one_person_eligible": true,
+          "one_person_income": "$131,142.86 – $154,440.00",
+          "removal_count": 0,
+          "rent": "$3,661.00",
+          "unit_size": "1 Bedroom"
+        },
         "2 bedrooms||$ | 4176.00||2-5": {
           "active": false,
           "appearance_count": 1,
@@ -1425,15 +1470,15 @@
           "unit_size": "2 Bedrooms"
         },
         "affordable unit||$3,661.00||": {
-          "active": true,
+          "active": false,
           "appearance_count": 1,
           "first_seen": "2026-12-09T22:17:25.524735+00:00",
           "household_size": null,
-          "last_removed_at": null,
+          "last_removed_at": "2026-12-10T17:38:16.702244+00:00",
           "last_seen": "2026-12-09T22:17:25.524735+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
-          "removal_count": 0,
+          "removal_count": 1,
           "rent": "$3,661.00",
           "unit_size": "Affordable Unit"
         }
@@ -1443,7 +1488,7 @@
       "active": true,
       "address": "22 East 177th St, bronx, NY",
       "first_seen": "2026-11-26T15:57:35.518995+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Bronx",
         "display_name": "22 EAST 177 STREET, Bronx, NY, USA",
@@ -1462,7 +1507,7 @@
           "first_seen": "2026-11-26T15:57:35.518995+00:00",
           "household_size": "1-2",
           "last_removed_at": null,
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": true,
           "one_person_income": "$107,705.14 – $154,440.00",
           "removal_count": 0,
@@ -1476,7 +1521,7 @@
       "address": "228 East 135th St, Bronx",
       "first_seen": "2026-08-21T04:26:17.273123+00:00",
       "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Bronx",
         "display_name": "228, East 135th Street, The Bronx, Bronx County, New York, 10451, United States",
@@ -1485,7 +1530,7 @@
         "neighborhood": null,
         "postcode": "10451"
       },
-      "rent_summary": "| $2,459.85",
+      "rent_summary": "| $3,072.62",
       "source": "AffordableLivingNYC / Tax Solute",
       "status": "unknown",
       "tiers": {
@@ -1542,15 +1587,15 @@
           "unit_size": "Affordable Unit"
         },
         "affordable unit||$2,459.85||": {
-          "active": true,
+          "active": false,
           "appearance_count": 1,
           "first_seen": "2026-11-25T15:02:05.281056+00:00",
           "household_size": null,
-          "last_removed_at": null,
+          "last_removed_at": "2026-12-10T17:38:16.702244+00:00",
           "last_seen": "2026-12-09T22:17:25.524735+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
-          "removal_count": 0,
+          "removal_count": 1,
           "rent": "$2,459.85",
           "unit_size": "Affordable Unit"
         },
@@ -1591,6 +1636,19 @@
           "one_person_income": null,
           "removal_count": 2,
           "rent": "$2,961.55",
+          "unit_size": "Affordable Unit"
+        },
+        "affordable unit||$3,072.62||": {
+          "active": true,
+          "appearance_count": 1,
+          "first_seen": "2026-12-10T17:38:16.702244+00:00",
+          "household_size": null,
+          "last_removed_at": null,
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "one_person_eligible": false,
+          "one_person_income": null,
+          "removal_count": 0,
+          "rent": "$3,072.62",
           "unit_size": "Affordable Unit"
         }
       }
@@ -1725,7 +1783,7 @@
       "address": "260 Knickerbocker Ave, Brooklyn",
       "first_seen": "2026-10-19T19:07:15.166025+00:00",
       "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "260 KNICKERBOCKER AVENUE, Brooklyn, NY, USA",
@@ -1744,7 +1802,7 @@
           "first_seen": "2026-10-19T19:07:15.166025+00:00",
           "household_size": null,
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 5,
@@ -1857,7 +1915,7 @@
       "address": "2667 Fulton St, Brooklyn, NY",
       "first_seen": "2026-10-06T00:31:50.773985+00:00",
       "last_removed_at": "2026-10-07T17:46:07.775793+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "2667 FULTON STREET, Brooklyn, NY, USA",
@@ -1876,7 +1934,7 @@
           "first_seen": "2026-10-06T00:31:50.773985+00:00",
           "household_size": "2-5",
           "last_removed_at": "2026-10-07T17:46:07.775793+00:00",
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 1,
@@ -2068,7 +2126,7 @@
       "address": "31 Little Nassau St, Brooklyn, NY",
       "first_seen": "2026-09-02T15:38:59.664608+00:00",
       "last_removed_at": "2026-09-08T21:02:32.553698+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "31, Little Nassau Street, Brooklyn, Kings County, New York, 11205, United States",
@@ -2087,7 +2145,7 @@
           "first_seen": "2026-10-19T20:25:47.132827+00:00",
           "household_size": "2-5",
           "last_removed_at": null,
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -2114,7 +2172,7 @@
       "address": "3128 Bailey Ave, Bronx",
       "first_seen": "2026-08-21T04:26:17.273123+00:00",
       "last_removed_at": "2026-08-25T15:19:40.147379+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Bronx",
         "display_name": "Kingsbridge Evangelical Lutheran Church, 3128, Bailey Avenue, Kingsbridge, The Bronx, Bronx County, New York, 10463, United States",
@@ -2133,7 +2191,7 @@
           "first_seen": "2026-11-24T18:52:18.073014+00:00",
           "household_size": "1-3",
           "last_removed_at": null,
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -2410,7 +2468,7 @@
       "address": "351 East 10th St, New York",
       "first_seen": "2026-10-06T00:31:50.773985+00:00",
       "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Manhattan",
         "display_name": "351 EAST 10 STREET, New York, NY, USA",
@@ -2429,7 +2487,7 @@
           "first_seen": "2026-10-06T00:31:50.773985+00:00",
           "household_size": "1-3",
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 5,
@@ -2613,7 +2671,7 @@
       "active": true,
       "address": "52-22 Roosevelt Ave",
       "first_seen": "2026-12-04T15:57:07.388971+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Queens",
         "display_name": "52-22 ROOSEVELT AVENUE, Woodside, NY, USA",
@@ -2632,7 +2690,7 @@
           "first_seen": "2026-12-04T15:57:07.388971+00:00",
           "household_size": "2-5",
           "last_removed_at": null,
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -2645,7 +2703,7 @@
       "active": true,
       "address": "532 Neptune Avenue, Brooklyn, NY",
       "first_seen": "2026-11-30T21:56:17.156819+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "532 NEPTUNE AVENUE, Brooklyn, NY, USA",
@@ -2664,7 +2722,7 @@
           "first_seen": "2026-11-30T21:56:17.156819+00:00",
           "household_size": null,
           "last_removed_at": null,
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -2969,11 +3027,43 @@
         }
       }
     },
+    "668 bushwick ave brooklyn ny": {
+      "active": true,
+      "address": "668 Bushwick Ave, Brooklyn, NY",
+      "first_seen": "2026-12-10T17:38:16.702244+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
+      "location": {
+        "borough": "Brooklyn",
+        "display_name": "668 BUSHWICK AVENUE, Brooklyn, NY, USA",
+        "lat": "40.69706",
+        "lon": "-73.93255",
+        "neighborhood": "Bushwick",
+        "postcode": "11221"
+      },
+      "rent_summary": "| $2,315.93",
+      "source": "AffordableLivingNYC / Tax Solute",
+      "status": "unknown",
+      "tiers": {
+        "1 bedroom||$2,315.93||1-3": {
+          "active": true,
+          "appearance_count": 1,
+          "first_seen": "2026-12-10T17:38:16.702244+00:00",
+          "household_size": "1-3",
+          "last_removed_at": null,
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "one_person_eligible": false,
+          "one_person_income": null,
+          "removal_count": 0,
+          "rent": "$2,315.93",
+          "unit_size": "1 Bedroom"
+        }
+      }
+    },
     "670 flushing avenue brooklyn ny 11206": {
       "active": true,
       "address": "670 Flushing Avenue, Brooklyn, NY 11206",
       "first_seen": "2026-08-21T04:26:17.273123+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "670, Flushing Avenue, Brooklyn, Kings County, New York, 11206, United States",
@@ -2992,7 +3082,7 @@
           "first_seen": "2026-08-21T04:26:17.273123+00:00",
           "household_size": null,
           "last_removed_at": null,
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": null,
           "one_person_income": null,
           "removal_count": 0,
@@ -3097,7 +3187,7 @@
       "active": true,
       "address": "909 Atlantic Ave, Brooklyn, NY",
       "first_seen": "2026-10-28T14:03:39.530470+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "909 ATLANTIC AVENUE, Brooklyn, NY, USA",
@@ -3116,7 +3206,7 @@
           "first_seen": "2026-10-28T14:03:39.530470+00:00",
           "household_size": "1",
           "last_removed_at": null,
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -3222,7 +3312,7 @@
       "address": "975 Nostrand Ave, Brooklyn",
       "first_seen": "2026-08-21T04:26:17.273123+00:00",
       "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-      "last_seen": "2026-12-09T22:17:25.524735+00:00",
+      "last_seen": "2026-12-10T17:38:16.702244+00:00",
       "location": {
         "borough": "Brooklyn",
         "display_name": "975, Nostrand Avenue, Brooklyn Community District 17, Brooklyn, Kings County, New York, 11235, United States",
@@ -3241,7 +3331,7 @@
           "first_seen": "2026-08-21T04:26:17.273123+00:00",
           "household_size": "1",
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 5,
@@ -3254,7 +3344,7 @@
           "first_seen": "2026-08-21T04:26:17.273123+00:00",
           "household_size": "1",
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": null,
           "one_person_income": null,
           "removal_count": 5,
@@ -3267,7 +3357,7 @@
           "first_seen": "2026-08-21T04:26:17.273123+00:00",
           "household_size": "1",
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-09T22:17:25.524735+00:00",
+          "last_seen": "2026-12-10T17:38:16.702244+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 5,
@@ -3349,6 +3439,6 @@
       }
     }
   },
-  "updated_at": "2026-12-09T22:17:25.524735+00:00",
+  "updated_at": "2026-12-10T17:38:16.702244+00:00",
   "version": 1
 }
