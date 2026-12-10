@@ -1,6 +1,12 @@
 {
   "initialized": true,
   "listings": {
+    "1058 walton ave bronx ny||3c": {
+      "address": "1058 Walton Ave, Bronx, NY",
+      "apply_url": "https://forms.clickup.com/14203750/f/dhev6-30453/B1KXEC6P0RQA9O5ATN",
+      "rent": "$2,835.00",
+      "unit": "3C"
+    },
     "1309 findlay ave bronx ny||2b": {
       "address": "1309 Findlay Ave, Bronx, NY",
       "apply_url": "https://forms.clickup.com/14203750/f/dhev6-27893/3TDX1Z8SBLW8WMNCP3",
@@ -42,12 +48,6 @@
       "apply_url": "https://forms.clickup.com/14203750/f/dhev6-27673/IH3LLEV4A4RUQDC4PP",
       "rent": "$2,954.00",
       "unit": "4F"
-    },
-    "2187 ryer avenue bronx ny||2b": {
-      "address": "2187 Ryer Avenue, Bronx, NY",
-      "apply_url": "https://forms.clickup.com/14203750/f/dhev6-29953/LWNVBJSYG4XRA2CLZ1",
-      "rent": "$2,832.00",
-      "unit": "2B"
     },
     "2187 ryer avenue bronx ny||3g": {
       "address": "2187 Ryer Avenue, Bronx, NY",
@@ -194,5 +194,5 @@
       "unit": "7A"
     }
   },
-  "updated_at": "2026-12-08T04:54:35.507108+00:00"
+  "updated_at": "2026-12-10T21:02:18.606744+00:00"
 }
