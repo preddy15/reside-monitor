@@ -64,6 +64,7 @@
     "765 East 214th Street - Apt 101 - $3459.55 -",
     "785 Fairmount Place - Apt 3D - $3084.65 -",
     "87-65 71st Street - Apt 6C - $1600 -",
+    "885 Rogers Avenue - Apt 202 - $1962.13 -",
     "9-24 Main Ave - Apt 505 - $2915.95 -",
     "938 Bushwick Ave - Apt 4F - $2477.59 -",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -",
@@ -142,6 +143,7 @@
     "765 East 214th Street - Apt 101 - $3459.55 -": "recBE9cKDkqbCNq7u",
     "785 Fairmount Place - Apt 3D - $3084.65 -": "recbeA24iDPl03ykc",
     "87-65 71st Street - Apt 6C - $1600 -": "recIjirrFuL1MG5iC",
+    "885 Rogers Avenue - Apt 202 - $1962.13 -": "recRLr3nD7KQuNBoQ",
     "9-24 Main Ave - Apt 505 - $2915.95 -": "recOQrJHUkNcVd53x",
     "938 Bushwick Ave - Apt 4F - $2477.59 -": "recjlYwamOBUWZGwl",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -": "recL3cH6ZLzAu9V7O",
@@ -158,5 +160,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-10T16:01:27.053163+00:00"
+  "updated_at": "2026-12-11T16:54:16.401719+00:00"
 }
