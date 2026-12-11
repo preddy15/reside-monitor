@@ -11,7 +11,7 @@
           "first_seen": "2026-10-12T16:21:46.916630+00:00",
           "household_size": "3-7",
           "last_removed_at": "2026-11-25T15:52:46.766173+00:00",
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": null,
           "one_person_income": null,
           "removal_count": 1,
@@ -43,7 +43,7 @@
           "first_seen": "2026-11-16T17:39:21.036944+00:00",
           "household_size": "1",
           "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -56,7 +56,7 @@
           "first_seen": "2026-11-16T17:39:21.036944+00:00",
           "household_size": "1",
           "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": null,
           "one_person_income": null,
           "removal_count": 0,
@@ -69,7 +69,7 @@
           "first_seen": "2026-11-16T17:39:21.036944+00:00",
           "household_size": "1",
           "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -127,7 +127,7 @@
           "first_seen": "2026-11-23T16:41:17.108375+00:00",
           "household_size": null,
           "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -149,96 +149,6 @@
         }
       }
     },
-    "14 27 28th ave brooklyn": {
-      "address": "14-27 28th Ave, Brooklyn",
-      "status": "unknown",
-      "tiers": {
-        "affordable unit||$3,193.00||": {
-          "active": true,
-          "appearance_count": 1,
-          "first_seen": "2026-11-18T19:18:36.827837+00:00",
-          "household_size": null,
-          "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
-          "one_person_eligible": false,
-          "one_person_income": null,
-          "removal_count": 0,
-          "rent": "$3,193.00",
-          "unit_size": "Affordable Unit"
-        }
-      }
-    },
-    "1412 college ave bronx": {
-      "address": "1412 College Ave, Bronx",
-      "status": "unknown",
-      "tiers": {
-        "affordable unit||$2,748.79||1": {
-          "active": true,
-          "appearance_count": 2,
-          "first_seen": "2026-11-03T21:46:34.843609+00:00",
-          "household_size": "1",
-          "last_removed_at": "2026-11-18T22:00:38.581034+00:00",
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
-          "one_person_eligible": false,
-          "one_person_income": null,
-          "removal_count": 1,
-          "rent": "$2,748.79",
-          "unit_size": "Affordable Unit"
-        },
-        "affordable unit||$2,898.75||1": {
-          "active": false,
-          "appearance_count": 1,
-          "first_seen": "2026-10-26T17:44:15.141901+00:00",
-          "household_size": "1",
-          "last_removed_at": "2026-11-03T21:46:34.843609+00:00",
-          "last_seen": "2026-10-30T17:19:12.004002+00:00",
-          "one_person_eligible": false,
-          "one_person_income": null,
-          "removal_count": 1,
-          "rent": "$2,898.75",
-          "unit_size": "Affordable Unit"
-        },
-        "affordable unit||$3,133.00||": {
-          "active": false,
-          "appearance_count": 1,
-          "first_seen": "2026-09-17T19:57:46.821431+00:00",
-          "household_size": null,
-          "last_removed_at": "2026-10-07T15:24:36.451452+00:00",
-          "last_seen": "2026-10-07T14:47:49.215434+00:00",
-          "one_person_eligible": false,
-          "one_person_income": null,
-          "removal_count": 1,
-          "rent": "$3,133.00",
-          "unit_size": "Affordable Unit"
-        },
-        "affordable unit||||1": {
-          "active": false,
-          "appearance_count": 1,
-          "first_seen": "2026-11-18T22:00:38.581034+00:00",
-          "household_size": "1",
-          "last_removed_at": "2026-11-23T18:10:04.768325+00:00",
-          "last_seen": "2026-11-23T16:53:05.012493+00:00",
-          "one_person_eligible": false,
-          "one_person_income": null,
-          "removal_count": 1,
-          "rent": null,
-          "unit_size": "Affordable Unit"
-        },
-        "studio||$2,808.84||1-2": {
-          "active": false,
-          "appearance_count": 1,
-          "first_seen": "2026-10-07T15:24:36.451452+00:00",
-          "household_size": "1-2",
-          "last_removed_at": "2026-10-26T17:44:15.141901+00:00",
-          "last_seen": "2026-10-22T16:57:08.482424+00:00",
-          "one_person_eligible": false,
-          "one_person_income": null,
-          "removal_count": 6,
-          "rent": "$2,808.84",
-          "unit_size": "Studio"
-        }
-      }
-    },
     "148 37 88th ave jamaica": {
       "address": "148-37 88th Ave, Jamaica",
       "status": "on hold",
@@ -249,7 +159,7 @@
           "first_seen": "2026-10-19T18:19:20.829187+00:00",
           "household_size": "2-5",
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 5,
@@ -260,7 +170,7 @@
     },
     "1538 new york ave brooklyn ny": {
       "address": "1538 New York Ave, Brooklyn, NY",
-      "status": "unknown",
+      "status": "on hold",
       "tiers": {
         "affordable unit||$2,633.88||": {
           "active": true,
@@ -268,7 +178,7 @@
           "first_seen": "2026-12-04T15:57:07.388971+00:00",
           "household_size": null,
           "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -287,7 +197,7 @@
           "first_seen": "2026-09-08T21:02:32.553698+00:00",
           "household_size": "2-5",
           "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -298,7 +208,7 @@
     },
     "160 clarkson ave brooklyn": {
       "address": "160 Clarkson ave, Brooklyn,",
-      "status": "unknown",
+      "status": "on hold",
       "tiers": {
         "affordable unit||$2,293.60||": {
           "active": true,
@@ -306,7 +216,7 @@
           "first_seen": "2026-12-10T17:38:16.702244+00:00",
           "household_size": null,
           "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -325,7 +235,7 @@
           "first_seen": "2026-10-13T19:15:55.973705+00:00",
           "household_size": "1",
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 5,
@@ -347,25 +257,6 @@
         }
       }
     },
-    "211 nostrand ave brooklyn ny": {
-      "address": "211 Nostrand Ave, Brooklyn , NY",
-      "status": "unknown",
-      "tiers": {
-        "affordable unit||$5,525.00||": {
-          "active": true,
-          "appearance_count": 1,
-          "first_seen": "2026-12-03T20:14:29.176994+00:00",
-          "household_size": null,
-          "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
-          "one_person_eligible": null,
-          "one_person_income": null,
-          "removal_count": 0,
-          "rent": "$5,525.00",
-          "unit_size": "Affordable Unit"
-        }
-      }
-    },
     "214 33 41st ave queens": {
       "address": "214-33 41st. Ave, Queens",
       "status": "unknown",
@@ -376,7 +267,7 @@
           "first_seen": "2026-10-07T17:46:07.775793+00:00",
           "household_size": "1-3",
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 5,
@@ -408,7 +299,7 @@
           "first_seen": "2026-10-07T17:46:07.775793+00:00",
           "household_size": null,
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 5,
@@ -427,7 +318,7 @@
           "first_seen": "2026-12-10T17:38:16.702244+00:00",
           "household_size": "1-3",
           "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": true,
           "one_person_income": "$131,142.86 – $154,440.00",
           "removal_count": 0,
@@ -459,25 +350,6 @@
           "removal_count": 1,
           "rent": "$3,661.00",
           "unit_size": "Affordable Unit"
-        }
-      }
-    },
-    "22 east 177th st bronx ny": {
-      "address": "22 East 177th St, bronx, NY",
-      "status": "unknown",
-      "tiers": {
-        "studio||$2,929.40||1-2": {
-          "active": true,
-          "appearance_count": 1,
-          "first_seen": "2026-11-26T15:57:35.518995+00:00",
-          "household_size": "1-2",
-          "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
-          "one_person_eligible": true,
-          "one_person_income": "$107,705.14 – $154,440.00",
-          "removal_count": 0,
-          "rent": "$2,929.40",
-          "unit_size": "Studio"
         }
       }
     },
@@ -595,7 +467,7 @@
           "first_seen": "2026-12-10T17:38:16.702244+00:00",
           "household_size": null,
           "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -614,7 +486,7 @@
           "first_seen": "2026-10-19T19:07:15.166025+00:00",
           "household_size": null,
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 5,
@@ -633,7 +505,7 @@
           "first_seen": "2026-10-06T00:31:50.773985+00:00",
           "household_size": "2-5",
           "last_removed_at": "2026-10-07T17:46:07.775793+00:00",
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 1,
@@ -652,7 +524,7 @@
           "first_seen": "2026-10-19T20:25:47.132827+00:00",
           "household_size": "2-5",
           "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -674,38 +546,6 @@
         }
       }
     },
-    "3128 bailey ave bronx": {
-      "address": "3128 Bailey Ave, Bronx",
-      "status": "unknown",
-      "tiers": {
-        "1 bedroom||$3,188.74||1-3": {
-          "active": true,
-          "appearance_count": 1,
-          "first_seen": "2026-11-24T18:52:18.073014+00:00",
-          "household_size": "1-3",
-          "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
-          "one_person_eligible": false,
-          "one_person_income": null,
-          "removal_count": 0,
-          "rent": "$3,188.74",
-          "unit_size": "1 Bedroom"
-        },
-        "affordable unit||$3,229.00||1": {
-          "active": false,
-          "appearance_count": 1,
-          "first_seen": "2026-08-21T04:26:17.273123+00:00",
-          "household_size": "1",
-          "last_removed_at": "2026-08-25T15:19:40.147379+00:00",
-          "last_seen": "2026-08-25T15:18:46.146569+00:00",
-          "one_person_eligible": false,
-          "one_person_income": null,
-          "removal_count": 1,
-          "rent": "$3,229.00",
-          "unit_size": "Affordable Unit"
-        }
-      }
-    },
     "351 east 10th st new york": {
       "address": "351 East 10th St, New York",
       "status": "on hold",
@@ -716,11 +556,30 @@
           "first_seen": "2026-10-06T00:31:50.773985+00:00",
           "household_size": "1-3",
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 5,
           "rent": "$2,900.00",
+          "unit_size": "1 Bedroom"
+        }
+      }
+    },
+    "38 27 32nd st queens": {
+      "address": "38-27 32nd St, Queens",
+      "status": "unknown",
+      "tiers": {
+        "1 bedroom||$1,931.25||1-3": {
+          "active": true,
+          "appearance_count": 1,
+          "first_seen": "2026-12-11T17:36:01.008701+00:00",
+          "household_size": "1-3",
+          "last_removed_at": null,
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
+          "one_person_eligible": false,
+          "one_person_income": null,
+          "removal_count": 0,
+          "rent": "$1,931.25",
           "unit_size": "1 Bedroom"
         }
       }
@@ -735,7 +594,7 @@
           "first_seen": "2026-12-04T15:57:07.388971+00:00",
           "household_size": "2-5",
           "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -754,7 +613,7 @@
           "first_seen": "2026-11-30T21:56:17.156819+00:00",
           "household_size": null,
           "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -763,9 +622,28 @@
         }
       }
     },
+    "597 grand ave brooklyn": {
+      "address": "597 Grand Ave, Brooklyn",
+      "status": "unknown",
+      "tiers": {
+        "1 bedroom||$1,931.25||1-3": {
+          "active": true,
+          "appearance_count": 1,
+          "first_seen": "2026-12-11T17:36:01.008701+00:00",
+          "household_size": "1-3",
+          "last_removed_at": null,
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
+          "one_person_eligible": true,
+          "one_person_income": "$71,837.14 – $95,040.00",
+          "removal_count": 0,
+          "rent": "$1,931.25",
+          "unit_size": "1 Bedroom"
+        }
+      }
+    },
     "668 bushwick ave brooklyn ny": {
       "address": "668 Bushwick Ave, Brooklyn, NY",
-      "status": "unknown",
+      "status": "on hold",
       "tiers": {
         "1 bedroom||$2,315.93||1-3": {
           "active": true,
@@ -773,7 +651,7 @@
           "first_seen": "2026-12-10T17:38:16.702244+00:00",
           "household_size": "1-3",
           "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -792,7 +670,7 @@
           "first_seen": "2026-08-21T04:26:17.273123+00:00",
           "household_size": null,
           "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": null,
           "one_person_income": null,
           "removal_count": 0,
@@ -811,7 +689,7 @@
           "first_seen": "2026-10-28T14:03:39.530470+00:00",
           "household_size": "1",
           "last_removed_at": null,
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 0,
@@ -830,7 +708,7 @@
           "first_seen": "2026-08-21T04:26:17.273123+00:00",
           "household_size": "1",
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 5,
@@ -843,7 +721,7 @@
           "first_seen": "2026-08-21T04:26:17.273123+00:00",
           "household_size": "1",
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": null,
           "one_person_income": null,
           "removal_count": 5,
@@ -856,7 +734,7 @@
           "first_seen": "2026-08-21T04:26:17.273123+00:00",
           "household_size": "1",
           "last_removed_at": "2026-10-21T14:19:15.604585+00:00",
-          "last_seen": "2026-12-10T17:38:16.702244+00:00",
+          "last_seen": "2026-12-11T17:36:01.008701+00:00",
           "one_person_eligible": false,
           "one_person_income": null,
           "removal_count": 5,
@@ -866,5 +744,5 @@
       }
     }
   },
-  "updated_at": "2026-12-10T17:38:16.702244+00:00"
+  "updated_at": "2026-12-11T17:36:01.008701+00:00"
 }
