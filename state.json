@@ -49,7 +49,7 @@
     "25-01 Queens Plaza North - Apt 324 - $3300 -",
     "25-01 Queens Plaza North - Apt 325 - $3299 -",
     "25-01 Queens Plaza North - Apt 619 - $3500 -",
-    "25-01 Queens Plaza North - Apt 802 - $3653 -",
+    "25-01 Queens Plaza North - Apt 802 - $3762 -",
     "25-01 Queens Plaza North - Apt 917 - $3653 -",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -",
     "32-53 101 St - Apt 2D - $2878.85 -",
@@ -127,7 +127,7 @@
     "25-01 Queens Plaza North - Apt 324 - $3300 -": "recmZV94vkEnFz2A9",
     "25-01 Queens Plaza North - Apt 325 - $3299 -": "rec8O2b4OoYtYR69e",
     "25-01 Queens Plaza North - Apt 619 - $3500 -": "recK2qoBO5YdBqj7d",
-    "25-01 Queens Plaza North - Apt 802 - $3653 -": "recB66zpK9T1Ee2vX",
+    "25-01 Queens Plaza North - Apt 802 - $3762 -": "recB66zpK9T1Ee2vX",
     "25-01 Queens Plaza North - Apt 917 - $3653 -": "rec2hnJTLhiNxqNLb",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -": "reczcZDsaGNexFaW5",
     "32-53 101 St - Apt 2D - $2878.85 -": "recovkBpWzE4XkZqJ",
@@ -158,5 +158,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-14T20:53:17.318640+00:00"
+  "updated_at": "2026-12-14T20:54:28.230396+00:00"
 }
