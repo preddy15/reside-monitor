@@ -18,6 +18,7 @@
     "1440 Amsterdam Avenue - Apt : 1 Bedroom - $3595 -",
     "1440 Amsterdam Avenue - Apt Studio - $3195 -",
     "1457 Flatbush Ave - Apt 408 - $3290.11 -",
+    "148 Bleecker St - Apt 1C - $2595.68 -",
     "1484 Watson Avenue - Apt E33 - $3608.89 -",
     "1543 E 19th - Apt 3E - $2484.69 -",
     "16 Dupont Street - Apt 30A - $3128 -",
@@ -94,6 +95,7 @@
     "1440 Amsterdam Avenue - Apt : 1 Bedroom - $3595 -": "recfXtIqykxtNB3g9",
     "1440 Amsterdam Avenue - Apt Studio - $3195 -": "recI4FJHu3ObeTUOA",
     "1457 Flatbush Ave - Apt 408 - $3290.11 -": "rec0jytu8SdmI6Oa3",
+    "148 Bleecker St - Apt 1C - $2595.68 -": "recSR60Y8VNKW24aM",
     "1484 Watson Avenue - Apt E33 - $3608.89 -": "recWsBUW2VU886p6O",
     "1543 E 19th - Apt 3E - $2484.69 -": "rec5kmMNaiGF8Z2tX",
     "16 Dupont Street - Apt 30A - $3128 -": "rec446AvWeh2q93mq",
@@ -154,5 +156,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-14T19:55:59.986946+00:00"
+  "updated_at": "2026-12-14T20:15:43.768487+00:00"
 }
