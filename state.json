@@ -41,7 +41,6 @@
     "234 East 203 Street - Apt 4C - $2890 -",
     "234 East 203 Street - Apt 5D - $2890 -",
     "237 Ralph Ave - Apt 3A - $2994.89 -",
-    "2422 Lyvere Street - Apt 2C - $3374.31 -",
     "25 Legion St - Apt 1A - $3756.78 -",
     "25 Legion Street - Apt 3A - $4986.23 -",
     "25-01 Queens Plaza North - Apt 201 - $3300 -",
@@ -54,7 +53,6 @@
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -",
     "32-53 101 St - Apt 2D - $2878.85 -",
     "321 Franklin Ave - Apt 4B - $3963 -",
-    "390 East Mosholu Pkwy - Apt 6D - $3264.58 -",
     "3914 15th Ave - Apt 1 Br - $3300 -",
     "40 Bruckner - 901 - Apt 901 - $3053.27 -",
     "45-15 Colden Street - Apt 7M - $2593 -",
@@ -119,7 +117,6 @@
     "234 East 203 Street - Apt 4C - $2890 -": "recD1RrQcaxaBh1D1",
     "234 East 203 Street - Apt 5D - $2890 -": "recmQt0FGlhaYIHNS",
     "237 Ralph Ave - Apt 3A - $2994.89 -": "recqTApZEXzR9ssnC",
-    "2422 Lyvere Street - Apt 2C - $3374.31 -": "recPSh1xOWbklXlZS",
     "25 Legion St - Apt 1A - $3756.78 -": "rec0SXUM4gqZ6SyhU",
     "25 Legion Street - Apt 3A - $4986.23 -": "rec9zbgkhTb9ru4NM",
     "25-01 Queens Plaza North - Apt 201 - $3300 -": "recTy7hupPNl8Utdj",
@@ -132,7 +129,6 @@
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -": "reczcZDsaGNexFaW5",
     "32-53 101 St - Apt 2D - $2878.85 -": "recovkBpWzE4XkZqJ",
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
-    "390 East Mosholu Pkwy - Apt 6D - $3264.58 -": "rec8UUXmXhuZrw1Sz",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
     "40 Bruckner - 901 - Apt 901 - $3053.27 -": "recxpajrHhP52et0S",
     "45-15 Colden Street - Apt 7M - $2593 -": "rec9bjD0mBcgMZNzG",
@@ -158,5 +154,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-14T20:54:28.230396+00:00"
+  "updated_at": "2026-12-14T22:30:10.690411+00:00"
 }
