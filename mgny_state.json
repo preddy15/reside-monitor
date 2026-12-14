@@ -377,7 +377,7 @@
     },
     "https://mgnyconsulting.com/listing/lincoln-at-bankside": {
       "address": null,
-      "income_range": "$120,509 - $273,520",
+      "income_range": "$121,509 - $273,520",
       "tiers": {
         "130%||2-bedroom||$3,350.00||2-5 people": {
           "active": false,
@@ -410,12 +410,12 @@
         "130%||2-bedroom||$3,400.00||2-5 people": {
           "active": true,
           "ami": "130%",
-          "annual_income": "$120,509 – $238,160",
+          "annual_income": "$121,509 – $238,160",
           "appearance_count": 1,
           "first_seen": "2026-12-03T21:23:24.652753+00:00",
           "household_size": "2-5 people",
           "last_removed_at": null,
-          "last_seen": "2026-12-03T21:23:24.652753+00:00",
+          "last_seen": "2026-12-14T15:41:19.452735+00:00",
           "removal_count": 0,
           "rent": "$3,400.00",
           "unit_size": "2-Bedroom",
@@ -457,7 +457,7 @@
           "first_seen": "2026-10-21T18:28:01.755316+00:00",
           "household_size": "3-7 people",
           "last_removed_at": "2026-12-02T18:25:50.351827+00:00",
-          "last_seen": "2026-12-03T21:23:24.652753+00:00",
+          "last_seen": "2026-12-14T15:41:19.452735+00:00",
           "removal_count": 1,
           "rent": "$4,250.00",
           "unit_size": "3-Bedroom",
@@ -492,5 +492,5 @@
     }
   },
   "initialized": true,
-  "updated_at": "2026-12-09T21:14:25.888274+00:00"
+  "updated_at": "2026-12-14T15:41:19.452735+00:00"
 }
