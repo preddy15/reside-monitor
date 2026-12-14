@@ -377,17 +377,17 @@
     },
     "https://mgnyconsulting.com/listing/lincoln-at-bankside": {
       "address": null,
-      "income_range": "$121,509 - $273,520",
+      "income_range": "$119,795 - $273,520",
       "tiers": {
         "130%||2-bedroom||$3,350.00||2-5 people": {
-          "active": false,
+          "active": true,
           "ami": "130%",
           "annual_income": "$119,795 – $238,160",
-          "appearance_count": 2,
+          "appearance_count": 3,
           "first_seen": "2026-10-21T18:28:01.755316+00:00",
           "household_size": "2-5 people",
           "last_removed_at": "2026-12-03T21:23:24.652753+00:00",
-          "last_seen": "2026-12-02T18:30:12.188098+00:00",
+          "last_seen": "2026-12-14T17:07:32.605469+00:00",
           "removal_count": 2,
           "rent": "$3,350.00",
           "unit_size": "2-Bedroom",
@@ -408,15 +408,15 @@
           "units_available": 4
         },
         "130%||2-bedroom||$3,400.00||2-5 people": {
-          "active": true,
+          "active": false,
           "ami": "130%",
           "annual_income": "$121,509 – $238,160",
           "appearance_count": 1,
           "first_seen": "2026-12-03T21:23:24.652753+00:00",
           "household_size": "2-5 people",
-          "last_removed_at": null,
+          "last_removed_at": "2026-12-14T17:07:32.605469+00:00",
           "last_seen": "2026-12-14T15:41:19.452735+00:00",
-          "removal_count": 0,
+          "removal_count": 1,
           "rent": "$3,400.00",
           "unit_size": "2-Bedroom",
           "units_available": 4
@@ -457,7 +457,7 @@
           "first_seen": "2026-10-21T18:28:01.755316+00:00",
           "household_size": "3-7 people",
           "last_removed_at": "2026-12-02T18:25:50.351827+00:00",
-          "last_seen": "2026-12-14T15:41:19.452735+00:00",
+          "last_seen": "2026-12-14T17:07:32.605469+00:00",
           "removal_count": 1,
           "rent": "$4,250.00",
           "unit_size": "3-Bedroom",
@@ -492,5 +492,5 @@
     }
   },
   "initialized": true,
-  "updated_at": "2026-12-14T15:41:19.452735+00:00"
+  "updated_at": "2026-12-14T17:07:32.605469+00:00"
 }
