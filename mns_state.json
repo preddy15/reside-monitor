@@ -19,6 +19,12 @@
       "unit": "205",
       "url": "https://www.mns.com/details/241085/rental/long+island+city/queens"
     },
+    "36 20 steinway st||432": {
+      "address": "36-20 Steinway ST",
+      "rent": "$3,369.00",
+      "unit": "432",
+      "url": "https://www.mns.com/details/241052/rental/long+island+city/queens"
+    },
     "65 dupont st||202": {
       "address": "65 Dupont ST",
       "rent": "$3,160.00",
@@ -38,5 +44,5 @@
       "url": "https://www.mns.com/details/241102/rental/greenpoint/brooklyn"
     }
   },
-  "updated_at": "2026-12-10T17:40:55.611870+00:00"
+  "updated_at": "2026-12-14T17:01:26.561345+00:00"
 }
