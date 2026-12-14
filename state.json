@@ -11,6 +11,7 @@
     "106 Mt. Hope Place - Apt 6C - $2727.02 -",
     "111 Troutman Street - Apt 4B - $2400 -",
     "1169 Hoe Ave - Apt 4E - $3570.26 -",
+    "1315 Findlay Ave - Apt 3B - $2851 -",
     "137-20 Colden Street - Apt 2N - $2855 -",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -",
     "1440 Amsterdam Avenue - Apt 702 - $3195 -",
@@ -89,6 +90,7 @@
     "106 Mt. Hope Place - Apt 6C - $2727.02 -": "recrpwbaoI352905D",
     "111 Troutman Street - Apt 4B - $2400 -": "recHG9A6YDKLwNh9f",
     "1169 Hoe Ave - Apt 4E - $3570.26 -": "recezVK2mCAW5PVa9",
+    "1315 Findlay Ave - Apt 3B - $2851 -": "reclrMTSGse7PP0rb",
     "137-20 Colden Street - Apt 2N - $2855 -": "recM20rige7e60u2p",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -": "recN9sJ60POwokBlF",
     "1440 Amsterdam Avenue - Apt 702 - $3195 -": "recS5S5PuXzT0NriJ",
@@ -158,5 +160,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-14T16:46:37.055931+00:00"
+  "updated_at": "2026-12-14T16:49:34.655926+00:00"
 }
