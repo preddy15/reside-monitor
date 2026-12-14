@@ -56,6 +56,7 @@
     "321 Franklin Ave - Apt 4B - $3963 -",
     "390 East Mosholu Pkwy - Apt 6D - $3264.58 -",
     "3914 15th Ave - Apt 1 Br - $3300 -",
+    "40 Bruckner - 901 - Apt 901 - $3053.27 -",
     "45-15 Colden Street - Apt 7M - $2593 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
     "604 Beech Terrace - Apt 1A - $3114.72 -",
@@ -133,6 +134,7 @@
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
     "390 East Mosholu Pkwy - Apt 6D - $3264.58 -": "rec8UUXmXhuZrw1Sz",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
+    "40 Bruckner - 901 - Apt 901 - $3053.27 -": "recxpajrHhP52et0S",
     "45-15 Colden Street - Apt 7M - $2593 -": "rec9bjD0mBcgMZNzG",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
     "604 Beech Terrace - Apt 1A - $3114.72 -": "recQMGwrGQyux5hYb",
@@ -156,5 +158,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-14T20:15:43.768487+00:00"
+  "updated_at": "2026-12-14T20:16:56.362165+00:00"
 }
