@@ -46,6 +46,7 @@
     "25 Legion Street - Apt 3A - $4986.23 -",
     "25-01 Queens Plaza North - Apt 201 - $3300 -",
     "25-01 Queens Plaza North - Apt 306 - $3400 -",
+    "25-01 Queens Plaza North - Apt 324 - $3300 -",
     "25-01 Queens Plaza North - Apt 325 - $3299 -",
     "25-01 Queens Plaza North - Apt 619 - $3500 -",
     "25-01 Queens Plaza North - Apt 623 - $3500 -",
@@ -123,6 +124,7 @@
     "25 Legion Street - Apt 3A - $4986.23 -": "rec9zbgkhTb9ru4NM",
     "25-01 Queens Plaza North - Apt 201 - $3300 -": "recTy7hupPNl8Utdj",
     "25-01 Queens Plaza North - Apt 306 - $3400 -": "recfwf4iysU7WqWNn",
+    "25-01 Queens Plaza North - Apt 324 - $3300 -": "recmZV94vkEnFz2A9",
     "25-01 Queens Plaza North - Apt 325 - $3299 -": "rec8O2b4OoYtYR69e",
     "25-01 Queens Plaza North - Apt 619 - $3500 -": "recK2qoBO5YdBqj7d",
     "25-01 Queens Plaza North - Apt 623 - $3500 -": "recacNVHPf8gbQRvq",
@@ -156,5 +158,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-14T19:09:46.980208+00:00"
+  "updated_at": "2026-12-14T19:27:54.554131+00:00"
 }
