@@ -41,7 +41,6 @@
     "234 East 203 Street - Apt 4C - $2890 -",
     "234 East 203 Street - Apt 5D - $2890 -",
     "237 Ralph Ave - Apt 3A - $2994.89 -",
-    "237 West 167th Stret - Apt 4E - $3071.87 -",
     "2422 Lyvere Street - Apt 2C - $3374.31 -",
     "25 Legion St - Apt 1A - $3756.78 -",
     "25 Legion Street - Apt 3A - $4986.23 -",
@@ -118,7 +117,6 @@
     "234 East 203 Street - Apt 4C - $2890 -": "recD1RrQcaxaBh1D1",
     "234 East 203 Street - Apt 5D - $2890 -": "recmQt0FGlhaYIHNS",
     "237 Ralph Ave - Apt 3A - $2994.89 -": "recqTApZEXzR9ssnC",
-    "237 West 167th Stret - Apt 4E - $3071.87 -": "recHEaZh5bE35y3F3",
     "2422 Lyvere Street - Apt 2C - $3374.31 -": "recPSh1xOWbklXlZS",
     "25 Legion St - Apt 1A - $3756.78 -": "rec0SXUM4gqZ6SyhU",
     "25 Legion Street - Apt 3A - $4986.23 -": "rec9zbgkhTb9ru4NM",
@@ -156,5 +154,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-14T19:55:18.400617+00:00"
+  "updated_at": "2026-12-14T19:55:59.986946+00:00"
 }
