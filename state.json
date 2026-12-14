@@ -60,6 +60,7 @@
     "604 Beech Terrace - Apt 1A - $3114.72 -",
     "63 Lewis Ave - Apt 2E - $2328.31 -",
     "637 East 176 St - Apt 7B - $1481.66 -",
+    "661 Manida Ave - Apt 1B - $1716.09 -",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -",
     "731-729 E 32nd Street Brooklyn, NY 11210 - Apt 5 - $2648.89 -",
@@ -135,6 +136,7 @@
     "604 Beech Terrace - Apt 1A - $3114.72 -": "recQMGwrGQyux5hYb",
     "63 Lewis Ave - Apt 2E - $2328.31 -": "reck3cSrOrNu9BSL0",
     "637 East 176 St - Apt 7B - $1481.66 -": "recBpV51rjMCPFvIJ",
+    "661 Manida Ave - Apt 1B - $1716.09 -": "recTiDGxvJO95bGjU",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -": "rec6jcYk7P3kKLmnl",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -": "reclHdbJSiJtRBSPx",
     "731-729 E 32nd Street Brooklyn, NY 11210 - Apt 5 - $2648.89 -": "recD0s3w1qtVKmNgn",
@@ -152,5 +154,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-14T18:02:47.048775+00:00"
+  "updated_at": "2026-12-14T18:25:47.235469+00:00"
 }
