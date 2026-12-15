@@ -54,7 +54,6 @@
     "321 Franklin Ave - Apt 4B - $3963 -",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -",
     "3914 15th Ave - Apt 1 Br - $3300 -",
-    "40 Bruckner - 901 - Apt 901 - $3053.27 -",
     "45-15 Colden Street - Apt 7M - $2593 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
     "482 Seneca Ave - Apt 2D - $1906.34 -",
@@ -131,7 +130,6 @@
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -": "recF4bPgoFz9OcM5R",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
-    "40 Bruckner - 901 - Apt 901 - $3053.27 -": "recxpajrHhP52et0S",
     "45-15 Colden Street - Apt 7M - $2593 -": "rec9bjD0mBcgMZNzG",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
     "482 Seneca Ave - Apt 2D - $1906.34 -": "recPB9sepojizYA2H",
@@ -156,5 +154,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-15T20:11:40.753217+00:00"
+  "updated_at": "2026-12-15T20:56:21.785191+00:00"
 }
