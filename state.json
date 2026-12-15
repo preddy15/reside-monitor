@@ -50,6 +50,7 @@
     "25-01 Queens Plaza North - Apt 917 - $3653 -",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -",
     "2809 Snyder Avenue - Apt 1A - $2834 -",
+    "3073 Barker Ave Apartments - OM - Studio - Apt Studio - $2835 -",
     "32-53 101 St - Apt 2D - $2878.85 -",
     "321 Franklin Ave - Apt 4B - $3963 -",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -",
@@ -126,6 +127,7 @@
     "25-01 Queens Plaza North - Apt 917 - $3653 -": "rec2hnJTLhiNxqNLb",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -": "reczcZDsaGNexFaW5",
     "2809 Snyder Avenue - Apt 1A - $2834 -": "recfFnLEJLpkJXjyD",
+    "3073 Barker Ave Apartments - OM - Studio - Apt Studio - $2835 -": "recXXFkhGz9Kax7P8",
     "32-53 101 St - Apt 2D - $2878.85 -": "recovkBpWzE4XkZqJ",
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -": "recF4bPgoFz9OcM5R",
@@ -154,5 +156,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-15T20:56:21.785191+00:00"
+  "updated_at": "2026-12-15T21:20:23.681117+00:00"
 }
