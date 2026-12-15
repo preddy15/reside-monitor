@@ -58,6 +58,7 @@
     "40 Bruckner - 901 - Apt 901 - $3053.27 -",
     "45-15 Colden Street - Apt 7M - $2593 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
+    "482 Seneca Ave - Apt 2D - $1906.34 -",
     "53 East 177 ST - Apt 1F - $3289.03 -",
     "604 Beech Terrace - Apt 1A - $3114.72 -",
     "63 Lewis Ave - Apt 2E - $2328.31 -",
@@ -136,6 +137,7 @@
     "40 Bruckner - 901 - Apt 901 - $3053.27 -": "recxpajrHhP52et0S",
     "45-15 Colden Street - Apt 7M - $2593 -": "rec9bjD0mBcgMZNzG",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
+    "482 Seneca Ave - Apt 2D - $1906.34 -": "recPB9sepojizYA2H",
     "53 East 177 ST - Apt 1F - $3289.03 -": "reccWTAz9pHjTPNZE",
     "604 Beech Terrace - Apt 1A - $3114.72 -": "recQMGwrGQyux5hYb",
     "63 Lewis Ave - Apt 2E - $2328.31 -": "reck3cSrOrNu9BSL0",
@@ -158,5 +160,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-15T15:50:54.554645+00:00"
+  "updated_at": "2026-12-15T15:51:49.299484+00:00"
 }
