@@ -34,7 +34,6 @@
     "2067 Anthony Avenue - Apt 508 - $3347.62 -",
     "2072 Anthony Ave - Apt 6I - $3037.47 -",
     "2072 Anthony Ave - Apt 8D - $3249.65 -",
-    "2120 Daly Avenue - Apt 6B - $1473.5 -",
     "2136 Honeywell - Apt 7A - $3883 -",
     "2140 Matthews Ave - Apt 4B - $2855.36 -",
     "2189 Arthur Ave - Apt 1A - $3375.11 -",
@@ -111,7 +110,6 @@
     "2067 Anthony Avenue - Apt 508 - $3347.62 -": "rec2YNlD3E1WsRw8e",
     "2072 Anthony Ave - Apt 6I - $3037.47 -": "recqHoPOQboy3J40q",
     "2072 Anthony Ave - Apt 8D - $3249.65 -": "recdcYvMuohDqkdGw",
-    "2120 Daly Avenue - Apt 6B - $1473.5 -": "rec8wpKONc267m1up",
     "2136 Honeywell - Apt 7A - $3883 -": "recSaWohJkLsjUCDX",
     "2140 Matthews Ave - Apt 4B - $2855.36 -": "rec7PMzbhOpe1w5nQ",
     "2189 Arthur Ave - Apt 1A - $3375.11 -": "recH8VC3sk2SO7gtq",
@@ -156,5 +154,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-15T15:18:12.842045+00:00"
+  "updated_at": "2026-12-15T15:22:38.209696+00:00"
 }
