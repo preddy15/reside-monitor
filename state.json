@@ -52,6 +52,7 @@
     "25-01 Queens Plaza North - Apt 802 - $3762 -",
     "25-01 Queens Plaza North - Apt 917 - $3653 -",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -",
+    "2809 Snyder Avenue - Apt 1A - $2834 -",
     "32-53 101 St - Apt 2D - $2878.85 -",
     "321 Franklin Ave - Apt 4B - $3963 -",
     "3914 15th Ave - Apt 1 Br - $3300 -",
@@ -130,6 +131,7 @@
     "25-01 Queens Plaza North - Apt 802 - $3762 -": "recB66zpK9T1Ee2vX",
     "25-01 Queens Plaza North - Apt 917 - $3653 -": "rec2hnJTLhiNxqNLb",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -": "reczcZDsaGNexFaW5",
+    "2809 Snyder Avenue - Apt 1A - $2834 -": "recfFnLEJLpkJXjyD",
     "32-53 101 St - Apt 2D - $2878.85 -": "recovkBpWzE4XkZqJ",
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
@@ -158,5 +160,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-15T16:34:27.593193+00:00"
+  "updated_at": "2026-12-15T18:48:10.577733+00:00"
 }
