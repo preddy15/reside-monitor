@@ -38,7 +38,6 @@
     "2140 Matthews Ave - Apt 4B - $2855.36 -",
     "2189 Arthur Ave - Apt 1A - $3375.11 -",
     "2203 Clarendon Rd - Apt 5D - $2288 -",
-    "234 East 203 Street - Apt 4C - $2890 -",
     "234 East 203 Street - Apt 5D - $2890 -",
     "237 Ralph Ave - Apt 3A - $2994.89 -",
     "25 Legion St - Apt 1A - $3756.78 -",
@@ -117,7 +116,6 @@
     "2140 Matthews Ave - Apt 4B - $2855.36 -": "rec7PMzbhOpe1w5nQ",
     "2189 Arthur Ave - Apt 1A - $3375.11 -": "recH8VC3sk2SO7gtq",
     "2203 Clarendon Rd - Apt 5D - $2288 -": "recR2JEd0D3XjdlD4",
-    "234 East 203 Street - Apt 4C - $2890 -": "recD1RrQcaxaBh1D1",
     "234 East 203 Street - Apt 5D - $2890 -": "recmQt0FGlhaYIHNS",
     "237 Ralph Ave - Apt 3A - $2994.89 -": "recqTApZEXzR9ssnC",
     "25 Legion St - Apt 1A - $3756.78 -": "rec0SXUM4gqZ6SyhU",
@@ -160,5 +158,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-15T20:05:38.666699+00:00"
+  "updated_at": "2026-12-15T20:11:11.814652+00:00"
 }
