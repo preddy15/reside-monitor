@@ -207,6 +207,22 @@ def recently_removed(last_removed_at: str | None) -> bool:
     return False
 
 
+MIN_ALERT_PRIORITY = 2
+
+
+def below_alert_priority(location: dict | None) -> bool:
+    """
+    True for listings scored 1/3 (a verified ZIP outside the target area).
+    They are still tracked in state/history, just not sent to Telegram.
+    Listings whose location could not be verified score 2/3 and still alert.
+    """
+    priority = priority_for_location(location)
+    if priority["score"] < MIN_ALERT_PRIORITY:
+        print(f"Skipping {priority['score']}/3 alert: {priority['reason']}")
+        return True
+    return False
+
+
 def send_telegram(message: str, parse_mode: str | None = None) -> None:
     if not BOT_TOKEN or not CHAT_ID:
         raise RuntimeError(
@@ -3154,6 +3170,8 @@ def run_fac_monitor() -> None:
     for event in alert_events:
         if event["event_type"] == "reappeared" and recently_removed(event.get("last_removed_at")):
             continue
+        if below_alert_priority(event["entry"].get("location")):
+            continue
         message = build_fac_notification(
             listing=event["listing"],
             location=event["entry"].get("location"),
@@ -3685,6 +3703,8 @@ def run_rockrose_monitor() -> None:
     for event in alerts:
         if event["event_type"] == "reappeared" and recently_removed(event.get("last_removed_at")):
             continue
+        if below_alert_priority(event["entry"].get("location")):
+            continue
         entry = event["entry"]
         send_telegram(
             build_rockrose_notification(
@@ -4196,6 +4216,8 @@ def run_mns_monitor() -> None:
 
     for event in alerts:
         if event["event_type"] == "reappeared" and recently_removed(event.get("last_removed_at")):
+            continue
+        if below_alert_priority(event["entry"].get("location")):
             continue
         entry = event["entry"]
         send_telegram(
@@ -4730,6 +4752,8 @@ def run_hpd_google_monitor():
                 if t.get("active"): t["active"]=False; t["last_removed_at"]=now; t["removal_count"]=int(t.get("removal_count",0))+1
     for prop,t,event,prev,removed,loc in alerts:
         if event == "reappeared" and recently_removed(removed):
+            continue
+        if below_alert_priority(loc):
             continue
         send_telegram(hpdg_message(prop,t,loc,event,t.get("first_seen"),prev,removed),parse_mode="HTML")
     history["updated_at"]=now
@@ -5430,6 +5454,8 @@ def run_mgny_monitor(send_telegram, geocode_fn, priority_fn, maps_fn, utc_now_fn
     for b, tier, location, event, previous_units in alerts:
         if event == "reappeared" and recently_removed(tier.get("last_removed_at")):
             continue
+        if below_alert_priority(location):
+            continue
         send_telegram(
             mgny_notification(b, tier, location, priority_fn, maps_fn, format_et_fn, event, tier.get("first_seen"), previous_units),
             parse_mode="HTML",
@@ -5851,6 +5877,8 @@ def run_taxace_monitor():
 
     for listing, entry, event, last_removed_at in alerts:
         if event == "reappeared" and recently_removed(last_removed_at):
+            continue
+        if below_alert_priority(entry.get("location")):
             continue
         send_telegram(
             taxace_message(
@@ -6468,6 +6496,8 @@ def run_sjp_monitor():
 
     for listing, entry, event, last_removed_at in alerts:
         if event == "reappeared" and recently_removed(last_removed_at):
+            continue
+        if below_alert_priority(entry.get("location")):
             continue
         send_telegram(
             sjp_message(
@@ -7149,6 +7179,8 @@ def run_ahg_monitor():
     for listing, entry, event, last_removed_at in alerts:
         if event == "reappeared" and recently_removed(last_removed_at):
             continue
+        if below_alert_priority(entry.get("location")):
+            continue
         send_telegram(
             ahg_message(
                 listing,
@@ -7581,6 +7613,8 @@ def run_shf_monitor():
     for listing, entry, event, last_removed_at in alerts:
         if event == "reappeared" and recently_removed(last_removed_at):
             continue
+        if below_alert_priority(entry.get("location")):
+            continue
         send_telegram(
             shf_message(
                 listing,
@@ -7776,6 +7810,8 @@ def run_normal_monitor() -> None:
         # and the prior baseline stays intact so the alert can be retried later.
         for event in new_events + reappeared_events:
             if event["event_type"] == "reappeared" and recently_removed(event.get("last_removed_at")):
+                continue
+            if below_alert_priority(event["entry"].get("location")):
                 continue
             entry = event["entry"]
             message = build_listing_notification(
