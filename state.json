@@ -4,7 +4,6 @@
   "options": [
     "100 South 9 St - Apt 406 - $2999 -",
     "1014 Ogden Avenue - Apt 3E - $3423.78 -",
-    "102 Central Ave - Apt 4F - $2481.01 -",
     "1044 Bedford Ave - Apt 3B - $2970.2 -",
     "1047 Ogden Ave - Apt 5E - $2887.2 -",
     "1047 Ogden Ave - Apt 5G - $3808.91 -",
@@ -40,7 +39,6 @@
     "2189 Arthur Ave - Apt 1A - $3375.11 -",
     "2203 Clarendon Rd - Apt 5D - $2288 -",
     "237 Ralph Ave - Apt 3A - $2994.89 -",
-    "25 Legion St - Apt 1A - $3756.78 -",
     "25 Legion Street - Apt 3A - $4986.23 -",
     "25-01 Queens Plaza North - Apt 201 - $3300 -",
     "25-01 Queens Plaza North - Apt 306 - $3400 -",
@@ -55,9 +53,7 @@
     "321 Franklin Ave - Apt 4B - $3963 -",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -",
     "3914 15th Ave - Apt 1 Br - $3300 -",
-    "45-15 Colden Street - Apt 7M - $2593 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
-    "482 Seneca Ave - Apt 2D - $1906.34 -",
     "53 East 177 ST - Apt 1F - $3289.03 -",
     "63 Lewis Ave - Apt 2E - $2328.31 -",
     "637 East 176 St - Apt 7B - $1481.66 -",
@@ -81,7 +77,6 @@
   "project_record_ids": {
     "100 South 9 St - Apt 406 - $2999 -": "recPVAo3YKcG06iLD",
     "1014 Ogden Avenue - Apt 3E - $3423.78 -": "recBTi6ieNpwzghy5",
-    "102 Central Ave - Apt 4F - $2481.01 -": "recpg4UDrCUKp1jf5",
     "1044 Bedford Ave - Apt 3B - $2970.2 -": "recUivCyjjys5SFjm",
     "1047 Ogden Ave - Apt 5E - $2887.2 -": "recHd2NjfepK1FKCE",
     "1047 Ogden Ave - Apt 5G - $3808.91 -": "recrHMWtk9faRXdVB",
@@ -117,7 +112,6 @@
     "2189 Arthur Ave - Apt 1A - $3375.11 -": "recH8VC3sk2SO7gtq",
     "2203 Clarendon Rd - Apt 5D - $2288 -": "recR2JEd0D3XjdlD4",
     "237 Ralph Ave - Apt 3A - $2994.89 -": "recqTApZEXzR9ssnC",
-    "25 Legion St - Apt 1A - $3756.78 -": "rec0SXUM4gqZ6SyhU",
     "25 Legion Street - Apt 3A - $4986.23 -": "rec9zbgkhTb9ru4NM",
     "25-01 Queens Plaza North - Apt 201 - $3300 -": "recTy7hupPNl8Utdj",
     "25-01 Queens Plaza North - Apt 306 - $3400 -": "recfwf4iysU7WqWNn",
@@ -132,9 +126,7 @@
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -": "recF4bPgoFz9OcM5R",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
-    "45-15 Colden Street - Apt 7M - $2593 -": "rec9bjD0mBcgMZNzG",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
-    "482 Seneca Ave - Apt 2D - $1906.34 -": "recPB9sepojizYA2H",
     "53 East 177 ST - Apt 1F - $3289.03 -": "reccWTAz9pHjTPNZE",
     "63 Lewis Ave - Apt 2E - $2328.31 -": "reck3cSrOrNu9BSL0",
     "637 East 176 St - Apt 7B - $1481.66 -": "recBpV51rjMCPFvIJ",
@@ -156,5 +148,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-16T15:59:19.622837+00:00"
+  "updated_at": "2026-12-16T17:14:32.300472+00:00"
 }
