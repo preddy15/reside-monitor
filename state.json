@@ -19,6 +19,7 @@
     "1440 Amsterdam Avenue - Apt : 1 Bedroom - $3595 -",
     "1440 Amsterdam Avenue - Apt Studio - $3195 -",
     "1457 Flatbush Ave - Apt 408 - $3290.11 -",
+    "1484 Watson Ave - Apt A23 - $3578.01 -",
     "1484 Watson Ave - Apt A51 - $3778.62 -",
     "1484 Watson Ave - Apt E12 - $3608.89 -",
     "1543 E 19th - Apt 3E - $2484.69 -",
@@ -95,6 +96,7 @@
     "1440 Amsterdam Avenue - Apt : 1 Bedroom - $3595 -": "recfXtIqykxtNB3g9",
     "1440 Amsterdam Avenue - Apt Studio - $3195 -": "recI4FJHu3ObeTUOA",
     "1457 Flatbush Ave - Apt 408 - $3290.11 -": "rec0jytu8SdmI6Oa3",
+    "1484 Watson Ave - Apt A23 - $3578.01 -": "recnZfyXAHD6lutuX",
     "1484 Watson Ave - Apt A51 - $3778.62 -": "recEg2dvsA6sGguyU",
     "1484 Watson Ave - Apt E12 - $3608.89 -": "recBF9YaLElK69DN6",
     "1543 E 19th - Apt 3E - $2484.69 -": "rec5kmMNaiGF8Z2tX",
@@ -154,5 +156,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-16T15:58:32.816673+00:00"
+  "updated_at": "2026-12-16T15:59:19.622837+00:00"
 }
