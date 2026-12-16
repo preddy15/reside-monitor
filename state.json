@@ -20,6 +20,7 @@
     "146 Linden Blvd - Apt 7A - $2188.83 -",
     "1484 Watson Ave - Apt A23 - $3578.01 -",
     "1484 Watson Ave - Apt A51 - $3778.62 -",
+    "1484 Watson Ave - Apt B51 - $3778.62 -",
     "1484 Watson Ave - Apt E12 - $3608.89 -",
     "1543 E 19th - Apt 3E - $2484.69 -",
     "16 Dupont Street - Apt 30A - $3128 -",
@@ -91,6 +92,7 @@
     "146 Linden Blvd - Apt 7A - $2188.83 -": "recqhtntZy7z3nISM",
     "1484 Watson Ave - Apt A23 - $3578.01 -": "recnZfyXAHD6lutuX",
     "1484 Watson Ave - Apt A51 - $3778.62 -": "recEg2dvsA6sGguyU",
+    "1484 Watson Ave - Apt B51 - $3778.62 -": "rec8phmWO3XciS75E",
     "1484 Watson Ave - Apt E12 - $3608.89 -": "recBF9YaLElK69DN6",
     "1543 E 19th - Apt 3E - $2484.69 -": "rec5kmMNaiGF8Z2tX",
     "16 Dupont Street - Apt 30A - $3128 -": "rec446AvWeh2q93mq",
@@ -144,5 +146,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-16T19:26:30.251454+00:00"
+  "updated_at": "2026-12-16T19:35:18.064919+00:00"
 }
