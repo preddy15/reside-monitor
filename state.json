@@ -37,6 +37,7 @@
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -",
     "2047 Ryer Ave - Apt 6J - $4347 -",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -",
+    "2073 Anthony Avenue - Apt 501 - $2776.99 -",
     "2189 Arthur Ave - Apt 1A - $3375.11 -",
     "2203 Clarendon Rd - Apt 5D - $2288 -",
     "237 Ralph Ave - Apt 3A - $2994.89 -",
@@ -111,6 +112,7 @@
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -": "recUTiWpz8HJjpCTj",
     "2047 Ryer Ave - Apt 6J - $4347 -": "recbDMCgT33TT8ZjD",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -": "rec2YNlD3E1WsRw8e",
+    "2073 Anthony Avenue - Apt 501 - $2776.99 -": "rec6i7hHlTDlAPe2f",
     "2189 Arthur Ave - Apt 1A - $3375.11 -": "recH8VC3sk2SO7gtq",
     "2203 Clarendon Rd - Apt 5D - $2288 -": "recR2JEd0D3XjdlD4",
     "237 Ralph Ave - Apt 3A - $2994.89 -": "recqTApZEXzR9ssnC",
@@ -150,5 +152,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-17T16:03:09.372880+00:00"
+  "updated_at": "2026-12-17T16:21:01.451132+00:00"
 }
