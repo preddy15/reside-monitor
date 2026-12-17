@@ -36,6 +36,7 @@
     "1975 Madison Ave - Apt 706 - $3995 -",
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -",
+    "2120 Daly Avenue - Apt 6B - $1473.5 -",
     "2189 Arthur Ave - Apt 1A - $3375.11 -",
     "2203 Clarendon Rd - Apt 5D - $2288 -",
     "237 Ralph Ave - Apt 3A - $2994.89 -",
@@ -108,6 +109,7 @@
     "1975 Madison Ave - Apt 706 - $3995 -": "recWhEnpwtEaNKFI1",
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -": "recUTiWpz8HJjpCTj",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -": "rec2YNlD3E1WsRw8e",
+    "2120 Daly Avenue - Apt 6B - $1473.5 -": "rec8wpKONc267m1up",
     "2189 Arthur Ave - Apt 1A - $3375.11 -": "recH8VC3sk2SO7gtq",
     "2203 Clarendon Rd - Apt 5D - $2288 -": "recR2JEd0D3XjdlD4",
     "237 Ralph Ave - Apt 3A - $2994.89 -": "recqTApZEXzR9ssnC",
@@ -146,5 +148,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-16T21:34:48.970814+00:00"
+  "updated_at": "2026-12-17T14:31:51.074265+00:00"
 }
