@@ -64,6 +64,7 @@
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -",
     "731-729 E 32nd Street Brooklyn, NY 11210 - Apt 5 - $2648.89 -",
+    "765 East 214 Street - Apt 506 - $3036.6 -",
     "785 Fairmount Place - Apt 3D - $3084.65 -",
     "87-65 71st Street - Apt 6C - $1600 -",
     "9-24 Main Ave - Apt 505 - $2915.95 -",
@@ -139,6 +140,7 @@
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -": "rec6jcYk7P3kKLmnl",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -": "reclHdbJSiJtRBSPx",
     "731-729 E 32nd Street Brooklyn, NY 11210 - Apt 5 - $2648.89 -": "recD0s3w1qtVKmNgn",
+    "765 East 214 Street - Apt 506 - $3036.6 -": "recIX2qh235VHVCvq",
     "785 Fairmount Place - Apt 3D - $3084.65 -": "recbeA24iDPl03ykc",
     "87-65 71st Street - Apt 6C - $1600 -": "recIjirrFuL1MG5iC",
     "9-24 Main Ave - Apt 505 - $2915.95 -": "recOQrJHUkNcVd53x",
@@ -152,5 +154,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-17T16:21:01.451132+00:00"
+  "updated_at": "2026-12-17T19:35:27.511965+00:00"
 }
