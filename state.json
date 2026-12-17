@@ -57,8 +57,6 @@
     "32-53 101 St - Apt 2D - $2878.85 -",
     "321 Franklin Ave - Apt 4B - $3963 -",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -",
-    "365 Bond St - Apt C209 - $975.41 -",
-    "365 Bond St - Apt C509 - $946.11 -",
     "3914 15th Ave - Apt 1 Br - $3300 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
     "53 East 177 ST - Apt 1F - $3289.03 -",
@@ -137,8 +135,6 @@
     "32-53 101 St - Apt 2D - $2878.85 -": "recovkBpWzE4XkZqJ",
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -": "recF4bPgoFz9OcM5R",
-    "365 Bond St - Apt C209 - $975.41 -": "rectsdrHHcsnVbrTx",
-    "365 Bond St - Apt C509 - $946.11 -": "reccDyPttDsL2Zzqy",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
     "53 East 177 ST - Apt 1F - $3289.03 -": "reccWTAz9pHjTPNZE",
@@ -162,5 +158,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-17T20:41:00.858420+00:00"
+  "updated_at": "2026-12-17T20:50:32.362906+00:00"
 }
