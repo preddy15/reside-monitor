@@ -10,6 +10,7 @@
     "106 Mt. Hope Place - Apt 3D - $2747.44 -",
     "106 Mt. Hope Place - Apt 6C - $2727.02 -",
     "111 Troutman Street - Apt 4B - $2400 -",
+    "1151 Hoe Ave Bronx, NY 10459 - Apt 4C - $3259.67 -",
     "1169 Hoe Ave - Apt 4E - $3570.26 -",
     "1315 Findlay Ave - Apt 3B - $2851 -",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -",
@@ -86,6 +87,7 @@
     "106 Mt. Hope Place - Apt 3D - $2747.44 -": "recX5UI8jXOGMGZBL",
     "106 Mt. Hope Place - Apt 6C - $2727.02 -": "recrpwbaoI352905D",
     "111 Troutman Street - Apt 4B - $2400 -": "recHG9A6YDKLwNh9f",
+    "1151 Hoe Ave Bronx, NY 10459 - Apt 4C - $3259.67 -": "rechZR2v203M2nUqq",
     "1169 Hoe Ave - Apt 4E - $3570.26 -": "recezVK2mCAW5PVa9",
     "1315 Findlay Ave - Apt 3B - $2851 -": "reclrMTSGse7PP0rb",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -": "recN9sJ60POwokBlF",
@@ -154,5 +156,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-17T19:35:27.511965+00:00"
+  "updated_at": "2026-12-17T19:38:05.775179+00:00"
 }
