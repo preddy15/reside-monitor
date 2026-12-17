@@ -51,6 +51,7 @@
     "25-01 Queens Plaza North - Apt 802 - $3762 -",
     "25-01 Queens Plaza North - Apt 917 - $3653 -",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -",
+    "253 Clarkson Ave - Apt 2B - $2311.87 -",
     "2817 Atlantic Ave - Apt 3F - $3919.91 -",
     "2817 Atlantic Avenue - Apt 5F - $3967.34 -",
     "32-53 101 St - Apt 2D - $2878.85 -",
@@ -128,6 +129,7 @@
     "25-01 Queens Plaza North - Apt 802 - $3762 -": "recB66zpK9T1Ee2vX",
     "25-01 Queens Plaza North - Apt 917 - $3653 -": "rec2hnJTLhiNxqNLb",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -": "reczcZDsaGNexFaW5",
+    "253 Clarkson Ave - Apt 2B - $2311.87 -": "recyuFEkDzyYH7waE",
     "2817 Atlantic Ave - Apt 3F - $3919.91 -": "recohJHUE14cxKLhn",
     "2817 Atlantic Avenue - Apt 5F - $3967.34 -": "recrgrLTMs1Q1aM4w",
     "32-53 101 St - Apt 2D - $2878.85 -": "recovkBpWzE4XkZqJ",
@@ -156,5 +158,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-17T19:38:05.775179+00:00"
+  "updated_at": "2026-12-17T20:31:13.033668+00:00"
 }
