@@ -54,6 +54,7 @@
     "25-01 Queens Plaza North - Apt 917 - $3653 -",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -",
     "253 Clarkson Ave - Apt 2B - $2311.87 -",
+    "28-08 38th Avenue - Apt 1 BR - $3661 -",
     "2817 Atlantic Ave - Apt 3F - $3919.91 -",
     "2817 Atlantic Avenue - Apt 5F - $3967.34 -",
     "32-53 101 St - Apt 2D - $2878.85 -",
@@ -142,6 +143,7 @@
     "25-01 Queens Plaza North - Apt 917 - $3653 -": "rec2hnJTLhiNxqNLb",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -": "reczcZDsaGNexFaW5",
     "253 Clarkson Ave - Apt 2B - $2311.87 -": "recyuFEkDzyYH7waE",
+    "28-08 38th Avenue - Apt 1 BR - $3661 -": "recwvBBTFfBtVk1tt",
     "2817 Atlantic Ave - Apt 3F - $3919.91 -": "recohJHUE14cxKLhn",
     "2817 Atlantic Avenue - Apt 5F - $3967.34 -": "recrgrLTMs1Q1aM4w",
     "32-53 101 St - Apt 2D - $2878.85 -": "recovkBpWzE4XkZqJ",
@@ -178,5 +180,5 @@
     "Williamsburg Apex - Apt 326 - $3105 -": "recF3LEZ3p687aSTy"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-21T20:32:36.072939+00:00"
+  "updated_at": "2026-12-21T20:41:13.372051+00:00"
 }
