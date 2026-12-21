@@ -60,6 +60,8 @@
     "321 Franklin Ave - Apt 4B - $3963 -",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -",
     "3602 Holland Avenue - Apt Studios - $2684 -",
+    "365 Bond St - Apt C209 - $975.41 -",
+    "365 Bond St - Apt C509 - $946.11 -",
     "3914 15th Ave - Apt 1 Br - $3300 -",
     "45-15 Colden St - Apt 4D - $2593 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
@@ -147,6 +149,8 @@
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -": "recF4bPgoFz9OcM5R",
     "3602 Holland Avenue - Apt Studios - $2684 -": "recKu7fvfzRUj4bV2",
+    "365 Bond St - Apt C209 - $975.41 -": "rectsdrHHcsnVbrTx",
+    "365 Bond St - Apt C509 - $946.11 -": "reccDyPttDsL2Zzqy",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
     "45-15 Colden St - Apt 4D - $2593 -": "recD5PrHJJjG0UbQI",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
@@ -176,5 +180,5 @@
     "Williamsburg Apex - Apt 326 - $3105 -": "recF3LEZ3p687aSTy"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-21T19:44:48.061371+00:00"
+  "updated_at": "2026-12-21T19:48:46.654893+00:00"
 }
