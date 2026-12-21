@@ -37,7 +37,6 @@
     "1975 Madison - Apt 104 - $3300 -",
     "1975 Madison Ave - Apt 704 - $4230 -",
     "1975 Madison Ave - Apt 706 - $3995 -",
-    "1988 Anthony Avenue - 4D - Apt 4D - $2826.81 -",
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -",
     "2047 Ryer Ave - Apt 6J - $4347 -",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -",
@@ -120,7 +119,6 @@
     "1975 Madison - Apt 104 - $3300 -": "reciqpPUO1grN6fKi",
     "1975 Madison Ave - Apt 704 - $4230 -": "receYAKSjTBL745A3",
     "1975 Madison Ave - Apt 706 - $3995 -": "recWhEnpwtEaNKFI1",
-    "1988 Anthony Avenue - 4D - Apt 4D - $2826.81 -": "recTN5HThuU5o6BFp",
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -": "recUTiWpz8HJjpCTj",
     "2047 Ryer Ave - Apt 6J - $4347 -": "recbDMCgT33TT8ZjD",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -": "rec2YNlD3E1WsRw8e",
@@ -168,5 +166,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-21T17:25:54.958059+00:00"
+  "updated_at": "2026-12-21T17:26:29.073639+00:00"
 }
