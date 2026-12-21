@@ -64,7 +64,6 @@
     "3914 15th Ave - Apt 1 Br - $3300 -",
     "45-15 Colden St - Apt 4D - $2593 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
-    "49 Borinquen Place - Apt 202 - $3538 -",
     "51 West 174 Street - Apt 3B - $3161.07 -",
     "53 East 177 ST - Apt 1F - $3289.03 -",
     "63 Lewis Ave - Apt 2E - $2328.31 -",
@@ -153,7 +152,6 @@
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
     "45-15 Colden St - Apt 4D - $2593 -": "recD5PrHJJjG0UbQI",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
-    "49 Borinquen Place - Apt 202 - $3538 -": "recLRqD5Lm2bxCxay",
     "51 West 174 Street - Apt 3B - $3161.07 -": "recu8iloMptNlWwTS",
     "53 East 177 ST - Apt 1F - $3289.03 -": "reccWTAz9pHjTPNZE",
     "63 Lewis Ave - Apt 2E - $2328.31 -": "reck3cSrOrNu9BSL0",
@@ -180,5 +178,5 @@
     "Williamsburg Apex - Apt 326 - $3105 -": "recF3LEZ3p687aSTy"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-21T20:41:13.372051+00:00"
+  "updated_at": "2026-12-21T20:51:21.027374+00:00"
 }
