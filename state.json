@@ -69,6 +69,7 @@
     "731-729 E 32nd Street Brooklyn, NY 11210 - Apt 5 - $2648.89 -",
     "765 East 214 Street - Apt 506 - $3036.6 -",
     "785 Fairmount Place - Apt 3D - $3084.65 -",
+    "82-77 116 St - Apt 7A - $2884 -",
     "87-65 71st Street - Apt 6C - $1600 -",
     "9-24 Main Ave - Apt 505 - $2915.95 -",
     "938 Bushwick Ave - Apt 4F - $2477.59 -",
@@ -148,6 +149,7 @@
     "731-729 E 32nd Street Brooklyn, NY 11210 - Apt 5 - $2648.89 -": "recD0s3w1qtVKmNgn",
     "765 East 214 Street - Apt 506 - $3036.6 -": "recIX2qh235VHVCvq",
     "785 Fairmount Place - Apt 3D - $3084.65 -": "recbeA24iDPl03ykc",
+    "82-77 116 St - Apt 7A - $2884 -": "recIc0LIMZC9hhW4B",
     "87-65 71st Street - Apt 6C - $1600 -": "recIjirrFuL1MG5iC",
     "9-24 Main Ave - Apt 505 - $2915.95 -": "recOQrJHUkNcVd53x",
     "938 Bushwick Ave - Apt 4F - $2477.59 -": "recjlYwamOBUWZGwl",
@@ -160,5 +162,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-21T15:46:56.547242+00:00"
+  "updated_at": "2026-12-21T15:53:03.125322+00:00"
 }
