@@ -13,6 +13,7 @@
     "1151 Hoe Ave Bronx, NY 10459 - Apt 4C - $3259.67 -",
     "1169 Hoe Ave - Apt 4E - $3570.26 -",
     "1315 Findlay Ave - Apt 3B - $2851 -",
+    "132-77 Metropilitan Ave - Apt 4G - $1709.26 - Senior Preferece 60+",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -",
     "1440 Amsterdam Avenue - Apt 702 - $3195 -",
     "1440 Amsterdam Avenue - Apt : 1 Bedroom - $3595 -",
@@ -93,6 +94,7 @@
     "1151 Hoe Ave Bronx, NY 10459 - Apt 4C - $3259.67 -": "rechZR2v203M2nUqq",
     "1169 Hoe Ave - Apt 4E - $3570.26 -": "recezVK2mCAW5PVa9",
     "1315 Findlay Ave - Apt 3B - $2851 -": "reclrMTSGse7PP0rb",
+    "132-77 Metropilitan Ave - Apt 4G - $1709.26 - Senior Preferece 60+": "reciqKV4YYBMjUPj9",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -": "recN9sJ60POwokBlF",
     "1440 Amsterdam Avenue - Apt 702 - $3195 -": "recS5S5PuXzT0NriJ",
     "1440 Amsterdam Avenue - Apt : 1 Bedroom - $3595 -": "recfXtIqykxtNB3g9",
@@ -162,5 +164,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-21T15:53:03.125322+00:00"
+  "updated_at": "2026-12-21T15:54:01.733302+00:00"
 }
