@@ -25,7 +25,6 @@
     "1484 Watson Ave - Apt E12 - $3608.89 -",
     "1541 New York Ave - Apt 4F - $2536.89 -",
     "1543 E 19th - Apt 3E - $2484.69 -",
-    "1546 Castleton Avenue, Staten Island - Studio - Apt 3A - $892.17 -",
     "16 Dupont Street - Apt 30A - $3128 -",
     "1601 Dekalb Ave - 3 Bedroom - Apt - $3544 -",
     "1601 Dekalb Ave - 3 Bedroom - Apt 901 - $3544 - MI",
@@ -104,7 +103,6 @@
     "1484 Watson Ave - Apt E12 - $3608.89 -": "recBF9YaLElK69DN6",
     "1541 New York Ave - Apt 4F - $2536.89 -": "recPv8y3rcCWGqvIs",
     "1543 E 19th - Apt 3E - $2484.69 -": "rec5kmMNaiGF8Z2tX",
-    "1546 Castleton Avenue, Staten Island - Studio - Apt 3A - $892.17 -": "rectVeKeSsVRCLVbs",
     "16 Dupont Street - Apt 30A - $3128 -": "rec446AvWeh2q93mq",
     "1601 Dekalb Ave - 3 Bedroom - Apt - $3544 -": "recW0lRTfdx1kgdou",
     "1601 Dekalb Ave - 3 Bedroom - Apt 901 - $3544 - MI": "recd90tDGJ4T0hvfK",
@@ -160,5 +158,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-18T16:00:54.253856+00:00"
+  "updated_at": "2026-12-21T14:20:55.562838+00:00"
 }
