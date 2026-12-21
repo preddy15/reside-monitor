@@ -12,6 +12,7 @@
     "111 Troutman Street - Apt 4B - $2400 -",
     "1151 Hoe Ave Bronx, NY 10459 - Apt 4C - $3259.67 -",
     "1169 Hoe Ave - Apt 4E - $3570.26 -",
+    "1258 Shakespeare Avenue - Apt 408 - $3094.54 -",
     "1315 Findlay Ave - Apt 3B - $2851 -",
     "132-77 Metropilitan Ave - Apt 4G - $1709.26 - Senior Preferece 60+",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -",
@@ -100,6 +101,7 @@
     "111 Troutman Street - Apt 4B - $2400 -": "recHG9A6YDKLwNh9f",
     "1151 Hoe Ave Bronx, NY 10459 - Apt 4C - $3259.67 -": "rechZR2v203M2nUqq",
     "1169 Hoe Ave - Apt 4E - $3570.26 -": "recezVK2mCAW5PVa9",
+    "1258 Shakespeare Avenue - Apt 408 - $3094.54 -": "reczUovEWjiEWp3V1",
     "1315 Findlay Ave - Apt 3B - $2851 -": "reclrMTSGse7PP0rb",
     "132-77 Metropilitan Ave - Apt 4G - $1709.26 - Senior Preferece 60+": "reciqKV4YYBMjUPj9",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -": "recN9sJ60POwokBlF",
@@ -178,5 +180,5 @@
     "Williamsburg Apex - Apt 326 - $3105 -": "recF3LEZ3p687aSTy"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-21T20:51:21.027374+00:00"
+  "updated_at": "2026-12-21T21:04:25.364303+00:00"
 }
