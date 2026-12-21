@@ -24,6 +24,7 @@
     "1484 Watson Ave - Apt A51 - $3778.62 -",
     "1484 Watson Ave - Apt B51 - $3778.62 -",
     "1484 Watson Ave - Apt E12 - $3608.89 -",
+    "1484 Watson Avenue - Apt E33 - $3608.89 -",
     "1541 New York Ave - Apt 4F - $2536.89 -",
     "1543 E 19th - Apt 3E - $2484.69 -",
     "16 Dupont Street - Apt 30A - $3128 -",
@@ -105,6 +106,7 @@
     "1484 Watson Ave - Apt A51 - $3778.62 -": "recEg2dvsA6sGguyU",
     "1484 Watson Ave - Apt B51 - $3778.62 -": "rec8phmWO3XciS75E",
     "1484 Watson Ave - Apt E12 - $3608.89 -": "recBF9YaLElK69DN6",
+    "1484 Watson Avenue - Apt E33 - $3608.89 -": "recWsBUW2VU886p6O",
     "1541 New York Ave - Apt 4F - $2536.89 -": "recPv8y3rcCWGqvIs",
     "1543 E 19th - Apt 3E - $2484.69 -": "rec5kmMNaiGF8Z2tX",
     "16 Dupont Street - Apt 30A - $3128 -": "rec446AvWeh2q93mq",
@@ -164,5 +166,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-21T15:54:01.733302+00:00"
+  "updated_at": "2026-12-21T16:18:05.243221+00:00"
 }
