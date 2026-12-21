@@ -59,6 +59,7 @@
     "32-53 101 St - Apt 2D - $2878.85 -",
     "321 Franklin Ave - Apt 4B - $3963 -",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -",
+    "3602 Holland Avenue - Apt Studios - $2684 -",
     "3914 15th Ave - Apt 1 Br - $3300 -",
     "45-15 Colden St - Apt 4D - $2593 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
@@ -142,6 +143,7 @@
     "32-53 101 St - Apt 2D - $2878.85 -": "recovkBpWzE4XkZqJ",
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -": "recF4bPgoFz9OcM5R",
+    "3602 Holland Avenue - Apt Studios - $2684 -": "recKu7fvfzRUj4bV2",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
     "45-15 Colden St - Apt 4D - $2593 -": "recD5PrHJJjG0UbQI",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
@@ -168,5 +170,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-21T17:36:36.123978+00:00"
+  "updated_at": "2026-12-21T19:33:59.181625+00:00"
 }
