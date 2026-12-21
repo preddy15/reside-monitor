@@ -59,6 +59,7 @@
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -",
     "3914 15th Ave - Apt 1 Br - $3300 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
+    "51 West 174 Street - Apt 3B - $3161.07 -",
     "53 East 177 ST - Apt 1F - $3289.03 -",
     "63 Lewis Ave - Apt 2E - $2328.31 -",
     "637 East 176 St - Apt 7B - $1481.66 -",
@@ -137,6 +138,7 @@
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -": "recF4bPgoFz9OcM5R",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
+    "51 West 174 Street - Apt 3B - $3161.07 -": "recu8iloMptNlWwTS",
     "53 East 177 ST - Apt 1F - $3289.03 -": "reccWTAz9pHjTPNZE",
     "63 Lewis Ave - Apt 2E - $2328.31 -": "reck3cSrOrNu9BSL0",
     "637 East 176 St - Apt 7B - $1481.66 -": "recBpV51rjMCPFvIJ",
@@ -158,5 +160,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-21T14:20:55.562838+00:00"
+  "updated_at": "2026-12-21T15:46:56.547242+00:00"
 }
