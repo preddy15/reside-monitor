@@ -60,6 +60,7 @@
     "321 Franklin Ave - Apt 4B - $3963 -",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -",
     "3914 15th Ave - Apt 1 Br - $3300 -",
+    "45-15 Colden St - Apt 4D - $2593 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
     "51 West 174 Street - Apt 3B - $3161.07 -",
     "53 East 177 ST - Apt 1F - $3289.03 -",
@@ -142,6 +143,7 @@
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -": "recF4bPgoFz9OcM5R",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
+    "45-15 Colden St - Apt 4D - $2593 -": "recD5PrHJJjG0UbQI",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
     "51 West 174 Street - Apt 3B - $3161.07 -": "recu8iloMptNlWwTS",
     "53 East 177 ST - Apt 1F - $3289.03 -": "reccWTAz9pHjTPNZE",
@@ -166,5 +168,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-21T17:26:29.073639+00:00"
+  "updated_at": "2026-12-21T17:36:36.123978+00:00"
 }
