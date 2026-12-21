@@ -7,12 +7,6 @@
       "unit": "4N",
       "url": "https://www.mns.com/details/240428/rental/morris+heights/bronx"
     },
-    "260 gold st||517": {
-      "address": "260 Gold ST",
-      "rent": "$2,658.00",
-      "unit": "517",
-      "url": "https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn"
-    },
     "36 20 steinway st||205": {
       "address": "36-20 Steinway ST",
       "rent": "$5,096.00",
@@ -26,5 +20,5 @@
       "url": "https://www.mns.com/details/241052/rental/long+island+city/queens"
     }
   },
-  "updated_at": "2026-12-16T15:46:12.369317+00:00"
+  "updated_at": "2026-12-21T21:02:13.838499+00:00"
 }
