@@ -11,7 +11,7 @@
       "first_seen": "2026-08-20T03:36:15.929478+00:00",
       "first_seen_source": "mns_history_migration",
       "last_removed_at": null,
-      "last_seen": "2026-12-21T21:02:13.838406+00:00",
+      "last_seen": "2026-12-22T15:40:45.870832+00:00",
       "location": null,
       "removal_count": 0,
       "rent": "$2,653.00",
@@ -167,7 +167,7 @@
       "url": "https://www.mns.com/details/241002/rental/gramercy+park/manhattan"
     },
     "36 20 steinway st||205": {
-      "active": true,
+      "active": false,
       "address": "36-20 Steinway ST",
       "appearance_count": 1,
       "bathrooms": "1",
@@ -183,7 +183,7 @@
       },
       "first_seen": "2026-12-03T15:52:58.698638+00:00",
       "first_seen_source": "observed",
-      "last_removed_at": null,
+      "last_removed_at": "2026-12-22T15:40:45.870832+00:00",
       "last_seen": "2026-12-21T21:02:13.838406+00:00",
       "location": {
         "borough": "Queens",
@@ -193,7 +193,7 @@
         "neighborhood": "Long Island City",
         "postcode": "11101"
       },
-      "removal_count": 0,
+      "removal_count": 1,
       "rent": "$5,096.00",
       "source": "MNS",
       "sqft": null,
@@ -219,7 +219,7 @@
       "first_seen": "2026-11-10T22:07:51.345759+00:00",
       "first_seen_source": "observed",
       "last_removed_at": "2026-12-02T14:46:47.152527+00:00",
-      "last_seen": "2026-12-21T21:02:13.838406+00:00",
+      "last_seen": "2026-12-22T15:40:45.870832+00:00",
       "location": {
         "borough": "Queens",
         "display_name": "36-20 STEINWAY STREET, Long Island City, NY, USA",
@@ -572,6 +572,6 @@
       "url": "https://www.mns.com/details/240766/rental/tribeca/manhattan"
     }
   },
-  "updated_at": "2026-12-21T21:02:13.842170+00:00",
+  "updated_at": "2026-12-22T15:40:45.871244+00:00",
   "version": 1
 }
