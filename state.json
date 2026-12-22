@@ -63,6 +63,7 @@
     "3602 Holland Avenue - Apt Studios - $2684 -",
     "3914 15th Ave - Apt 1 Br - $3300 -",
     "45-15 Colden St - Apt 4D - $2593 -",
+    "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
     "51 West 174 Street - Apt 3B - $3161.07 -",
     "53 East 177 ST - Apt 1F - $3289.03 -",
@@ -152,6 +153,7 @@
     "3602 Holland Avenue - Apt Studios - $2684 -": "recKu7fvfzRUj4bV2",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
     "45-15 Colden St - Apt 4D - $2593 -": "recD5PrHJJjG0UbQI",
+    "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -": "rectU4xgi6HfE9ndi",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
     "51 West 174 Street - Apt 3B - $3161.07 -": "recu8iloMptNlWwTS",
     "53 East 177 ST - Apt 1F - $3289.03 -": "reccWTAz9pHjTPNZE",
@@ -180,5 +182,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-22T15:57:03.949019+00:00"
+  "updated_at": "2026-12-22T16:00:32.720607+00:00"
 }
