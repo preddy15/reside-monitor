@@ -20,7 +20,6 @@
     "1440 Amsterdam Avenue - Apt : 1 Bedroom - $3595 -",
     "1440 Amsterdam Avenue - Apt Studio - $3195 -",
     "1457 Flatbush Ave - Apt 408 - $3290.11 -",
-    "148 Bleecker St - Apt 1C - $2595.68 -",
     "1484 Watson Ave - Apt A23 - $3578.01 -",
     "1484 Watson Ave - Apt A51 - $3778.62 -",
     "1484 Watson Ave - Apt B51 - $3778.62 -",
@@ -111,7 +110,6 @@
     "1440 Amsterdam Avenue - Apt : 1 Bedroom - $3595 -": "recfXtIqykxtNB3g9",
     "1440 Amsterdam Avenue - Apt Studio - $3195 -": "recI4FJHu3ObeTUOA",
     "1457 Flatbush Ave - Apt 408 - $3290.11 -": "rec0jytu8SdmI6Oa3",
-    "148 Bleecker St - Apt 1C - $2595.68 -": "recSR60Y8VNKW24aM",
     "1484 Watson Ave - Apt A23 - $3578.01 -": "recnZfyXAHD6lutuX",
     "1484 Watson Ave - Apt A51 - $3778.62 -": "recEg2dvsA6sGguyU",
     "1484 Watson Ave - Apt B51 - $3778.62 -": "rec8phmWO3XciS75E",
@@ -184,5 +182,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-22T17:17:39.116811+00:00"
+  "updated_at": "2026-12-22T17:26:29.864095+00:00"
 }
