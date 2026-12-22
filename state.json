@@ -82,6 +82,7 @@
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -",
     "94-50 45th Ave - Apt 2A - $2533.8 -",
     "947 Sheridan Ave - Apt 2E - $3358.65 -",
+    "95-08 147th Place - Apt 1101 - $3281.87 -",
     "953 Dean Street - Apt 414 - $2900 -",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -",
     "Atlantic BK - OM - Apt 614 - $3345 -",
@@ -170,6 +171,7 @@
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -": "recL3cH6ZLzAu9V7O",
     "94-50 45th Ave - Apt 2A - $2533.8 -": "recZecdg4inJ9eECY",
     "947 Sheridan Ave - Apt 2E - $3358.65 -": "recai6WaiOidpRXg5",
+    "95-08 147th Place - Apt 1101 - $3281.87 -": "recPCn29tDa2mhCeJ",
     "953 Dean Street - Apt 414 - $2900 -": "receTUCTIdK4o6ZMU",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -": "recwLikKsGtISsuMF",
     "Atlantic BK - OM - Apt 614 - $3345 -": "recrtSVHpb2hG0Q39",
@@ -178,5 +180,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-22T16:28:41.165938+00:00"
+  "updated_at": "2026-12-22T16:32:02.143615+00:00"
 }
