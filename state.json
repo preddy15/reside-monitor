@@ -44,6 +44,7 @@
     "2189 Arthur Ave - Apt 1A - $3375.11 -",
     "2203 Clarendon Rd - Apt 5D - $2288 -",
     "237 Ralph Ave - Apt 3A - $2994.89 -",
+    "2422 Lyvere Street - Apt 2C - $3374.31 -",
     "25 Legion Street - Apt 3A - $4986.23 -",
     "25-01 Queens Plaza North - Apt 201 - $3300 -",
     "25-01 Queens Plaza North - Apt 306 - $3400 -",
@@ -133,6 +134,7 @@
     "2189 Arthur Ave - Apt 1A - $3375.11 -": "recH8VC3sk2SO7gtq",
     "2203 Clarendon Rd - Apt 5D - $2288 -": "recR2JEd0D3XjdlD4",
     "237 Ralph Ave - Apt 3A - $2994.89 -": "recqTApZEXzR9ssnC",
+    "2422 Lyvere Street - Apt 2C - $3374.31 -": "recPSh1xOWbklXlZS",
     "25 Legion Street - Apt 3A - $4986.23 -": "rec9zbgkhTb9ru4NM",
     "25-01 Queens Plaza North - Apt 201 - $3300 -": "recTy7hupPNl8Utdj",
     "25-01 Queens Plaza North - Apt 306 - $3400 -": "recfwf4iysU7WqWNn",
@@ -180,5 +182,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-22T17:53:23.484474+00:00"
+  "updated_at": "2026-12-22T17:55:38.247060+00:00"
 }
