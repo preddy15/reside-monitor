@@ -45,7 +45,6 @@
     "28-08 38th Avenue - Apt 1 BR - $3661 -",
     "2817 Atlantic Ave - Apt 3F - $3919.91 -",
     "2817 Atlantic Avenue - Apt 5F - $3967.34 -",
-    "32-53 101 St - Apt 2D - $2878.85 -",
     "321 Franklin Ave - Apt 4B - $3963 -",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -",
     "3602 Holland Avenue - Apt Studios - $2684 -",
@@ -54,7 +53,6 @@
     "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
     "51 West 174 Street - Apt 3B - $3161.07 -",
-    "661 Manida Ave - Apt 1B - $1716.09 -",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -",
     "765 East 214 Street - Apt 506 - $3036.6 -",
@@ -63,7 +61,6 @@
     "88-36 139 St - Apt 3K - $2455.75 -",
     "938 Bushwick Ave - Apt 4F - $2477.59 -",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -",
-    "94-50 45th Ave - Apt 2A - $2533.8 -",
     "947 Sheridan Ave - Apt 2E - $3358.65 -",
     "95-08 147th Place - Apt 1101 - $3281.87 -",
     "953 Dean Street - Apt 414 - $2900 -",
@@ -114,7 +111,6 @@
     "28-08 38th Avenue - Apt 1 BR - $3661 -": "recwvBBTFfBtVk1tt",
     "2817 Atlantic Ave - Apt 3F - $3919.91 -": "recohJHUE14cxKLhn",
     "2817 Atlantic Avenue - Apt 5F - $3967.34 -": "recrgrLTMs1Q1aM4w",
-    "32-53 101 St - Apt 2D - $2878.85 -": "recovkBpWzE4XkZqJ",
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -": "recF4bPgoFz9OcM5R",
     "3602 Holland Avenue - Apt Studios - $2684 -": "recKu7fvfzRUj4bV2",
@@ -123,7 +119,6 @@
     "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -": "rectU4xgi6HfE9ndi",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
     "51 West 174 Street - Apt 3B - $3161.07 -": "recu8iloMptNlWwTS",
-    "661 Manida Ave - Apt 1B - $1716.09 -": "recTiDGxvJO95bGjU",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -": "rec6jcYk7P3kKLmnl",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -": "reclHdbJSiJtRBSPx",
     "765 East 214 Street - Apt 506 - $3036.6 -": "recIX2qh235VHVCvq",
@@ -132,7 +127,6 @@
     "88-36 139 St - Apt 3K - $2455.75 -": "recqrxp5837AfYpFw",
     "938 Bushwick Ave - Apt 4F - $2477.59 -": "recjlYwamOBUWZGwl",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -": "recL3cH6ZLzAu9V7O",
-    "94-50 45th Ave - Apt 2A - $2533.8 -": "recZecdg4inJ9eECY",
     "947 Sheridan Ave - Apt 2E - $3358.65 -": "recai6WaiOidpRXg5",
     "95-08 147th Place - Apt 1101 - $3281.87 -": "recPCn29tDa2mhCeJ",
     "953 Dean Street - Apt 414 - $2900 -": "receTUCTIdK4o6ZMU",
@@ -140,5 +134,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-22T19:55:54.146586+00:00"
+  "updated_at": "2026-12-22T19:57:09.331044+00:00"
 }
