@@ -12,7 +12,6 @@
     "1258 Shakespeare Avenue - Apt 408 - $3094.54 -",
     "1315 Findlay Ave - Apt 3B - $2851 -",
     "132-77 Metropilitan Ave - Apt 4G - $1709.26 - Senior Preferece 60+",
-    "138 Bruckner Blvd - 1203 - Apt 1203 - $3446.41 -",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -",
     "1440 Amsterdam Avenue - Apt 702 - $3195 -",
     "1440 Amsterdam Avenue - Apt : 1 Bedroom - $3595 -",
@@ -43,7 +42,6 @@
     "25-01 Queens Plaza North - Apt 201 - $3300 -",
     "25-01 Queens Plaza North - Apt 306 - $3400 -",
     "25-01 Queens Plaza North - Apt 324 - $3300 -",
-    "25-01 Queens Plaza North - Apt 619 - $3500 -",
     "25-01 Queens Plaza North - Apt 802 - $3762 -",
     "25-01 Queens Plaza North - Apt 917 - $3653 -",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -",
@@ -75,7 +73,6 @@
     "95-08 147th Place - Apt 1101 - $3281.87 -",
     "953 Dean Street - Apt 414 - $2900 -",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -",
-    "Douglass Street Apartments - Apt 8L - $3495 -",
     "Eagle & West - Apt 648 - $2339.62 -",
     "J&J Tower - Apt 4A - $2138.44 -",
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -"
@@ -91,7 +88,6 @@
     "1258 Shakespeare Avenue - Apt 408 - $3094.54 -": "reczUovEWjiEWp3V1",
     "1315 Findlay Ave - Apt 3B - $2851 -": "reclrMTSGse7PP0rb",
     "132-77 Metropilitan Ave - Apt 4G - $1709.26 - Senior Preferece 60+": "reciqKV4YYBMjUPj9",
-    "138 Bruckner Blvd - 1203 - Apt 1203 - $3446.41 -": "rec4OerHLngtSlT75",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -": "recN9sJ60POwokBlF",
     "1440 Amsterdam Avenue - Apt 702 - $3195 -": "recS5S5PuXzT0NriJ",
     "1440 Amsterdam Avenue - Apt : 1 Bedroom - $3595 -": "recfXtIqykxtNB3g9",
@@ -122,7 +118,6 @@
     "25-01 Queens Plaza North - Apt 201 - $3300 -": "recTy7hupPNl8Utdj",
     "25-01 Queens Plaza North - Apt 306 - $3400 -": "recfwf4iysU7WqWNn",
     "25-01 Queens Plaza North - Apt 324 - $3300 -": "recmZV94vkEnFz2A9",
-    "25-01 Queens Plaza North - Apt 619 - $3500 -": "recK2qoBO5YdBqj7d",
     "25-01 Queens Plaza North - Apt 802 - $3762 -": "recB66zpK9T1Ee2vX",
     "25-01 Queens Plaza North - Apt 917 - $3653 -": "rec2hnJTLhiNxqNLb",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -": "reczcZDsaGNexFaW5",
@@ -154,11 +149,10 @@
     "95-08 147th Place - Apt 1101 - $3281.87 -": "recPCn29tDa2mhCeJ",
     "953 Dean Street - Apt 414 - $2900 -": "receTUCTIdK4o6ZMU",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -": "recwLikKsGtISsuMF",
-    "Douglass Street Apartments - Apt 8L - $3495 -": "recUrzXl68Pa7YphC",
     "Eagle & West - Apt 648 - $2339.62 -": "rec9svf3fDRbqoKGK",
     "J&J Tower - Apt 4A - $2138.44 -": "recWguDNxWbDo3WXx",
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-22T18:48:54.504641+00:00"
+  "updated_at": "2026-12-22T18:49:40.037190+00:00"
 }
