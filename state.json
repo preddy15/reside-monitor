@@ -77,7 +77,6 @@
     "82-77 116 St - Apt 7A - $2884 -",
     "87-65 71st Street - Apt 6C - $1600 -",
     "88-36 139 St - Apt 3K - $2455.75 -",
-    "9-24 Main Ave - Apt 505 - $2915.95 -",
     "938 Bushwick Ave - Apt 4F - $2477.59 -",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -",
     "94-50 45th Ave - Apt 2A - $2533.8 -",
@@ -167,7 +166,6 @@
     "82-77 116 St - Apt 7A - $2884 -": "recIc0LIMZC9hhW4B",
     "87-65 71st Street - Apt 6C - $1600 -": "recIjirrFuL1MG5iC",
     "88-36 139 St - Apt 3K - $2455.75 -": "recqrxp5837AfYpFw",
-    "9-24 Main Ave - Apt 505 - $2915.95 -": "recOQrJHUkNcVd53x",
     "938 Bushwick Ave - Apt 4F - $2477.59 -": "recjlYwamOBUWZGwl",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -": "recL3cH6ZLzAu9V7O",
     "94-50 45th Ave - Apt 2A - $2533.8 -": "recZecdg4inJ9eECY",
@@ -182,5 +180,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-22T17:26:29.864095+00:00"
+  "updated_at": "2026-12-22T17:53:23.484474+00:00"
 }
