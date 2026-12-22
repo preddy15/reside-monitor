@@ -60,7 +60,6 @@
     "785 Fairmount Place - Apt 3D - $3084.65 -",
     "82-77 116 St - Apt 7A - $2884 -",
     "88-36 139 St - Apt 3K - $2455.75 -",
-    "938 Bushwick Ave - Apt 4F - $2477.59 -",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -",
     "947 Sheridan Ave - Apt 2E - $3358.65 -",
     "95-08 147th Place - Apt 1101 - $3281.87 -",
@@ -127,7 +126,6 @@
     "785 Fairmount Place - Apt 3D - $3084.65 -": "recbeA24iDPl03ykc",
     "82-77 116 St - Apt 7A - $2884 -": "recIc0LIMZC9hhW4B",
     "88-36 139 St - Apt 3K - $2455.75 -": "recqrxp5837AfYpFw",
-    "938 Bushwick Ave - Apt 4F - $2477.59 -": "recjlYwamOBUWZGwl",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -": "recL3cH6ZLzAu9V7O",
     "947 Sheridan Ave - Apt 2E - $3358.65 -": "recai6WaiOidpRXg5",
     "95-08 147th Place - Apt 1101 - $3281.87 -": "recPCn29tDa2mhCeJ",
@@ -136,5 +134,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-22T21:48:28.722087+00:00"
+  "updated_at": "2026-12-22T23:22:28.653592+00:00"
 }
