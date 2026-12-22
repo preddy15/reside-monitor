@@ -6,7 +6,6 @@
     "1044 Bedford Ave - Apt 3B - $2970.2 -",
     "1047 Ogden Ave - Apt 5E - $2887.2 -",
     "1047 Ogden Ave - Apt 5G - $3808.91 -",
-    "111 Troutman Street - Apt 4B - $2400 -",
     "1151 Hoe Ave Bronx, NY 10459 - Apt 4C - $3259.67 -",
     "1169 Hoe Ave - Apt 4E - $3570.26 -",
     "1258 Shakespeare Avenue - Apt 408 - $3094.54 -",
@@ -82,7 +81,6 @@
     "1044 Bedford Ave - Apt 3B - $2970.2 -": "recUivCyjjys5SFjm",
     "1047 Ogden Ave - Apt 5E - $2887.2 -": "recHd2NjfepK1FKCE",
     "1047 Ogden Ave - Apt 5G - $3808.91 -": "recrHMWtk9faRXdVB",
-    "111 Troutman Street - Apt 4B - $2400 -": "recHG9A6YDKLwNh9f",
     "1151 Hoe Ave Bronx, NY 10459 - Apt 4C - $3259.67 -": "rechZR2v203M2nUqq",
     "1169 Hoe Ave - Apt 4E - $3570.26 -": "recezVK2mCAW5PVa9",
     "1258 Shakespeare Avenue - Apt 408 - $3094.54 -": "reczUovEWjiEWp3V1",
@@ -154,5 +152,5 @@
     "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-22T18:53:16.187493+00:00"
+  "updated_at": "2026-12-22T19:05:43.127701+00:00"
 }
