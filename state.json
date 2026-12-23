@@ -22,7 +22,6 @@
     "1484 Watson Ave - Apt B51 - $3778.62 -",
     "1484 Watson Avenue - Apt E33 - $3608.89 -",
     "1541 New York Ave - Apt 4F - $2536.89 -",
-    "1546 Castleton Avenue, Staten Island - Studio - Apt 3A - $892.17 -",
     "1601 Dekalb Ave - 3 Bedroom - Apt 201 - $3031 - HI-VI",
     "1601 Dekalb Ave - 3 Bedroom - Apt 901 - $3544 - MI",
     "1613 Brooklyn Ave - Apt 202 - $2458.22 -",
@@ -92,7 +91,6 @@
     "1484 Watson Ave - Apt B51 - $3778.62 -": "rec8phmWO3XciS75E",
     "1484 Watson Avenue - Apt E33 - $3608.89 -": "recWsBUW2VU886p6O",
     "1541 New York Ave - Apt 4F - $2536.89 -": "recPv8y3rcCWGqvIs",
-    "1546 Castleton Avenue, Staten Island - Studio - Apt 3A - $892.17 -": "rectVeKeSsVRCLVbs",
     "1601 Dekalb Ave - 3 Bedroom - Apt 201 - $3031 - HI-VI": "recBREhLz96c4SOq4",
     "1601 Dekalb Ave - 3 Bedroom - Apt 901 - $3544 - MI": "recd90tDGJ4T0hvfK",
     "1613 Brooklyn Ave - Apt 202 - $2458.22 -": "recdDgcy75EZ8ZXT0",
@@ -142,5 +140,5 @@
     "Williamsburg Apex - Apt 417 - $3198.15 -": "recKuqE6DhgK1ygTd"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-23T22:06:20.441895+00:00"
+  "updated_at": "2026-12-23T22:09:11.979522+00:00"
 }
