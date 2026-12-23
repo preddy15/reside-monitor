@@ -33,6 +33,7 @@
     "2047 Ryer Ave - Apt 6J - $4347 -",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -",
     "2073 Anthony Avenue - Apt 501 - $2776.99 -",
+    "21 Meserole Street - Apt 3A - $2645.81 -",
     "2189 Arthur Ave - Apt 1A - $3375.11 -",
     "2422 Lyvere Street - Apt 2C - $3374.31 -",
     "25 Legion Street - Apt 3A - $4986.23 -",
@@ -100,6 +101,7 @@
     "2047 Ryer Ave - Apt 6J - $4347 -": "recbDMCgT33TT8ZjD",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -": "rec2YNlD3E1WsRw8e",
     "2073 Anthony Avenue - Apt 501 - $2776.99 -": "rec6i7hHlTDlAPe2f",
+    "21 Meserole Street - Apt 3A - $2645.81 -": "recY2nWNW70bdE1G3",
     "2189 Arthur Ave - Apt 1A - $3375.11 -": "recH8VC3sk2SO7gtq",
     "2422 Lyvere Street - Apt 2C - $3374.31 -": "recPSh1xOWbklXlZS",
     "25 Legion Street - Apt 3A - $4986.23 -": "rec9zbgkhTb9ru4NM",
@@ -136,5 +138,5 @@
     "Williamsburg Apex - Apt 417 - $3198.15 -": "recKuqE6DhgK1ygTd"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-23T17:17:17.321847+00:00"
+  "updated_at": "2026-12-23T18:02:21.867910+00:00"
 }
