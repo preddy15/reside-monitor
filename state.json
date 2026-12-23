@@ -35,7 +35,6 @@
     "2047 Ryer Ave - Apt 6J - $4347 -",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -",
     "2073 Anthony Avenue - Apt 501 - $2776.99 -",
-    "21 Meserole Street - Apt 3A - $2645.81 -",
     "2120 Daly Avenue - Apt 6B - $1473.5 -",
     "25 Legion Street - Apt 3A - $4986.23 -",
     "25-01 Queens Plaza North - Apt 201 - $3300 -",
@@ -104,7 +103,6 @@
     "2047 Ryer Ave - Apt 6J - $4347 -": "recbDMCgT33TT8ZjD",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -": "rec2YNlD3E1WsRw8e",
     "2073 Anthony Avenue - Apt 501 - $2776.99 -": "rec6i7hHlTDlAPe2f",
-    "21 Meserole Street - Apt 3A - $2645.81 -": "recY2nWNW70bdE1G3",
     "2120 Daly Avenue - Apt 6B - $1473.5 -": "rec8wpKONc267m1up",
     "25 Legion Street - Apt 3A - $4986.23 -": "rec9zbgkhTb9ru4NM",
     "25-01 Queens Plaza North - Apt 201 - $3300 -": "recTy7hupPNl8Utdj",
@@ -140,5 +138,5 @@
     "Williamsburg Apex - Apt 417 - $3198.15 -": "recKuqE6DhgK1ygTd"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-23T22:09:11.979522+00:00"
+  "updated_at": "2026-12-23T22:24:48.052305+00:00"
 }
