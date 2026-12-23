@@ -3,6 +3,7 @@
   "initialized": true,
   "options": [
     "1014 Ogden Avenue - Apt 3E - $3423.78 -",
+    "1014 Ogden Avenue - Apt 5A - $3342.46 -",
     "1047 Ogden Ave - Apt 5E - $2887.2 -",
     "1047 Ogden Ave - Apt 5G - $3808.91 -",
     "1151 Hoe Ave Bronx, NY 10459 - Apt 4C - $3259.67 -",
@@ -71,6 +72,7 @@
   ],
   "project_record_ids": {
     "1014 Ogden Avenue - Apt 3E - $3423.78 -": "recBTi6ieNpwzghy5",
+    "1014 Ogden Avenue - Apt 5A - $3342.46 -": "recd4uJMMOVFD9t3J",
     "1047 Ogden Ave - Apt 5E - $2887.2 -": "recHd2NjfepK1FKCE",
     "1047 Ogden Ave - Apt 5G - $3808.91 -": "recrHMWtk9faRXdVB",
     "1151 Hoe Ave Bronx, NY 10459 - Apt 4C - $3259.67 -": "rechZR2v203M2nUqq",
@@ -138,5 +140,5 @@
     "Williamsburg Apex - Apt 417 - $3198.15 -": "recKuqE6DhgK1ygTd"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-23T21:26:39.614641+00:00"
+  "updated_at": "2026-12-23T21:58:18.216825+00:00"
 }
