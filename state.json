@@ -62,8 +62,7 @@
     "947 Sheridan Ave - Apt 2E - $3358.65 -",
     "95-08 147th Place - Apt 1101 - $3281.87 -",
     "953 Dean Street - Apt 414 - $2900 -",
-    "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -",
-    "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -"
+    "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -"
   ],
   "project_record_ids": {
     "1014 Ogden Avenue - Apt 3E - $3423.78 -": "recBTi6ieNpwzghy5",
@@ -126,9 +125,8 @@
     "947 Sheridan Ave - Apt 2E - $3358.65 -": "recai6WaiOidpRXg5",
     "95-08 147th Place - Apt 1101 - $3281.87 -": "recPCn29tDa2mhCeJ",
     "953 Dean Street - Apt 414 - $2900 -": "receTUCTIdK4o6ZMU",
-    "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -": "recwLikKsGtISsuMF",
-    "The Vitagraph - 2 Bed - Apt 501B - $3090.91 -": "recGUB3TylrFvnSTN"
+    "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -": "recwLikKsGtISsuMF"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-23T02:19:04.873694+00:00"
+  "updated_at": "2026-12-23T14:08:54.711665+00:00"
 }
