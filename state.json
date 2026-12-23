@@ -49,6 +49,7 @@
     "321 Franklin Ave - Apt 4B - $3963 -",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -",
     "3602 Holland Avenue - Apt Studios - $2684 -",
+    "376 Franklin Ave - Apt 2C - $1161.02 - MI",
     "3914 15th Ave - Apt 1 Br - $3300 -",
     "45-15 Colden St - Apt 4D - $2593 -",
     "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -",
@@ -118,6 +119,7 @@
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -": "recF4bPgoFz9OcM5R",
     "3602 Holland Avenue - Apt Studios - $2684 -": "recKu7fvfzRUj4bV2",
+    "376 Franklin Ave - Apt 2C - $1161.02 - MI": "recNNLYUvfJ1tg8Ym",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
     "45-15 Colden St - Apt 4D - $2593 -": "recD5PrHJJjG0UbQI",
     "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -": "rectU4xgi6HfE9ndi",
@@ -140,5 +142,5 @@
     "Williamsburg Apex - Apt 417 - $3198.15 -": "recKuqE6DhgK1ygTd"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-23T18:20:40.233538+00:00"
+  "updated_at": "2026-12-23T18:24:27.266122+00:00"
 }
