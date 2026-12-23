@@ -55,7 +55,6 @@
     "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
     "51 West 174 Street - Apt 3B - $3161.07 -",
-    "531 Tinton Ave Bronx, NY 10455 - Apt 2B - $1945.02 -",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -",
     "765 East 214 Street - Apt 506 - $3036.6 -",
@@ -124,7 +123,6 @@
     "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -": "rectU4xgi6HfE9ndi",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
     "51 West 174 Street - Apt 3B - $3161.07 -": "recu8iloMptNlWwTS",
-    "531 Tinton Ave Bronx, NY 10455 - Apt 2B - $1945.02 -": "recGkJbEFwe1FlvAQ",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -": "rec6jcYk7P3kKLmnl",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -": "reclHdbJSiJtRBSPx",
     "765 East 214 Street - Apt 506 - $3036.6 -": "recIX2qh235VHVCvq",
@@ -140,5 +138,5 @@
     "Williamsburg Apex - Apt 417 - $3198.15 -": "recKuqE6DhgK1ygTd"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-23T18:57:46.957042+00:00"
+  "updated_at": "2026-12-23T19:29:28.311004+00:00"
 }
