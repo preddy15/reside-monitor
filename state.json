@@ -64,7 +64,8 @@
     "947 Sheridan Ave - Apt 2E - $3358.65 -",
     "95-08 147th Place - Apt 1101 - $3281.87 -",
     "953 Dean Street - Apt 414 - $2900 -",
-    "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -"
+    "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -",
+    "Williamsburg Apex - Apt 417 - $3198.15 -"
   ],
   "project_record_ids": {
     "1014 Ogden Avenue - Apt 3E - $3423.78 -": "recBTi6ieNpwzghy5",
@@ -129,8 +130,9 @@
     "947 Sheridan Ave - Apt 2E - $3358.65 -": "recai6WaiOidpRXg5",
     "95-08 147th Place - Apt 1101 - $3281.87 -": "recPCn29tDa2mhCeJ",
     "953 Dean Street - Apt 414 - $2900 -": "receTUCTIdK4o6ZMU",
-    "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -": "recwLikKsGtISsuMF"
+    "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -": "recwLikKsGtISsuMF",
+    "Williamsburg Apex - Apt 417 - $3198.15 -": "recKuqE6DhgK1ygTd"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-23T15:41:43.779915+00:00"
+  "updated_at": "2026-12-23T15:59:13.199166+00:00"
 }
