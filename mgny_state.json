@@ -289,6 +289,14 @@
       "units_count": 1,
       "url": "https://mgnyconsulting.com/listing/303-west-137th-street/"
     },
+    "https://mgnyconsulting.com/listing/36-india-street-apartments": {
+      "address": "36 India Street Apartments 32 India Street, Brooklyn, NY 11222",
+      "income_range": "$131,898 - $198,510",
+      "tiers": {},
+      "title": "36 India Street Apartments",
+      "units_count": 3,
+      "url": "https://mgnyconsulting.com/listing/36-india-street-apartments/"
+    },
     "https://mgnyconsulting.com/listing/445-gerard-avenue-apartments": {
       "address": "445 Gerard Avenue Apartments 445 Gerard Ave, Bronx, NY 10451",
       "income_range": "$95,452 - $198,510",
@@ -484,5 +492,5 @@
     }
   },
   "initialized": true,
-  "updated_at": "2026-12-15T20:23:06.452732+00:00"
+  "updated_at": "2026-12-23T14:38:34.221038+00:00"
 }
