@@ -21,6 +21,7 @@
     "1484 Watson Ave - Apt E12 - $3608.89 -",
     "1484 Watson Avenue - Apt E33 - $3608.89 -",
     "1541 New York Ave - Apt 4F - $2536.89 -",
+    "1601 Dekalb Ave - 3 Bedroom - Apt - $3544 -",
     "1601 Dekalb Ave - 3 Bedroom - Apt 201 - $3031 - HI-VI",
     "1601 Dekalb Ave - 3 Bedroom - Apt 901 - $3544 - MI",
     "1613 Brooklyn Ave - Apt 301 - $3095.94 -",
@@ -85,6 +86,7 @@
     "1484 Watson Ave - Apt E12 - $3608.89 -": "recBF9YaLElK69DN6",
     "1484 Watson Avenue - Apt E33 - $3608.89 -": "recWsBUW2VU886p6O",
     "1541 New York Ave - Apt 4F - $2536.89 -": "recPv8y3rcCWGqvIs",
+    "1601 Dekalb Ave - 3 Bedroom - Apt - $3544 -": "recW0lRTfdx1kgdou",
     "1601 Dekalb Ave - 3 Bedroom - Apt 201 - $3031 - HI-VI": "recBREhLz96c4SOq4",
     "1601 Dekalb Ave - 3 Bedroom - Apt 901 - $3544 - MI": "recd90tDGJ4T0hvfK",
     "1613 Brooklyn Ave - Apt 301 - $3095.94 -": "recQjGuApB8yVzwF1",
@@ -130,5 +132,5 @@
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -": "recwLikKsGtISsuMF"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-23T14:50:34.782704+00:00"
+  "updated_at": "2026-12-23T15:41:43.779915+00:00"
 }
