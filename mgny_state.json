@@ -5,7 +5,7 @@
       "income_range": "$149,040 - $238,160",
       "tiers": {},
       "title": "111 Willoughby Street",
-      "units_count": 1,
+      "units_count": 2,
       "url": "https://mgnyconsulting.com/listing/111-willoughby-street/"
     },
     "https://mgnyconsulting.com/listing/1215-fulton-street-aka-12-halsey-street": {
@@ -492,5 +492,5 @@
     }
   },
   "initialized": true,
-  "updated_at": "2026-12-23T14:38:34.221038+00:00"
+  "updated_at": "2026-12-23T19:22:55.351776+00:00"
 }
