@@ -53,6 +53,7 @@
     "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
     "51 West 174 Street - Apt 3B - $3161.07 -",
+    "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -",
     "765 East 214 Street - Apt 506 - $3036.6 -",
     "785 Fairmount Place - Apt 3D - $3084.65 -",
@@ -116,6 +117,7 @@
     "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -": "rectU4xgi6HfE9ndi",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
     "51 West 174 Street - Apt 3B - $3161.07 -": "recu8iloMptNlWwTS",
+    "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -": "rec6jcYk7P3kKLmnl",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -": "reclHdbJSiJtRBSPx",
     "765 East 214 Street - Apt 506 - $3036.6 -": "recIX2qh235VHVCvq",
     "785 Fairmount Place - Apt 3D - $3084.65 -": "recbeA24iDPl03ykc",
@@ -128,5 +130,5 @@
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -": "recwLikKsGtISsuMF"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-23T14:08:54.711665+00:00"
+  "updated_at": "2026-12-23T14:50:34.782704+00:00"
 }
