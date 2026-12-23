@@ -59,7 +59,6 @@
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -",
     "765 East 214 Street - Apt 506 - $3036.6 -",
-    "785 Fairmount Place - Apt 3D - $3084.65 -",
     "82-77 116 St - Apt 7A - $2884 -",
     "88-36 139 St - Apt 3K - $2455.75 -",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -",
@@ -129,7 +128,6 @@
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -": "rec6jcYk7P3kKLmnl",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -": "reclHdbJSiJtRBSPx",
     "765 East 214 Street - Apt 506 - $3036.6 -": "recIX2qh235VHVCvq",
-    "785 Fairmount Place - Apt 3D - $3084.65 -": "recbeA24iDPl03ykc",
     "82-77 116 St - Apt 7A - $2884 -": "recIc0LIMZC9hhW4B",
     "88-36 139 St - Apt 3K - $2455.75 -": "recqrxp5837AfYpFw",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -": "recL3cH6ZLzAu9V7O",
@@ -142,5 +140,5 @@
     "Williamsburg Apex - Apt 417 - $3198.15 -": "recKuqE6DhgK1ygTd"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-23T18:24:27.266122+00:00"
+  "updated_at": "2026-12-23T18:57:46.957042+00:00"
 }
