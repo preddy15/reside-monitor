@@ -66,6 +66,7 @@
     "95-08 147th Place - Apt 1101 - $3281.87 -",
     "953 Dean Street - Apt 414 - $2900 -",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -",
+    "The Hana AKA 45-06 215th Place - Apt One-Bedrooms, 2 Months Free for the first year - $3020 -",
     "Williamsburg Apex - Apt 417 - $3198.15 -"
   ],
   "project_record_ids": {
@@ -133,8 +134,9 @@
     "95-08 147th Place - Apt 1101 - $3281.87 -": "recPCn29tDa2mhCeJ",
     "953 Dean Street - Apt 414 - $2900 -": "receTUCTIdK4o6ZMU",
     "Atlantic BK - OM - Apt 1018, 1205, 1218 - $3684 -": "recwLikKsGtISsuMF",
+    "The Hana AKA 45-06 215th Place - Apt One-Bedrooms, 2 Months Free for the first year - $3020 -": "recx0tTj5nHRgHl8x",
     "Williamsburg Apex - Apt 417 - $3198.15 -": "recKuqE6DhgK1ygTd"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-23T16:02:25.974768+00:00"
+  "updated_at": "2026-12-23T16:03:06.888758+00:00"
 }
