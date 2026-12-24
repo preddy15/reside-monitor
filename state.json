@@ -46,7 +46,6 @@
     "25-01 Queens Plaza North - Apt 802 - $3762 -",
     "25-01 Queens Plaza North - Apt 917 - $3653 -",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -",
-    "2816 8 Avenue - Apt 3PB - $1799.07 -",
     "2816 8th Avneue - Apt 5PB - $1593.05 -",
     "2817 Atlantic Ave - Apt 3F - $3919.91 -",
     "2817 Atlantic Avenue - Apt 5F - $3967.34 -",
@@ -120,7 +119,6 @@
     "25-01 Queens Plaza North - Apt 802 - $3762 -": "recB66zpK9T1Ee2vX",
     "25-01 Queens Plaza North - Apt 917 - $3653 -": "rec2hnJTLhiNxqNLb",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -": "reczcZDsaGNexFaW5",
-    "2816 8 Avenue - Apt 3PB - $1799.07 -": "recEtKDuDnDfjjAaO",
     "2816 8th Avneue - Apt 5PB - $1593.05 -": "recDk7q1yiBXtCnMN",
     "2817 Atlantic Ave - Apt 3F - $3919.91 -": "recohJHUE14cxKLhn",
     "2817 Atlantic Avenue - Apt 5F - $3967.34 -": "recrgrLTMs1Q1aM4w",
@@ -150,5 +148,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-24T19:49:55.666304+00:00"
+  "updated_at": "2026-12-24T19:50:40.856041+00:00"
 }
