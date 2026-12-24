@@ -8,6 +8,7 @@
     "1047 Ogden Ave - Apt 5G - $3808.91 -",
     "1151 Hoe Ave Bronx, NY 10459 - Apt 4C - $3259.67 -",
     "1169 Hoe Ave - Apt 4E - $3570.26 -",
+    "1258 Shakespeare Avenue - Apt 303 - $3094.54 -",
     "1258 Shakespeare Avenue - Apt 408 - $3094.54 -",
     "1258 Shakespeare Avenue - Apt 612 - $3219.78 -",
     "1315 Findlay Ave - Apt 3B - $2851 -",
@@ -74,6 +75,7 @@
     "1047 Ogden Ave - Apt 5G - $3808.91 -": "recrHMWtk9faRXdVB",
     "1151 Hoe Ave Bronx, NY 10459 - Apt 4C - $3259.67 -": "rechZR2v203M2nUqq",
     "1169 Hoe Ave - Apt 4E - $3570.26 -": "recezVK2mCAW5PVa9",
+    "1258 Shakespeare Avenue - Apt 303 - $3094.54 -": "recHIKrNNeapfkIz3",
     "1258 Shakespeare Avenue - Apt 408 - $3094.54 -": "reczUovEWjiEWp3V1",
     "1258 Shakespeare Avenue - Apt 612 - $3219.78 -": "recImMgQ1UgPZOfzd",
     "1315 Findlay Ave - Apt 3B - $2851 -": "reclrMTSGse7PP0rb",
@@ -134,5 +136,5 @@
     "Williamsburg Apex - Apt 417 - $3198.15 -": "recKuqE6DhgK1ygTd"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-24T16:16:51.932406+00:00"
+  "updated_at": "2026-12-24T16:20:42.169988+00:00"
 }
