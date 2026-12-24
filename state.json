@@ -10,6 +10,7 @@
     "1258 Shakespeare Avenue - Apt 303 - $3094.54 -",
     "1258 Shakespeare Avenue - Apt 408 - $3094.54 -",
     "1258 Shakespeare Avenue - Apt 612 - $3219.78 -",
+    "1315 Findlay Ave - Apt 2C - $3000.68 -",
     "1315 Findlay Ave - Apt 3B - $2851 -",
     "132-77 Metropilitan Ave - Apt 4G - $1709.26 - Senior Preferece 60+",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -",
@@ -80,6 +81,7 @@
     "1258 Shakespeare Avenue - Apt 303 - $3094.54 -": "recHIKrNNeapfkIz3",
     "1258 Shakespeare Avenue - Apt 408 - $3094.54 -": "reczUovEWjiEWp3V1",
     "1258 Shakespeare Avenue - Apt 612 - $3219.78 -": "recImMgQ1UgPZOfzd",
+    "1315 Findlay Ave - Apt 2C - $3000.68 -": "recNZ3YQG1ps6SGsW",
     "1315 Findlay Ave - Apt 3B - $2851 -": "reclrMTSGse7PP0rb",
     "132-77 Metropilitan Ave - Apt 4G - $1709.26 - Senior Preferece 60+": "reciqKV4YYBMjUPj9",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -": "recN9sJ60POwokBlF",
@@ -142,5 +144,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-24T18:25:41.016505+00:00"
+  "updated_at": "2026-12-24T19:38:53.631902+00:00"
 }
