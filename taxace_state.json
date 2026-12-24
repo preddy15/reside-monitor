@@ -81,8 +81,8 @@
     },
     "2718 church avenue brooklyn ny||3e": {
       "address": "2718 Church Avenue, Brooklyn, NY",
-      "apply_url": "https://forms.clickup.com/14203750/f/dhev6-29093/O3ZOEAPES0OMJSYLQ1",
-      "rent": "$3,045.00",
+      "apply_url": "https://forms.clickup.com/14203750/f/dhev6-30793/4H3ATQLQL6BT4D0P5E",
+      "rent": "$2,872.00",
       "unit": "3E"
     },
     "2775 reservoir ave brooklyn ny||3d": {
@@ -194,5 +194,5 @@
       "unit": "7A"
     }
   },
-  "updated_at": "2026-12-22T21:19:08.221649+00:00"
+  "updated_at": "2026-12-24T18:09:20.113708+00:00"
 }
