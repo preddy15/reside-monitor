@@ -35,7 +35,6 @@
     "2047 Ryer Ave - Apt 6J - $4347 -",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -",
     "2073 Anthony Avenue - Apt 501 - $2776.99 -",
-    "2120 Daly Avenue - Apt 6B - $1473.5 -",
     "2224 Cropsey Ave - Apt 10E - $3045 -",
     "2224 Cropsey Ave - Apt 5K - $3050 -",
     "25 Legion Street - Apt 3A - $4986.23 -",
@@ -105,7 +104,6 @@
     "2047 Ryer Ave - Apt 6J - $4347 -": "recbDMCgT33TT8ZjD",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -": "rec2YNlD3E1WsRw8e",
     "2073 Anthony Avenue - Apt 501 - $2776.99 -": "rec6i7hHlTDlAPe2f",
-    "2120 Daly Avenue - Apt 6B - $1473.5 -": "rec8wpKONc267m1up",
     "2224 Cropsey Ave - Apt 10E - $3045 -": "recY3t06lDl09wFK8",
     "2224 Cropsey Ave - Apt 5K - $3050 -": "recFw7tMd4gMxFxAS",
     "25 Legion Street - Apt 3A - $4986.23 -": "rec9zbgkhTb9ru4NM",
@@ -142,5 +140,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-24T16:30:07.904391+00:00"
+  "updated_at": "2026-12-24T16:56:13.683830+00:00"
 }
