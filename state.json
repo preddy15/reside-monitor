@@ -50,7 +50,6 @@
     "3602 Holland Avenue - Apt Studios - $2684 -",
     "376 Franklin Ave - Apt 2C - $1161.02 - MI",
     "3914 15th Ave - Apt 1 Br - $3300 -",
-    "45-15 Colden St - Apt 4D - $2593 -",
     "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
     "51 West 174 Street - Apt 3B - $3161.07 -",
@@ -117,7 +116,6 @@
     "3602 Holland Avenue - Apt Studios - $2684 -": "recKu7fvfzRUj4bV2",
     "376 Franklin Ave - Apt 2C - $1161.02 - MI": "recNNLYUvfJ1tg8Ym",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
-    "45-15 Colden St - Apt 4D - $2593 -": "recD5PrHJJjG0UbQI",
     "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -": "rectU4xgi6HfE9ndi",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
     "51 West 174 Street - Apt 3B - $3161.07 -": "recu8iloMptNlWwTS",
@@ -136,5 +134,5 @@
     "Williamsburg Apex - Apt 417 - $3198.15 -": "recKuqE6DhgK1ygTd"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-23T23:26:51.322856+00:00"
+  "updated_at": "2026-12-24T01:16:00.558008+00:00"
 }
