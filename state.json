@@ -54,6 +54,7 @@
     "51 West 174 Street - Apt 3B - $3161.07 -",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -",
+    "733 Crotona Park North - Apt 301 - Apt 301 - $3574 -",
     "765 East 214 Street - Apt 506 - $3036.6 -",
     "82-77 116 St - Apt 7A - $2884 -",
     "88-36 139 St - Apt 3K - $2455.75 -",
@@ -118,6 +119,7 @@
     "51 West 174 Street - Apt 3B - $3161.07 -": "recu8iloMptNlWwTS",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -": "rec6jcYk7P3kKLmnl",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -": "reclHdbJSiJtRBSPx",
+    "733 Crotona Park North - Apt 301 - Apt 301 - $3574 -": "recTecmxydqgizi0V",
     "765 East 214 Street - Apt 506 - $3036.6 -": "recIX2qh235VHVCvq",
     "82-77 116 St - Apt 7A - $2884 -": "recIc0LIMZC9hhW4B",
     "88-36 139 St - Apt 3K - $2455.75 -": "recqrxp5837AfYpFw",
@@ -130,5 +132,5 @@
     "Williamsburg Apex - Apt 417 - $3198.15 -": "recKuqE6DhgK1ygTd"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-24T14:53:59.023162+00:00"
+  "updated_at": "2026-12-24T15:54:44.655700+00:00"
 }
