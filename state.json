@@ -52,6 +52,7 @@
     "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
     "51 West 174 Street - Apt 3B - $3161.07 -",
+    "550-554 Trinity Avenue - Apt 5E - $2825.48 -",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -",
     "733 Crotona Park North - Apt 301 - Apt 301 - $3574 -",
@@ -117,6 +118,7 @@
     "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -": "rectU4xgi6HfE9ndi",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
     "51 West 174 Street - Apt 3B - $3161.07 -": "recu8iloMptNlWwTS",
+    "550-554 Trinity Avenue - Apt 5E - $2825.48 -": "recQM7RmkR975Scu3",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -": "rec6jcYk7P3kKLmnl",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -": "reclHdbJSiJtRBSPx",
     "733 Crotona Park North - Apt 301 - Apt 301 - $3574 -": "recTecmxydqgizi0V",
@@ -132,5 +134,5 @@
     "Williamsburg Apex - Apt 417 - $3198.15 -": "recKuqE6DhgK1ygTd"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-24T15:54:44.655700+00:00"
+  "updated_at": "2026-12-24T16:16:51.932406+00:00"
 }
