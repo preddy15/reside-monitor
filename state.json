@@ -39,7 +39,6 @@
     "2120 Daly Avenue - Apt 6B - $1473.5 -",
     "2224 Cropsey Ave - Apt 10E - $3045 -",
     "2224 Cropsey Ave - Apt 5K - $3050 -",
-    "247 W 149 Street - Apt 4A - $621.9 -",
     "25 Legion Street - Apt 3A - $4986.23 -",
     "25-01 Queens Plaza North - Apt 201 - $3300 -",
     "25-01 Queens Plaza North - Apt 306 - $3400 -",
@@ -111,7 +110,6 @@
     "2120 Daly Avenue - Apt 6B - $1473.5 -": "rec8wpKONc267m1up",
     "2224 Cropsey Ave - Apt 10E - $3045 -": "recY3t06lDl09wFK8",
     "2224 Cropsey Ave - Apt 5K - $3050 -": "recFw7tMd4gMxFxAS",
-    "247 W 149 Street - Apt 4A - $621.9 -": "recESUDWxHRSFRkxt",
     "25 Legion Street - Apt 3A - $4986.23 -": "rec9zbgkhTb9ru4NM",
     "25-01 Queens Plaza North - Apt 201 - $3300 -": "recTy7hupPNl8Utdj",
     "25-01 Queens Plaza North - Apt 306 - $3400 -": "recfwf4iysU7WqWNn",
@@ -146,5 +144,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-24T22:02:59.043504+00:00"
+  "updated_at": "2026-12-24T22:05:26.015955+00:00"
 }
