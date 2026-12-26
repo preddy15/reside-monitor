@@ -14,7 +14,6 @@
     "1315 Findlay Ave - Apt 3B - $2851 -",
     "132-77 Metropilitan Ave - Apt 4G - $1709.26 - Senior Preferece 60+",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -",
-    "1440 Amsterdam Avenue - Apt 702 - $3195 -",
     "1440 Amsterdam Avenue - Apt : 1 Bedroom - $3595 -",
     "1440 Amsterdam Avenue - Apt Studio - $3195 -",
     "1457 Flatbush Ave - Apt 408 - $3290.11 -",
@@ -83,7 +82,6 @@
     "1315 Findlay Ave - Apt 3B - $2851 -": "reclrMTSGse7PP0rb",
     "132-77 Metropilitan Ave - Apt 4G - $1709.26 - Senior Preferece 60+": "reciqKV4YYBMjUPj9",
     "1440 Amsterdam Avenue - Apt 2 bedroom - $4568 -": "recN9sJ60POwokBlF",
-    "1440 Amsterdam Avenue - Apt 702 - $3195 -": "recS5S5PuXzT0NriJ",
     "1440 Amsterdam Avenue - Apt : 1 Bedroom - $3595 -": "recfXtIqykxtNB3g9",
     "1440 Amsterdam Avenue - Apt Studio - $3195 -": "recI4FJHu3ObeTUOA",
     "1457 Flatbush Ave - Apt 408 - $3290.11 -": "rec0jytu8SdmI6Oa3",
@@ -140,5 +138,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-26T13:35:46.262569+00:00"
+  "updated_at": "2026-12-26T18:39:48.855418+00:00"
 }
