@@ -23,7 +23,6 @@
     "1484 Watson Avenue - Apt E33 - $3608.89 -",
     "1601 Dekalb Ave - 3 Bedroom - Apt 201 - $3031 - HI-VI",
     "1601 Dekalb Ave - 3 Bedroom - Apt 901 - $3544 - MI",
-    "1613 Brooklyn Ave - Apt 202 - $2458.22 -",
     "1613 Brooklyn Ave - Apt 301 - $3095.94 -",
     "1688 Weeks Ave - Apt 8H - $3416.51 -",
     "1694 Nelson Street - Apt 2B - $3161.07 -",
@@ -90,7 +89,6 @@
     "1484 Watson Avenue - Apt E33 - $3608.89 -": "recWsBUW2VU886p6O",
     "1601 Dekalb Ave - 3 Bedroom - Apt 201 - $3031 - HI-VI": "recBREhLz96c4SOq4",
     "1601 Dekalb Ave - 3 Bedroom - Apt 901 - $3544 - MI": "recd90tDGJ4T0hvfK",
-    "1613 Brooklyn Ave - Apt 202 - $2458.22 -": "recdDgcy75EZ8ZXT0",
     "1613 Brooklyn Ave - Apt 301 - $3095.94 -": "recQjGuApB8yVzwF1",
     "1688 Weeks Ave - Apt 8H - $3416.51 -": "recXLmpvtgS3BzEnF",
     "1694 Nelson Street - Apt 2B - $3161.07 -": "recVvBZ23LnFrxlx6",
@@ -136,5 +134,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-27T10:03:16.885130+00:00"
+  "updated_at": "2026-12-27T13:59:54.107628+00:00"
 }
