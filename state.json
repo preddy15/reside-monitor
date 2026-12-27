@@ -27,7 +27,6 @@
     "1613 Brooklyn Ave - Apt 301 - $3095.94 -",
     "1688 Weeks Ave - Apt 8H - $3416.51 -",
     "1694 Nelson Street - Apt 2B - $3161.07 -",
-    "1975 Madison - Apt 104 - $3300 -",
     "1975 Madison Ave - Apt 704 - $4230 -",
     "1975 Madison Ave - Apt 706 - $3995 -",
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -",
@@ -95,7 +94,6 @@
     "1613 Brooklyn Ave - Apt 301 - $3095.94 -": "recQjGuApB8yVzwF1",
     "1688 Weeks Ave - Apt 8H - $3416.51 -": "recXLmpvtgS3BzEnF",
     "1694 Nelson Street - Apt 2B - $3161.07 -": "recVvBZ23LnFrxlx6",
-    "1975 Madison - Apt 104 - $3300 -": "reciqpPUO1grN6fKi",
     "1975 Madison Ave - Apt 704 - $4230 -": "receYAKSjTBL745A3",
     "1975 Madison Ave - Apt 706 - $3995 -": "recWhEnpwtEaNKFI1",
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -": "recUTiWpz8HJjpCTj",
@@ -138,5 +136,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-26T18:39:48.855418+00:00"
+  "updated_at": "2026-12-27T10:03:16.885130+00:00"
 }
