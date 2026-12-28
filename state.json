@@ -60,7 +60,6 @@
     "733 Crotona Park North - Apt 301 - Apt 301 - $3574 -",
     "765 East 214 Street - Apt 506 - $3036.6 -",
     "82-77 116 St - Apt 7A - $2884 -",
-    "867 Dekalb Ave - 2B - Apt 2B - $2440.91 -",
     "88-36 139 St - Apt 3K - $2455.75 -",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -",
     "947 Sheridan Ave - Apt 2E - $3358.65 -",
@@ -129,7 +128,6 @@
     "733 Crotona Park North - Apt 301 - Apt 301 - $3574 -": "recTecmxydqgizi0V",
     "765 East 214 Street - Apt 506 - $3036.6 -": "recIX2qh235VHVCvq",
     "82-77 116 St - Apt 7A - $2884 -": "recIc0LIMZC9hhW4B",
-    "867 Dekalb Ave - 2B - Apt 2B - $2440.91 -": "recmvYvAFimHbkU7G",
     "88-36 139 St - Apt 3K - $2455.75 -": "recqrxp5837AfYpFw",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -": "recL3cH6ZLzAu9V7O",
     "947 Sheridan Ave - Apt 2E - $3358.65 -": "recai6WaiOidpRXg5",
@@ -140,5 +138,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-28T15:48:47.475141+00:00"
+  "updated_at": "2026-12-28T15:49:28.240788+00:00"
 }
