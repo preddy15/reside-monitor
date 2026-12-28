@@ -8,14 +8,6 @@
       "units_count": 2,
       "url": "https://mgnyconsulting.com/listing/111-willoughby-street/"
     },
-    "https://mgnyconsulting.com/listing/1215-fulton-street-aka-12-halsey-street": {
-      "address": null,
-      "income_range": "$126,583 - $198,510",
-      "tiers": {},
-      "title": "1215 Fulton Street aka 12 Halsey Street",
-      "units_count": 3,
-      "url": "https://mgnyconsulting.com/listing/1215-fulton-street-aka-12-halsey-street/"
-    },
     "https://mgnyconsulting.com/listing/1295-rodman-place-apartments": {
       "address": "1295 Rodman Place Apartments 1295 Rodman Place, Bronx, NY 10460",
       "income_range": "$110,675 - $198,510",
@@ -367,6 +359,14 @@
       "units_count": 46,
       "url": "https://mgnyconsulting.com/listing/house-55-apartments/"
     },
+    "https://mgnyconsulting.com/listing/jasper-hunters-point": {
+      "address": null,
+      "income_range": "$104,298 - $176,410",
+      "tiers": {},
+      "title": "Jasper Hunter’s Point",
+      "units_count": 1,
+      "url": "https://mgnyconsulting.com/listing/jasper-hunters-point/"
+    },
     "https://mgnyconsulting.com/listing/lighthouse-point": {
       "address": "35R Bay Street, Staten Island, NY 10301",
       "income_range": "$134,298 - $238,160",
@@ -507,5 +507,5 @@
     }
   },
   "initialized": true,
-  "updated_at": "2026-12-28T13:31:19.247862+00:00"
+  "updated_at": "2026-12-28T13:32:19.960440+00:00"
 }
