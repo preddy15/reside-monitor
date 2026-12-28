@@ -367,14 +367,6 @@
       "units_count": 46,
       "url": "https://mgnyconsulting.com/listing/house-55-apartments/"
     },
-    "https://mgnyconsulting.com/listing/jasper-hunters-point": {
-      "address": null,
-      "income_range": "$104,298 - $176,410",
-      "tiers": {},
-      "title": "Jasper Hunter’s Point",
-      "units_count": 1,
-      "url": "https://mgnyconsulting.com/listing/jasper-hunters-point/"
-    },
     "https://mgnyconsulting.com/listing/lighthouse-point": {
       "address": "35R Bay Street, Staten Island, NY 10301",
       "income_range": "$134,298 - $238,160",
@@ -515,5 +507,5 @@
     }
   },
   "initialized": true,
-  "updated_at": "2026-12-24T15:49:15.132219+00:00"
+  "updated_at": "2026-12-28T13:31:19.247862+00:00"
 }
