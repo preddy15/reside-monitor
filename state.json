@@ -47,7 +47,6 @@
     "28-08 38th Avenue - Apt 1 BR - $3661 -",
     "28-08 38th Avenue - Apt 2 BR - $4376 -",
     "28-08 38th Avenue - Apt 2F - $3423 -",
-    "2816 8th Avneue - Apt 5PB - $1593.05 -",
     "2817 Atlantic Ave - Apt 3F - $3919.91 -",
     "2817 Atlantic Avenue - Apt 5F - $3967.34 -",
     "31-07 38th Avenue - Apt 33 - $3809.97 -",
@@ -119,7 +118,6 @@
     "28-08 38th Avenue - Apt 1 BR - $3661 -": "recwvBBTFfBtVk1tt",
     "28-08 38th Avenue - Apt 2 BR - $4376 -": "recuZY0O8LXq72UvI",
     "28-08 38th Avenue - Apt 2F - $3423 -": "recQY4FRCnuwpn0T0",
-    "2816 8th Avneue - Apt 5PB - $1593.05 -": "recDk7q1yiBXtCnMN",
     "2817 Atlantic Ave - Apt 3F - $3919.91 -": "recohJHUE14cxKLhn",
     "2817 Atlantic Avenue - Apt 5F - $3967.34 -": "recrgrLTMs1Q1aM4w",
     "31-07 38th Avenue - Apt 33 - $3809.97 -": "recnADKGcBJSpYSOp",
@@ -146,5 +144,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-28T18:55:36.201554+00:00"
+  "updated_at": "2026-12-28T18:56:10.155505+00:00"
 }
