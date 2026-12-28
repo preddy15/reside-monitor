@@ -21,6 +21,7 @@
     "1484 Watson Ave - Apt A51 - $3778.62 -",
     "1484 Watson Ave - Apt B51 - $3778.62 -",
     "1484 Watson Avenue - Apt E33 - $3608.89 -",
+    "1510 Gates Ave - Apt 503 - $1994.57 -",
     "1601 Dekalb Ave - 3 Bedroom - Apt 201 - $3031 - HI-VI",
     "1601 Dekalb Ave - 3 Bedroom - Apt 901 - $3544 - MI",
     "1613 Brooklyn Ave - Apt 301 - $3095.94 -",
@@ -91,6 +92,7 @@
     "1484 Watson Ave - Apt A51 - $3778.62 -": "recEg2dvsA6sGguyU",
     "1484 Watson Ave - Apt B51 - $3778.62 -": "rec8phmWO3XciS75E",
     "1484 Watson Avenue - Apt E33 - $3608.89 -": "recWsBUW2VU886p6O",
+    "1510 Gates Ave - Apt 503 - $1994.57 -": "recboiAKlaujqe7XR",
     "1601 Dekalb Ave - 3 Bedroom - Apt 201 - $3031 - HI-VI": "recBREhLz96c4SOq4",
     "1601 Dekalb Ave - 3 Bedroom - Apt 901 - $3544 - MI": "recd90tDGJ4T0hvfK",
     "1613 Brooklyn Ave - Apt 301 - $3095.94 -": "recQjGuApB8yVzwF1",
@@ -142,5 +144,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-28T20:03:07.020644+00:00"
+  "updated_at": "2026-12-28T20:23:32.820904+00:00"
 }
