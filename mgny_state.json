@@ -47,6 +47,29 @@
       "units_count": 1,
       "url": "https://mgnyconsulting.com/listing/132-134-waverly-avenue-apartments/"
     },
+    "https://mgnyconsulting.com/listing/146-61-105-avenue": {
+      "address": "146-61 105 Avenue 146-61 105 Avenue, Queens, NY 11435",
+      "income_range": "$118,869 - $198,510",
+      "tiers": {
+        "130%||1 bedroom||$3,358.00||1-3 people": {
+          "active": true,
+          "ami": "130%",
+          "annual_income": "$118,869 – $198,510",
+          "appearance_count": 4,
+          "first_seen": "2026-08-25T15:42:19.587384+00:00",
+          "household_size": "1-3 people",
+          "last_removed_at": "2026-12-28T18:12:03.824201+00:00",
+          "last_seen": "2026-12-28T18:20:40.129928+00:00",
+          "removal_count": 3,
+          "rent": "$3,358.00",
+          "unit_size": "1 Bedroom",
+          "units_available": 1
+        }
+      },
+      "title": "146-61 105 Avenue",
+      "units_count": 1,
+      "url": "https://mgnyconsulting.com/listing/146-61-105-avenue/"
+    },
     "https://mgnyconsulting.com/listing/15-hanover-place": {
       "address": "15 Hanover Place 15 Hanover Place, Brooklyn, NY 11201",
       "income_range": "$122,761 - $198,510",
@@ -168,29 +191,6 @@
       "title": "2423 Barker Avenue Apartments",
       "units_count": 1,
       "url": "https://mgnyconsulting.com/listing/2423-barker-avenue-apartments/"
-    },
-    "https://mgnyconsulting.com/listing/2434-bronx-park-e": {
-      "address": "2434 Bronx Park E. 2434 Bronx Park East, Bronx, NY 10487",
-      "income_range": "$67,578 - $198,510",
-      "tiers": {
-        "130%||1 br||$1,697.44||1-3 people": {
-          "active": true,
-          "ami": "130%",
-          "annual_income": "$67,578 – $198,510",
-          "appearance_count": 1,
-          "first_seen": "2026-12-02T18:30:12.188098+00:00",
-          "household_size": "1-3 people",
-          "last_removed_at": null,
-          "last_seen": "2026-12-02T18:30:12.188098+00:00",
-          "removal_count": 0,
-          "rent": "$1,697.44",
-          "unit_size": "1 BR",
-          "units_available": 1
-        }
-      },
-      "title": "2434 Bronx Park E.",
-      "units_count": 1,
-      "url": "https://mgnyconsulting.com/listing/2434-bronx-park-e/"
     },
     "https://mgnyconsulting.com/listing/27-east-198-street": {
       "address": null,
@@ -469,5 +469,5 @@
     }
   },
   "initialized": true,
-  "updated_at": "2026-12-28T18:12:03.824201+00:00"
+  "updated_at": "2026-12-28T18:20:40.129928+00:00"
 }
