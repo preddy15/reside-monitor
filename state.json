@@ -60,6 +60,7 @@
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -",
     "88-36 139 St - Apt 3K - $2455.75 -",
+    "89-10 150th Street Apt 803 - Apt 803 - $3982 -",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -",
     "94-15 Sutphin Boulevard - Apt 2003 - $4376 -",
     "947 Sheridan Ave - Apt 2E - $3358.65 -",
@@ -128,6 +129,7 @@
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -": "rec6jcYk7P3kKLmnl",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -": "reclHdbJSiJtRBSPx",
     "88-36 139 St - Apt 3K - $2455.75 -": "recqrxp5837AfYpFw",
+    "89-10 150th Street Apt 803 - Apt 803 - $3982 -": "recISuGtp6OfPNat8",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -": "recL3cH6ZLzAu9V7O",
     "94-15 Sutphin Boulevard - Apt 2003 - $4376 -": "recBoxcZIeH6JQMVe",
     "947 Sheridan Ave - Apt 2E - $3358.65 -": "recai6WaiOidpRXg5",
@@ -138,5 +140,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-29T22:05:12.894089+00:00"
+  "updated_at": "2026-12-29T22:29:23.714945+00:00"
 }
