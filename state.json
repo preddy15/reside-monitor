@@ -47,6 +47,7 @@
     "2817 Atlantic Avenue - Apt 5F - $3967.34 -",
     "31-07 38th Avenue - Apt 33 - $3809.97 -",
     "321 Franklin Ave - Apt 4B - $3963 -",
+    "333 Cypress Ave - Apt 4G - $2350.53 -",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -",
     "3602 Holland Avenue - Apt Studios - $2684 -",
     "376 Franklin Ave - Apt 2C - $1161.02 - MI",
@@ -113,6 +114,7 @@
     "2817 Atlantic Avenue - Apt 5F - $3967.34 -": "recrgrLTMs1Q1aM4w",
     "31-07 38th Avenue - Apt 33 - $3809.97 -": "recnADKGcBJSpYSOp",
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
+    "333 Cypress Ave - Apt 4G - $2350.53 -": "receDqYTUREPuHOJ8",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -": "recF4bPgoFz9OcM5R",
     "3602 Holland Avenue - Apt Studios - $2684 -": "recKu7fvfzRUj4bV2",
     "376 Franklin Ave - Apt 2C - $1161.02 - MI": "recNNLYUvfJ1tg8Ym",
@@ -134,5 +136,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-29T15:19:52.487426+00:00"
+  "updated_at": "2026-12-29T15:47:32.308429+00:00"
 }
