@@ -54,6 +54,7 @@
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
     "51 West 174 Street - Apt 3B - $3161.07 -",
     "550-554 Trinity Avenue - Apt 5E - $2825.48 -",
+    "661 Manida Ave - Apt 1B - $1716.09 -",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -",
     "765 East 214 Street - Apt 506 - $3036.6 -",
@@ -119,6 +120,7 @@
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
     "51 West 174 Street - Apt 3B - $3161.07 -": "recu8iloMptNlWwTS",
     "550-554 Trinity Avenue - Apt 5E - $2825.48 -": "recQM7RmkR975Scu3",
+    "661 Manida Ave - Apt 1B - $1716.09 -": "recTiDGxvJO95bGjU",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -": "rec6jcYk7P3kKLmnl",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -": "reclHdbJSiJtRBSPx",
     "765 East 214 Street - Apt 506 - $3036.6 -": "recIX2qh235VHVCvq",
@@ -132,5 +134,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-29T12:45:24.865705+00:00"
+  "updated_at": "2026-12-29T14:43:20.026039+00:00"
 }
