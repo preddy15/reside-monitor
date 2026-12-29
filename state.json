@@ -55,6 +55,7 @@
     "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
     "51 West 174 Street - Apt 3B - $3161.07 -",
+    "540 Atlantic Avenue Apartments - OM - Apt Studio - $3405 -",
     "550-554 Trinity Avenue - Apt 5E - $2825.48 -",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -",
@@ -123,6 +124,7 @@
     "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -": "rectU4xgi6HfE9ndi",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
     "51 West 174 Street - Apt 3B - $3161.07 -": "recu8iloMptNlWwTS",
+    "540 Atlantic Avenue Apartments - OM - Apt Studio - $3405 -": "recFSspojBMJprRxT",
     "550-554 Trinity Avenue - Apt 5E - $2825.48 -": "recQM7RmkR975Scu3",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -": "rec6jcYk7P3kKLmnl",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -": "reclHdbJSiJtRBSPx",
@@ -138,5 +140,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-29T15:52:47.192927+00:00"
+  "updated_at": "2026-12-29T18:14:20.001301+00:00"
 }
