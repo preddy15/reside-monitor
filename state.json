@@ -52,7 +52,6 @@
     "3602 Holland Avenue - Apt Studios - $2684 -",
     "376 Franklin Ave - Apt 2C - $1161.02 - MI",
     "3914 15th Ave - Apt 1 Br - $3300 -",
-    "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
     "51 West 174 Street - Apt 3B - $3161.07 -",
     "550-554 Trinity Avenue - Apt 5E - $2825.48 -",
@@ -121,7 +120,6 @@
     "3602 Holland Avenue - Apt Studios - $2684 -": "recKu7fvfzRUj4bV2",
     "376 Franklin Ave - Apt 2C - $1161.02 - MI": "recNNLYUvfJ1tg8Ym",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
-    "46-06 11th Street Apartments - Apt 2 Bedroom - $3835 -": "rectU4xgi6HfE9ndi",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
     "51 West 174 Street - Apt 3B - $3161.07 -": "recu8iloMptNlWwTS",
     "550-554 Trinity Avenue - Apt 5E - $2825.48 -": "recQM7RmkR975Scu3",
@@ -140,5 +138,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-29T22:29:23.714945+00:00"
+  "updated_at": "2026-12-30T08:34:54.277830+00:00"
 }
