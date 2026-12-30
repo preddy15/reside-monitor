@@ -38,6 +38,7 @@
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -",
     "21 Meserole Street - Apt 3A - $2645.81 -",
+    "2136 Honeywell Avenue - Apt 8B - $3883 -",
     "2224 Cropsey Ave - Apt 10E - $3045 -",
     "2224 Cropsey Ave - Apt 5K - $3050 -",
     "25 Legion Street - Apt 3A - $4986.23 -",
@@ -114,6 +115,7 @@
     "2043 Webster Avenue - Apt 2 Bedroom - $3236 -": "recUTiWpz8HJjpCTj",
     "2067 Anthony Avenue - Apt 508 - $3347.62 -": "rec2YNlD3E1WsRw8e",
     "21 Meserole Street - Apt 3A - $2645.81 -": "recY2nWNW70bdE1G3",
+    "2136 Honeywell Avenue - Apt 8B - $3883 -": "rec9uTy3Vv1MZBUa6",
     "2224 Cropsey Ave - Apt 10E - $3045 -": "recY3t06lDl09wFK8",
     "2224 Cropsey Ave - Apt 5K - $3050 -": "recFw7tMd4gMxFxAS",
     "25 Legion Street - Apt 3A - $4986.23 -": "rec9zbgkhTb9ru4NM",
@@ -154,5 +156,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-30T20:16:40.242802+00:00"
+  "updated_at": "2026-12-30T20:40:51.057427+00:00"
 }
