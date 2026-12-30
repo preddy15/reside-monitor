@@ -58,6 +58,7 @@
     "3602 Holland Avenue - Apt Studios - $2684 -",
     "376 Franklin Ave - Apt 2C - $1161.02 - MI",
     "3914 15th Ave - Apt 1 Br - $3300 -",
+    "45-57 Davis Street - Apt 505 - Apt 505 - $2248.14 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
     "51 West 174 Street - Apt 3B - $3161.07 -",
     "550 Prospect Place - Apt 305 - $2456.34 -",
@@ -65,6 +66,7 @@
     "701 Elton Ave - Apt 4A - $2428.69 -",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -",
+    "806 St Johns Pl - Apt 4C - $2746.66 -",
     "88-36 139 St - Apt 3K - $2455.75 -",
     "89-10 150th Street Apt 803 - Apt 803 - $3982 -",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -",
@@ -132,6 +134,7 @@
     "3602 Holland Avenue - Apt Studios - $2684 -": "recKu7fvfzRUj4bV2",
     "376 Franklin Ave - Apt 2C - $1161.02 - MI": "recNNLYUvfJ1tg8Ym",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
+    "45-57 Davis Street - Apt 505 - Apt 505 - $2248.14 -": "rectVduhGwoBPKVhr",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
     "51 West 174 Street - Apt 3B - $3161.07 -": "recu8iloMptNlWwTS",
     "550 Prospect Place - Apt 305 - $2456.34 -": "recEAsvnBKHq7fpoW",
@@ -139,6 +142,7 @@
     "701 Elton Ave - Apt 4A - $2428.69 -": "recaac0orNcNAobhl",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -": "rec6jcYk7P3kKLmnl",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -": "reclHdbJSiJtRBSPx",
+    "806 St Johns Pl - Apt 4C - $2746.66 -": "recGA2Fp47PKuP17g",
     "88-36 139 St - Apt 3K - $2455.75 -": "recqrxp5837AfYpFw",
     "89-10 150th Street Apt 803 - Apt 803 - $3982 -": "recISuGtp6OfPNat8",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -": "recL3cH6ZLzAu9V7O",
@@ -150,5 +154,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-30T17:20:32.516420+00:00"
+  "updated_at": "2026-12-30T18:01:03.034833+00:00"
 }
