@@ -51,6 +51,7 @@
     "28-08 38th Avenue - Apt 2 BR - $4376 -",
     "28-08 38th Avenue - Apt 2F - $3423 -",
     "2817 Atlantic Ave - Apt 3F - $3919.91 -",
+    "2817 Atlantic Ave - Apt 5B - $3919.91 -",
     "2817 Atlantic Avenue - Apt 5F - $3967.34 -",
     "321 Franklin Ave - Apt 4B - $3963 -",
     "333 Cypress Ave - Apt 4G - $2350.53 -",
@@ -125,6 +126,7 @@
     "28-08 38th Avenue - Apt 2 BR - $4376 -": "recuZY0O8LXq72UvI",
     "28-08 38th Avenue - Apt 2F - $3423 -": "recQY4FRCnuwpn0T0",
     "2817 Atlantic Ave - Apt 3F - $3919.91 -": "recohJHUE14cxKLhn",
+    "2817 Atlantic Ave - Apt 5B - $3919.91 -": "reckrk8LXGUnof0ph",
     "2817 Atlantic Avenue - Apt 5F - $3967.34 -": "recrgrLTMs1Q1aM4w",
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
     "333 Cypress Ave - Apt 4G - $2350.53 -": "receDqYTUREPuHOJ8",
@@ -150,5 +152,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-30T19:44:19.552515+00:00"
+  "updated_at": "2026-12-30T19:47:27.948035+00:00"
 }
