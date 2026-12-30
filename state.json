@@ -61,7 +61,6 @@
     "45-57 Davis Street - Apt 505 - Apt 505 - $2248.14 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
     "51 West 174 Street - Apt 3B - $3161.07 -",
-    "550 Prospect Place - Apt 305 - $2456.34 -",
     "550-554 Trinity Avenue - Apt 5E - $2825.48 -",
     "701 Elton Ave - Apt 4A - $2428.69 -",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -",
@@ -137,7 +136,6 @@
     "45-57 Davis Street - Apt 505 - Apt 505 - $2248.14 -": "rectVduhGwoBPKVhr",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
     "51 West 174 Street - Apt 3B - $3161.07 -": "recu8iloMptNlWwTS",
-    "550 Prospect Place - Apt 305 - $2456.34 -": "recEAsvnBKHq7fpoW",
     "550-554 Trinity Avenue - Apt 5E - $2825.48 -": "recQM7RmkR975Scu3",
     "701 Elton Ave - Apt 4A - $2428.69 -": "recaac0orNcNAobhl",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -": "rec6jcYk7P3kKLmnl",
@@ -154,5 +152,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-30T18:01:03.034833+00:00"
+  "updated_at": "2026-12-30T18:04:21.468628+00:00"
 }
