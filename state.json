@@ -53,7 +53,6 @@
     "2817 Atlantic Ave - Apt 3F - $3919.91 -",
     "2817 Atlantic Ave - Apt 5B - $3919.91 -",
     "2817 Atlantic Avenue - Apt 5F - $3967.34 -",
-    "3073 Barker Ave Apartments - OM - Studio - Apt Studio - $2835 -",
     "321 Franklin Ave - Apt 4B - $3963 -",
     "333 Cypress Ave - Apt 4G - $2350.53 -",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -",
@@ -130,7 +129,6 @@
     "2817 Atlantic Ave - Apt 3F - $3919.91 -": "recohJHUE14cxKLhn",
     "2817 Atlantic Ave - Apt 5B - $3919.91 -": "reckrk8LXGUnof0ph",
     "2817 Atlantic Avenue - Apt 5F - $3967.34 -": "recrgrLTMs1Q1aM4w",
-    "3073 Barker Ave Apartments - OM - Studio - Apt Studio - $2835 -": "recXXFkhGz9Kax7P8",
     "321 Franklin Ave - Apt 4B - $3963 -": "recUwztWOboO6OELC",
     "333 Cypress Ave - Apt 4G - $2350.53 -": "receDqYTUREPuHOJ8",
     "3537 Bainbridge Avenue - Apt 2I - $3486.55 -": "recF4bPgoFz9OcM5R",
@@ -156,5 +154,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-30T20:15:55.785130+00:00"
+  "updated_at": "2026-12-30T20:16:40.242802+00:00"
 }
