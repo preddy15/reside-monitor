@@ -26,6 +26,7 @@
     "1484 Watson Ave - Apt B51 - $3778.62 -",
     "1484 Watson Avenue - Apt E33 - $3608.89 -",
     "1546 Castleton Avenue, Staten Island - Studio - Apt 3A - $892.17 -",
+    "1601 Dekalb Ave - 3 Bedroom - Apt - $3544 -",
     "1601 Dekalb Ave - 3 Bedroom - Apt 201 - $3031 - HI-VI",
     "1601 Dekalb Ave - 3 Bedroom - Apt 901 - $3544 - MI",
     "1613 Brooklyn Ave - Apt 301 - $3095.94 -",
@@ -57,7 +58,6 @@
     "3602 Holland Avenue - Apt Studios - $2684 -",
     "376 Franklin Ave - Apt 2C - $1161.02 - MI",
     "3914 15th Ave - Apt 1 Br - $3300 -",
-    "45-57 Davis Street - Apt 505 - Apt 505 - $2248.14 -",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -",
     "51 West 174 Street - Apt 3B - $3161.07 -",
     "550 Prospect Place - Apt 305 - $2456.34 -",
@@ -100,6 +100,7 @@
     "1484 Watson Ave - Apt B51 - $3778.62 -": "rec8phmWO3XciS75E",
     "1484 Watson Avenue - Apt E33 - $3608.89 -": "recWsBUW2VU886p6O",
     "1546 Castleton Avenue, Staten Island - Studio - Apt 3A - $892.17 -": "rectVeKeSsVRCLVbs",
+    "1601 Dekalb Ave - 3 Bedroom - Apt - $3544 -": "recW0lRTfdx1kgdou",
     "1601 Dekalb Ave - 3 Bedroom - Apt 201 - $3031 - HI-VI": "recBREhLz96c4SOq4",
     "1601 Dekalb Ave - 3 Bedroom - Apt 901 - $3544 - MI": "recd90tDGJ4T0hvfK",
     "1613 Brooklyn Ave - Apt 301 - $3095.94 -": "recQjGuApB8yVzwF1",
@@ -131,7 +132,6 @@
     "3602 Holland Avenue - Apt Studios - $2684 -": "recKu7fvfzRUj4bV2",
     "376 Franklin Ave - Apt 2C - $1161.02 - MI": "recNNLYUvfJ1tg8Ym",
     "3914 15th Ave - Apt 1 Br - $3300 -": "recLSxJ19wRUZsX6n",
-    "45-57 Davis Street - Apt 505 - Apt 505 - $2248.14 -": "rectVduhGwoBPKVhr",
     "4622 Fort Hamilton Pkwy - Apt 5A - $2612.5 -": "recrGSU3usAfckBgw",
     "51 West 174 Street - Apt 3B - $3161.07 -": "recu8iloMptNlWwTS",
     "550 Prospect Place - Apt 305 - $2456.34 -": "recEAsvnBKHq7fpoW",
@@ -150,5 +150,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-30T15:45:42.128238+00:00"
+  "updated_at": "2026-12-30T16:22:41.194888+00:00"
 }
