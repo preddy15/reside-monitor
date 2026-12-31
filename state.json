@@ -42,7 +42,6 @@
     "25-01 Queens Plaza North - Apt 306 - $3400 -",
     "25-01 Queens Plaza North - Apt 324 - $3300 -",
     "25-01 Queens Plaza North - Apt 325 - $3299 -",
-    "25-01 Queens Plaza North - Apt 619 - $3500 -",
     "25-01 Queens Plaza North - Apt 802 - $3762 -",
     "25-01 Queens Plaza North - Apt 917 - $3653 -",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -",
@@ -118,7 +117,6 @@
     "25-01 Queens Plaza North - Apt 306 - $3400 -": "recfwf4iysU7WqWNn",
     "25-01 Queens Plaza North - Apt 324 - $3300 -": "recmZV94vkEnFz2A9",
     "25-01 Queens Plaza North - Apt 325 - $3299 -": "rec8O2b4OoYtYR69e",
-    "25-01 Queens Plaza North - Apt 619 - $3500 -": "recK2qoBO5YdBqj7d",
     "25-01 Queens Plaza North - Apt 802 - $3762 -": "recB66zpK9T1Ee2vX",
     "25-01 Queens Plaza North - Apt 917 - $3653 -": "rec2hnJTLhiNxqNLb",
     "250 West 49th Street - OM - Apt 2 Bedroom - $4349 -": "reczcZDsaGNexFaW5",
@@ -154,5 +152,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-31T16:19:02.341830+00:00"
+  "updated_at": "2026-12-31T16:24:11.552021+00:00"
 }
