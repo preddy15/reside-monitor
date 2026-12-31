@@ -66,6 +66,7 @@
     "806 St Johns Pl - Apt 4C - $2746.66 -",
     "88-36 139 St - Apt 3K - $2455.75 -",
     "89-10 150th Street Apt 803 - Apt 803 - $3982 -",
+    "914 47th Street - Apt FC2 - $2985.97 -",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -",
     "94-15 Sutphin Boulevard - Apt 2003 - $4376 -",
     "947 Sheridan Ave - Apt 2E - $3358.65 -",
@@ -139,6 +140,7 @@
     "806 St Johns Pl - Apt 4C - $2746.66 -": "recGA2Fp47PKuP17g",
     "88-36 139 St - Apt 3K - $2455.75 -": "recqrxp5837AfYpFw",
     "89-10 150th Street Apt 803 - Apt 803 - $3982 -": "recISuGtp6OfPNat8",
+    "914 47th Street - Apt FC2 - $2985.97 -": "recycDXFavpbWHiO1",
     "94-15 Sutphin Blvd - Apt 1707 - $4376 -": "recL3cH6ZLzAu9V7O",
     "94-15 Sutphin Boulevard - Apt 2003 - $4376 -": "recBoxcZIeH6JQMVe",
     "947 Sheridan Ave - Apt 2E - $3358.65 -": "recai6WaiOidpRXg5",
@@ -148,5 +150,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-31T14:07:01.217825+00:00"
+  "updated_at": "2026-12-31T15:35:19.392081+00:00"
 }
