@@ -22,7 +22,6 @@
     "1440 Amsterdam Avenue - Apt : 1 Bedroom - $3595 -",
     "1440 Amsterdam Avenue - Apt Studio - $3195 -",
     "1457 Flatbush Ave - Apt 408 - $3290.11 -",
-    "1484 Watson Ave - Apt A51 - $3778.62 -",
     "1484 Watson Avenue - Apt E33 - $3608.89 -",
     "1601 Dekalb Ave - 3 Bedroom - Apt 201 - $3031 - HI-VI",
     "1601 Dekalb Ave - 3 Bedroom - Apt 901 - $3544 - MI",
@@ -97,7 +96,6 @@
     "1440 Amsterdam Avenue - Apt : 1 Bedroom - $3595 -": "recfXtIqykxtNB3g9",
     "1440 Amsterdam Avenue - Apt Studio - $3195 -": "recI4FJHu3ObeTUOA",
     "1457 Flatbush Ave - Apt 408 - $3290.11 -": "rec0jytu8SdmI6Oa3",
-    "1484 Watson Ave - Apt A51 - $3778.62 -": "recEg2dvsA6sGguyU",
     "1484 Watson Avenue - Apt E33 - $3608.89 -": "recWsBUW2VU886p6O",
     "1601 Dekalb Ave - 3 Bedroom - Apt 201 - $3031 - HI-VI": "recBREhLz96c4SOq4",
     "1601 Dekalb Ave - 3 Bedroom - Apt 901 - $3544 - MI": "recd90tDGJ4T0hvfK",
@@ -152,5 +150,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2026-12-31T18:44:46.916716+00:00"
+  "updated_at": "2026-12-31T19:12:16.244915+00:00"
 }
