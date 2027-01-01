@@ -67,7 +67,6 @@
     "701 Elton Ave - Apt 4A - $2428.69 -",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -",
-    "806 St Johns Pl - Apt 4C - $2746.66 -",
     "88-36 139 St - Apt 3K - $2455.75 -",
     "89-10 150th Street Apt 803 - Apt 803 - $3982 -",
     "9-24 Main Ave - Apt 405 - $2830.44 -",
@@ -146,7 +145,6 @@
     "701 Elton Ave - Apt 4A - $2428.69 -": "recaac0orNcNAobhl",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -": "rec6jcYk7P3kKLmnl",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -": "reclHdbJSiJtRBSPx",
-    "806 St Johns Pl - Apt 4C - $2746.66 -": "recGA2Fp47PKuP17g",
     "88-36 139 St - Apt 3K - $2455.75 -": "recqrxp5837AfYpFw",
     "89-10 150th Street Apt 803 - Apt 803 - $3982 -": "recISuGtp6OfPNat8",
     "9-24 Main Ave - Apt 405 - $2830.44 -": "recFBfVIZdVZsKLOd",
@@ -160,5 +158,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2027-01-01T15:37:39.193071+00:00"
+  "updated_at": "2027-01-01T18:32:59.966469+00:00"
 }
