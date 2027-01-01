@@ -63,6 +63,7 @@
     "51 West 174 Street - Apt 3B - $3161.07 -",
     "531 Tinton Ave Bronx, NY 10455 - Apt 2B - $1945.02 -",
     "550-554 Trinity Avenue - Apt 5E - $2825.48 -",
+    "555 Grand St - Apt 2A - $2564.66 -",
     "701 Elton Ave - Apt 4A - $2428.69 -",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -",
@@ -141,6 +142,7 @@
     "51 West 174 Street - Apt 3B - $3161.07 -": "recu8iloMptNlWwTS",
     "531 Tinton Ave Bronx, NY 10455 - Apt 2B - $1945.02 -": "recGkJbEFwe1FlvAQ",
     "550-554 Trinity Avenue - Apt 5E - $2825.48 -": "recQM7RmkR975Scu3",
+    "555 Grand St - Apt 2A - $2564.66 -": "recNmdEyTNpKPOBOR",
     "701 Elton Ave - Apt 4A - $2428.69 -": "recaac0orNcNAobhl",
     "72-01 Queens Blvd - Apt 2 Bedrooms - $3450 -": "rec6jcYk7P3kKLmnl",
     "72-01 Queens Blvd - Apt 3 Bedrooms - $4200 -": "reclHdbJSiJtRBSPx",
@@ -158,5 +160,5 @@
     "Williamsburg Apex - Apt 557 - $3244.72 -": "rec2R8FhQwBqX0dl4"
   },
   "scraper_version": 3,
-  "updated_at": "2027-01-01T15:34:43.174931+00:00"
+  "updated_at": "2027-01-01T15:37:39.193071+00:00"
 }
